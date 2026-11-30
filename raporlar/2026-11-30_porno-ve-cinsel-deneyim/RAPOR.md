@@ -23,8 +23,8 @@
    - Uykuna, işine ya da okuluna, ilişki fırsatlarına somut zarar veriyor mu?
    - Sıkıntın kontrolü kaybetmekten mi, yoksa değerlerinle (din, ahlak) çatışmaktan mı geliyor?
 
-   Kısa tarama ölçekleri de var: PPCS-6'da 20 ve üstü, BPS'de 4 ve üstü puan "bir uzmanla konuş" demektir, tanı değildir.
-3. **Sosyal kaygı ve ruh hâli:** Kadınlarla tanışmaktan ya da yargılanmaktan korkup kaçınıyor musun? Son iki haftada çökkünlük ya da isteksizlik var mı? Bunlar yüksekse raporun en önemli tedavi hedefi burası. <!--D7-OLCEK-->
+   Kısa tarama ölçekleri de var: PPCS-6'da 20 ve üstü, BPS'de 4 ve üstü puan "bir uzmanla konuş" demektir, tanı değildir. Bu iki ölçeğin ayrıca geçerlik çalışması yapılmış bir Türkçe formu bulunamadı. Türkçede geçerliği gösterilmiş seçenek Siber Pornografi Kullanım Envanteri-9.
+3. **Sosyal kaygı ve ruh hâli:** Kadınlarla tanışmaktan ya da yargılanmaktan korkup kaçınıyor musun? Son iki haftada çökkünlük ya da isteksizlik var mı? Bunlar yüksekse raporun en önemli tedavi hedefi burası. Türkçe geçerliği olan ölçekler: sosyal kaygı için Liebowitz Sosyal Kaygı Ölçeği, depresyon için PHQ-9, kaygı için GAD-7 (8 ve üstü dikkat gerektirir). Bunlar tarama aracıdır; yüksek puan, bir uzmanla görüşme gerekçesidir.
 
 ### İlk 1–3 ay: döngüyü kır
 
@@ -37,7 +37,10 @@
 
    Amaç her seferinde "başarmak" değil, kaçınmayı bırakmak. Kendini korumak için yaptığın şeyleri de azalt: hep telefona bakmak, konuşmayı hemen kısa kesmek gibi. Flört tüyosu okumak tek başına işe yaramıyor; işe yarayan gerçek deneyim.
 6. **Pornoyu yasaklama; azalt ve yönet.**
-   - Telefonu ve bilgisayarı gece yatak odasının dışında bırak. <!--D9-ARAC-->
+   - Telefonu ve bilgisayarı gece yatak odasının dışında bırak. Yatakta telefonu kısıtlamak, kontrollü bir çalışmada uyku kalitesini artırdı. Uykusuzluk da sorunlu kullanımla ilişkili.
+   - Kendi tetikleyicilerini yaz ve her biri için bir "eğer-o zaman" planı yap. Örnek: "Eğer gece canım sıkılıp telefonu elime alırsam, o zaman salona geçip 10 dakika başka bir şey yaparım." Araştırmalarda tetikleyiciler üç kümede toplanıyor: uyarılma, can sıkıntısı ve fırsat; alkol, belli mekânlar ve kolay erişim; olumsuz duygular.
+   - Dürtü geldiğinde onu bastırmaya çalışma. Fark et ve geçmesini bekle ("dürtü sörfü"). Sigarada bu yöntem dürtüyü azaltmadı ama içilen sigarayı azalttı.
+   - Engelleyici uygulamalar yardımcı olabilir ama tek başına yetmez. İncelenen 170 "porno bırakma" uygulamasının hiçbiri etkinlik kanıtı göstermiyordu. Gün sayacı olan uygulamalarda dikkatli ol.
    - 2–4 haftalık bir ara bir "deney" olarak denenebilir; kısa süreli bırakma zararsız görünüyor. Ama gün sayan, kaymayı "başarısızlık" sayan forum kültürü (NoFap) sıkıntıyı artırabiliyor. Kayma olursa kendini cezalandırma, plana geri dön.
    - Kontrol kaybı varsa ya da pornoyu gerçek sekse tercih ediyorsan, kısa süreli bir terapi en kanıtlı seçenek. Bu terapi BDT ya da ACT (kabul ve kararlılık terapisi; dürtüyle savaşmak yerine onu fark edip değerlerine göre davranmayı öğreten bir yöntem) olabilir.
 7. **Mastürbasyon tarzını gerçek sekse yaklaştır.**
@@ -59,14 +62,37 @@
 - **Sosyal kaygı günlük hayatını kısıtlıyorsa:** psikiyatri ya da klinik psikolog (BDT).
 - **Depresyon, yoğun yalnızlık ya da kendine zarar verme düşüncen varsa:** beklemeden psikiyatriye git. Acil durumda 112'yi ara.
 
-<!--D7-BASVURU-->
+### Türkiye'de nereye, ne kadara?
+
+| İhtiyaç | Nereye | Maliyet ve not |
+|---|---|---|
+| Sosyal kaygı, depresyon, porno kullanımı | MHRS (182 ya da e-Nabız) üzerinden devlet hastanesi psikiyatri polikliniği | SGK kapsamında. Katılım payı 2026 Temmuz'dan beri 50 TL (haber kaynağı). Sıra uzun olabilir |
+| Ücretsiz psikolog görüşmesi | MHRS'den Sağlıklı Hayat Merkezi psikoloğu (Ağustos 2026'dan beri, görüntülü görüşme de var) | Ücretsiz. Yapılandırılmış BDT mi, kısa destek mi olduğu belirsiz |
+| Öğrenciysen | Üniversitenin psikolojik danışma (PDR) merkezi ya da Sağlık Kültür Spor Daire Başkanlığı | Genelde ücretsiz; kapasite sınırlı |
+| Cinsel terapi | CETAD'ın il il "Cinsel Terapist Listesi" (cetad.org.tr) | Ücretli, özel. "Cinsel terapist" yasal korumalı bir unvan değil; listeden seçmek bir güvence sağlıyor |
+| Ereksiyon ya da boşalma sorunu | Üroloji; cinsel sağlık yan dalı androloji | Muayene SGK kapsamında. Ereksiyon ilaçları SGK'dan ödenmiyor, normal reçeteyle eczaneden alınıyor |
+
+Toplum Ruh Sağlığı Merkezleri (TRSM) ağır ruhsal hastalıklar (ör. şizofreni) için kurulmuş, senin durumuna uygun yer değil.
+
+İnternetten "Viagra" alma. Türkiye'de bir klinik çalışmada ilaç önerilen erkeklerin %18,2'si internet ya da televizyondan sahte ilaç almıştı.
 
 ### Yapma
 
 - "Bırakırsan testosteronun yükselir" gibi vaatlere ve ücretli "reboot" ya da "boşalma eğitimi" kurslarına para verme. Testosteron iddiasının dayandığı çalışma 2021'de geri çekildi.
 - Yalnızca izleme sıklığına bakarak kendine "porno bağımlısıyım" etiketi koyma. Bu etiketin kendisi sıkıntıyı artırıyor.
 
-<!--D8-YOL-->
+### Seks işçisi ya da "vekil partner" düşünüyorsan
+
+Bazı erkekler deneyimsizliği bu yollarla kırmayı düşünüyor. Karar senin; ama olgular şunlar:
+- **Yararı gösterilmemiş:** İki yolun da sonraki ilişki kurmayı ya da cinsel işlevi iyileştirdiğine dair güçlü bir kanıt yok.
+- **Vekil partner terapisi Türkiye'de yok:** Bu, terapistin yönettiği ve ücretli bir partnerin katıldığı bir cinsel terapi türü. Türkiye'de buna dair hiçbir kayıt ya da merkez bulunamadı.
+- **Ücretli seksin ölçülmüş riskleri var:**
+  - cinsel yolla bulaşan enfeksiyonlar,
+  - hukuki belirsizlik: Anayasa Mahkemesi 2026'da genelevlerin yasal dayanağını iptal etti,
+  - insan ticareti mağduruyla karşılaşma ihtimali.
+- **Asıl sorunu çözmüyor:** Kaygı, kaçınma ve yakınlık kurma güçlüğü bu yolla ele alınmış olmuyor.
+
+Ayrıntılar 3.5'te.
 
 ---
 
@@ -77,7 +103,11 @@
 1. **"Porno beni ilişkisiz bıraktı."** Kanıt bunu desteklemiyor.
    - ABD'de seks sıklığındaki düşüş, porno kullanımıyla bağlantılı bulunmadı; düşüş en çok porno izlemeyenlerde görüldü.
    - İsviçre'de 26 yaşında hiç partneri olmamış kişilerin porno kullanmış olma olasılığı daha düşüktü (OR 0,67). OR (olasılık oranı), bir grubun öbürüne göre bir şeyi yaşama olasılığını gösterir; 1'in altı "daha az olası" demektir.
-   - Hırvatistan'daki iki ergen panelinde (aynı gençlerin yıllarca izlendiği çalışmalar) erkeklerde porno ile ilk ilişki arasında ilişki yoktu. <!--C3-YON-->
+   - Hırvatistan'daki iki ergen panelinde (aynı gençlerin yıllarca izlendiği çalışmalar) erkeklerde porno ile ilk ilişki arasında ilişki yoktu.
+   - İsviçre çalışmasında hiç ilişki yaşamamış erkeklerin en sık gerekçesi "fırsat olmadı"ydı. Araştırmacılar bu grubu sosyal açıdan daha az aktif olarak tanımlıyor.
+   - ABD'de bekâr erkeklerde porno kullanımı evlenme isteğini azaltmıyor; tersine daha yüksek evlenme isteğiyle ilişkili.
+
+   Bekâr ve deneyimsiz erkekte porno sıklığının sonraki ilk ilişkiyi yordayıp yordamadığını doğrudan test eden bir izleme çalışması yok. Elimizdeki dolaylı kanıt, deneyimsizliğin asıl yordayıcısının sosyal geri çekilme ve fırsat eksikliği olduğunu gösteriyor.
 2. **"Her gece izledim, ereksiyonum bozulmuştur."** Büyük örneklemlerde izleme sıklığı ile ereksiyon arasında ilişki ya yok ya da çok zayıf (bkz. 3.2).
 3. **"24'te deneyimsiz olmak çok anormal."** Değil.
    - Türk üniversite örneklemlerinde erkeklerin %44–52'si ilişki yaşamış; yani kabaca yarısı yaşamamış.
@@ -115,7 +145,8 @@
 **Doyum, beklenti, beden**
 
 - **Doyum:** 50 çalışmalık bir meta-analizde (çok sayıda çalışmanın birleştirildiği analiz) erkeklerde daha çok porno, biraz daha düşük cinsel ve ilişki doyumuyla ilişkiliydi (r≈−0,13). r, iki şey arasındaki ilişkinin gücüdür; 0,13 küçük bir etkidir. Daha yeni bir meta-analizde erkeklerdeki fark anlamlı çıkmadı.
-- **Deneyimsizlerde etki daha güçlü olabilir:** Hollanda'da üç kez ölçülen ergenlerde porno cinsel doyumu düşürdü, düşük doyum da sonra daha çok kullanıma yol açtı. Etki, cinsel deneyimi az ya da hiç olmayanlarda daha güçlüydü. <!--C3-PV-->
+- **Deneyimsizlerde etki daha güçlü olabilir:** Hollanda'da üç kez ölçülen ergenlerde porno cinsel doyumu düşürdü, düşük doyum da sonra daha çok kullanıma yol açtı. Etki, cinsel deneyimi az ya da hiç olmayanlarda daha güçlüydü. Ancak 1.289 Hırvat ergenin altı kez ölçüldüğü bir çalışma bu doyum etkisini hiç bulamadı; yani bulgu tekrarlanmadı.
+- **Deneyimsiz erkekte beklenti:** Küçük bir çalışmada (45 istemsiz bekâr erkek) "gelecekteki partnerim benden porno oyuncusu gibi görünmemi ve performans göstermemi bekler" inancı yaygındı. Bu inanç beden ve genital imgeden memnuniyetsizlikle ilişkiliydi.
 - **Beklenti ve kaygı:** 487 üniversiteli erkekte daha çok porno şunlarla ilişkiliydi: sevişirken porno sahnelerini zihinde canlandırma, partnerden porno davranışları isteme, performans ve beden kaygısı, yakınlıktan daha az zevk alma.
 - **Penis boyutu:** İsveç'te 3.503 erkekte genital imgeyi porno değil gerçek boyut yordadı. Ortalama gerilmiş boy 12,5 cm'ydi. Pornodaki bedenler ortalamayı temsil etmez.
 - **Ahlaki çatışma:** Porno ile doyum arasındaki olumsuz ilişki dine bağlı erkeklerde daha güçlü, dine bağlılığı düşük erkeklerde neredeyse yok. Türkiye gibi dindar bir bağlamda bu önemli.
@@ -207,7 +238,7 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
 - **Ama:** ABD'de 4.363 kişinin bir yıl izlendiği çalışmada sorunlu kullanım ile sıkıntı arasındaki bağ büyük ölçüde kalıcı bir kişi özelliğinden geliyordu. Zaman içinde birinin öbürünü değiştirmesi ihmal edilebilir düzeydeydi.
 - **Kullanım güdüleri:** Sorunlu kullanımla en çok ilişkili güdüler stres azaltma ve duygusal kaçış.
 - **Evlilik:** Bir ekonomi çalışması porno ile düşük evlilik arasında nedensel bağ iddia ediyor. Başka bir panelde ise yoğun kullananlar, hiç izlemeyenlerden farklı değildi.
-- **Sonuç:** Porno büyük olasılıkla ana neden değil; kaçış ve yatıştırma işlevi gören, döngünün bir parçası. Bu yüzden yalnızca pornoyu hedeflemek yerine kaygıyı, yalnızlığı, ruh hâlini ve kaçınmayı hedeflemek daha mantıklı. <!--C3-SONUC-->
+- **Sonuç:** Porno büyük olasılıkla ana neden değil; kaçış ve yatıştırma işlevi gören, döngünün bir parçası. Bu yüzden yalnızca pornoyu hedeflemek yerine kaygıyı, yalnızlığı, ruh hâlini ve kaçınmayı hedeflemek daha mantıklı. Bekâr ve deneyimsiz erkeklerde bu yönü doğrudan test eden bir izleme çalışması bulunamadı; bu, alanda bir boşluk.
 
 **Tanı**
 
@@ -258,7 +289,13 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
   - Testosteron iddiasının kaynağı olan çalışma geri çekildi. Kalan kanıt, 10 erkekte üç hafta sonra hafif bir yükseklik; klinik anlamı yok.
   - NoFap forumlarına daha çok katılım daha fazla depresyon, kaygı ve ereksiyon güçlüğüyle ilişkiliydi. Nüks sonrası katılımcıların %28,9'u intihar düşüncesi bildirdi. Bu kesitsel bir çalışma ve yön belirsiz: sorunu fazla olanlar foruma daha çok gidiyor olabilir.
   - 14 günlük bir denemede bırakma çabası ve başarısız denemeler, kullanımdan bağımsız olarak "bağımlıyım" algısını artırdı.
-  - Tam bırakma ile azaltmayı karşılaştıran Almanya'daki büyük çalışma (PornLoS) sürüyor; sonuç henüz yok. <!--D9-KANIT-->
+  - Tam bırakma ile azaltmayı karşılaştıran Almanya'daki büyük çalışma (PornLoS) sürüyor; sonuç henüz yok.
+- **Kendi kendine araçlar:** Porno özelinde kontrollü kanıt yok; öneriler başka alışkanlıklardan aktarılıyor.
+  - 170 "porno bırakma" uygulamasının hiçbiri etkinlik ya da güvenlik kanıtına atıf yapmıyordu. Yalnızca içerik engelleyenler en çok indirilenlerdi ama kullanıcı memnuniyetinde en düşük puanı aldılar.
+  - Ergenlerde ebeveyn filtresi, cinsel içerikle karşılaşmayı pratikte değiştirmedi.
+  - "Eğer-o zaman" planlarının etkisi genel hedeflerde orta-büyük; alkol ve sigarada küçük (g=0,31).
+  - Günlük hayatta, dürtüyü bastırmaktan çok tetikleyici durumu baştan değiştirmek (ortam seçimi) hedefe ilerlemeyi yordadı.
+  - Sigarayı bırakanlarda, ilk kaymadan sonra duyulan suçluluk nüksü yordamadı. Nüksü hızlandıran şey, "yapabilirim" inancının düşmesiydi. Ders: kaymayı felaket gibi yorumlama.
 
 **Cinsel terapi ve tıbbi yol**
 
@@ -278,24 +315,237 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
 - **Kendi beklentine uygun zaman:** Almanca konuşan 181 erkekte ilk ilişki kişinin kendi beklentisine uymayan bir yaşta olduğunda olumsuz deneyim ve performans kaygısı daha sıktı. Yani "artık olmalıydı" baskısı da kaygıyı besliyor.
 - **Prezervatif:** Prezervatifle ilişkili ereksiyon kaybı genç erkeklerde yaygın. Ereksiyon ilacı kullananlarda da prezervatifle ereksiyon kaybı daha sık bildirilmiş; ilaç bu sorunu tek başına çözmüyor. Çözüm prova ve doğru beden.
 
-<!--D8-KANIT-->
+**Vekil partner terapisi ve ücretli seks**
 
-<!--D7-KANIT-->
+- **Vekil partner terapisi:** Masters ve Johnson'la başladı. 2014 tarihli bir derleme etkinliğini destekleyen yayımlanmış kanıt olmadığını yazıyor. Tek karşılaştırmalı veri vajinismuslu 32 kadından geliyor; erkeklere genellenemez. Uluslararası meslek örgütüne göre vekil partnerlerin hukuki durumu dünyanın çoğunda tanımsız. ABD'de ücret saati 125–200 dolar ve tedavi en az 30 saat sürüyor. Türkiye'de uygulamaya dair kayıt bulunamadı.
+- **İlk deneyimi seks işçisiyle yaşamak:** Sonraki ilişki ve cinsel işlevi ölçen bir izleme çalışması yok.
+  - Güney Afrika'da 43 erkekle yapılan görüşmelerde ücretli seks, performans beklentisinden muaf "güvenli" bir alan olarak anlatıldı.
+  - İngiltere'de 6.293 erkekte, partner sayısı hesaba katıldıktan sonra da ücretli seks cinsel yolla bulaşan enfeksiyon tanısıyla ilişkiliydi (aOR 2,34).
+  - Türkiye'de 199 genelev çalışanında klamidya ya da gonore %18,6, HPV %9,7 bulundu; sürekli prezervatif kullanımı %62'ydi.
+- **Hukuk:**
+  - Türk Ceza Kanunu'nun 227/2. maddesi fuhşa aracılığı ve yer sağlamayı suç sayıyor. Seks satan yetişkin ve yetişkin müşteri bu maddede cezalandırılmıyor; bilgi bir avukat sitesinden, resmî metinden doğrulanmadı.
+  - 18 yaş altıyla ilişki ağır suçtur.
+  - Anayasa Mahkemesi 16 Temmuz 2026'da genelev düzenlemesinin yasal dayanağını iptal etti (Resmî Gazete, 17 Kasım 2026). Uygulamanın ne olacağı belirsiz.
+  - ABD'nin 2025 insan ticareti raporunda Türkiye'de 183 mağdur belirlenmişti.
 
 ---
 
 ## 4. Emin olunmayanlar ve doğrulama kapsamı
 
-<!--ACIK-->
+**Emin olunmayanlar**
+
+- **Senin durumuna özgü veri yok.** Hiç partnerli deneyimi olmayan ve her gece porno izleyen 24 yaşında bir erkek için yapılmış çalışma yok. Çalışmaların çoğu cinsel olarak aktif erkeklerde yapılmış. Ereksiyon ölçeği (IIEF) yalnızca son 6 ayda seks yapmış olanlara uygulanabiliyor.
+- **Pornoyu azaltmanın ya da bırakmanın ereksiyonu ya da boşalmayı düzelttiğini gösteren kontrollü bir çalışma yok.** Bu iddia vaka raporlarına ve forum anlatılarına dayanıyor.
+- **Porno, bekâr bir erkeğin ilk ilişkisini geciktiriyor mu?** Bunu doğrudan izleyen bir çalışma yok. Raporun "porno ana neden değil" sonucu dolaylı ama tutarlı kanıta dayanıyor.
+- **Tam bırakma mı, azaltma mı?** Karşılaştıran büyük çalışma (PornLoS) sürüyor, sonucu yok.
+- **Türkiye verisi zayıf.** Ülkeyi temsil eden genç erkek verisi yok. Üniversite örneklemleri yerel ve çoğu eski (2004–2020). Uluslararası ankette Türkiye için verilen sorunlu kullanım oranı kadın-erkek ayrımı yapmıyor.
+- **Türkiye'de erişim bilgilerinin bir kısmı ikincil kaynaktan:**
+  - 2026 katılım payı ve Sağlıklı Hayat Merkezi psikolog hizmeti haber kaynağından.
+  - Devlet hastanesinde psikolog seanslarının SGK kapsamı belirsiz kaldı.
+  - TCK 227 metni avukat sitesinden alındı; Anayasa Mahkemesi kararının resmî metnine erişilemedi.
+  - "Cinsel terapist" unvanının yasal korumasız olduğu bilgisi bir sağlık sitesinden.
+- **Birincil kaynağı görülmeyen sayılar:**
+  - Danimarka'da 24 yaşında yaklaşık %6 oranı ikincil atıf.
+  - Wright 2017 meta-analizindeki r≈−0,13 ikincil kaynaktan.
+  - Harden 2012 bulgusu basın bülteni ve özetten.
+  - Huysamen çalışmasının "dörtte bir" oranı ise rapora alınmadı.
+
+**Doğrulama kapsamı**
+
+- Toplam 507 iddia satırı toplandı: 1. dalgada 413, 2. dalgada 94.
+- **Kontrol edilen 431 satır:**
+  - 350'si doğru çıktı.
+  - 80'i kısmen doğruydu ve düzeltildi. Örnekler: Jacobs 2021'in dergisi; "practice dating" yöntemi 1974 değil 1975; testosteron çalışmasının geri çekildiği; Lei ve South'un yayın yılı.
+  - 1'i yanlış çıktı ve rapora alınmadı.
+- Sonuca dayanak olan ve şaşırtıcı bulunan bütün satırlar tek tek kontrol edildi. Diğer satırlardan örneklem alındı. Örneklemde hata oranı %10'u geçen 12 konunun bütün satırları kontrol edildi. Örneklemi temiz çıkan konularda kalan 76 satır kontrol edilmedi.
+- 155 kaynak linkinin tamamı tek bir betikle denetlendi. Yayıncı sitelerinde engele takılan 9 DOI'nin varlığı Crossref kaydından doğrulandı.
+- İki bağımsız eleştirmen taslağa itiraz etti. <!--ELESTIRI-->
 
 ---
 
 ## 5. Kaynaklar
 
-<!--KAYNAK-->
+Raporda kullanılan başlıca kaynaklar. Bütün iddia defterleri (507 satır, her satırda kaynak ve birebir alıntı) `ek/dalga1_ham.json` ve `ek/dalga2_ham.json` dosyalarında.
+**Porno ve cinsel işlev**
+
+- Landripet & Štulhofer 2015, J Sex Med — porno ve genç erkeklerde cinsel güçlükler. https://pubmed.ncbi.nlm.nih.gov/25816904/
+- Grubbs & Gola 2019, J Sex Med — porno kullanımı ve erektil işlev (kesitsel + boylamsal). https://pubmed.ncbi.nlm.nih.gov/30621919/
+- Rowland ve ark. 2023 — porno sıklığı ve ED (N=3.586). https://pubmed.ncbi.nlm.nih.gov/35840678/
+- Jacobs ve ark. 2021, JMIR Public Health Surveill — online porno ve genç erkekte işlev bozukluğu. https://pmc.ncbi.nlm.nih.gov/articles/PMC8569536/
+- Berger ve ark. 2019, Military Medicine — porno tercihi ve ED. https://pubmed.ncbi.nlm.nih.gov/31132108/
+- Bőthe ve ark. 2021 — sorunlu kullanım, sıklık ve cinsel işlev (N=14.581). https://pubmed.ncbi.nlm.nih.gov/32810799/
+- Sommet & Berent 2023, Psychological Medicine — 3 dalgalı panel. https://pubmed.ncbi.nlm.nih.gov/35135634/
+- Park ve ark. 2016, Behav Sci — PIED vaka raporları. https://pubmed.ncbi.nlm.nih.gov/27527226/
+- Sistematik derleme 2013–2023 — porno ve cinsel işlev bozukluğu. https://pubmed.ncbi.nlm.nih.gov/41273571/
+- Mialon ve ark. 2012 — İsviçreli genç erkeklerde ED ve erken boşalma. https://pubmed.ncbi.nlm.nih.gov/22727073/
+- Mark ve ark. 2024 — ABD temsilî ED yaygınlığı. https://pubmed.ncbi.nlm.nih.gov/38410029/
+- Capogrosso ve ark. 2013, J Sex Med — 40 yaş altı yeni ED başvuruları. https://pubmed.ncbi.nlm.nih.gov/23651423/
+- Rowland ve ark. 2022, Sexes — porno sıklığı ve gecikmiş boşalma. https://doi.org/10.3390/sexes3010010
+- Perelman — gecikmiş boşalma ve mastürbasyon tarzı. https://pubmed.ncbi.nlm.nih.gov/27652228/
+- Çin vaka-kontrol 2025 — alışılmadık mastürbasyon ve boşalamama. https://pubmed.ncbi.nlm.nih.gov/40949434/
+- Japonya ulusal çalışma 2025 — gecikmiş boşalma ve mastürbasyon sıklığı. https://pubmed.ncbi.nlm.nih.gov/40937118/
+- Boşalma güçlüğünün kendi bildirilen nedenleri (351 erkek). https://pmc.ncbi.nlm.nih.gov/articles/PMC10318491/
+- Rowland ve ark. 2021 — mastürbasyon ve partnerli seksta işlev farkı. https://pubmed.ncbi.nlm.nih.gov/34627718/
+- Wright ve ark. 2017, Hum Commun Res — porno ve doyum meta-analizi. https://doi.org/10.1111/hcre.12108
+- Abdi ve ark. 2025 — porno ve cinsel doyum meta-analizi. https://pubmed.ncbi.nlm.nih.gov/39267458/
+- Peter & Valkenburg 2009, Hum Commun Res — ergenlerde porno ve doyum. https://doi.org/10.1111/j.1468-2958.2009.01343.x
+- Milas, Wright & Štulhofer 2020 — Hırvat ergen paneli, doyum. https://pubmed.ncbi.nlm.nih.gov/31042055/
+- Sun ve ark. 2016, Arch Sex Behav — porno ve erkek cinsel senaryoları. https://pubmed.ncbi.nlm.nih.gov/25466233/
+- Sparks & Mooney 2026 — incel erkeklerde porno algısı ve beden imgesi. https://pubmed.ncbi.nlm.nih.gov/41672609/
+- Hustad ve ark. 2022 — İsveç, genital imge ve porno. https://pubmed.ncbi.nlm.nih.gov/35853798/
+- Hald & Malamuth 2008, Arch Sex Behav — algılanan etkiler. https://pubmed.ncbi.nlm.nih.gov/17851749/
+- Perry & Whitehead 2019 — dindarlık, porno ve doyum. https://pubmed.ncbi.nlm.nih.gov/29377724/
+- ABD temsilî anket — gençlerin yararlı bulduğu seks bilgisi kaynakları. https://pubmed.ncbi.nlm.nih.gov/33398696/
+- Kühn & Gallinat 2014, JAMA Psychiatry — beyin yapısı ve porno. https://pubmed.ncbi.nlm.nih.gov/24871202/
+- Voon ve ark. 2014, PLoS One — ipucu tepkisi. https://pubmed.ncbi.nlm.nih.gov/25013940/
+- Gola ve ark. 2017, Neuropsychopharmacology — ventral striatum. https://pubmed.ncbi.nlm.nih.gov/28409565/
+- Markert ve ark. 2021 — sağlıklı erkeklerde ödül tepkisi. https://pubmed.ncbi.nlm.nih.gov/33822748/
+- Disiplinlerarası derleme 2026, J Behav Addict — CSBD/PPU. https://pmc.ncbi.nlm.nih.gov/articles/PMC13132360/
+
+**Yaygınlık ve etiyoloji**
+
+- Ueda ve ark. 2020, JAMA Netw Open — ABD'de cinsel etkinsizlik eğilimleri. https://pubmed.ncbi.nlm.nih.gov/32530470/
+- Twenge ve ark. 2017, Arch Sex Behav — kuşaklar ve cinsel etkinsizlik. https://pubmed.ncbi.nlm.nih.gov/27480753/
+- Haydon ve ark. 2014, Arch Sex Behav — yetişkin deneyimsizliğinin yordayıcıları. https://pubmed.ncbi.nlm.nih.gov/23900992/
+- Natsal-4 2025/26 — İngiltere'de cinsel davranış eğilimleri. https://pubmed.ncbi.nlm.nih.gov/43078112/
+- Natsal anketler arası yanlılık çalışması 2026. https://pubmed.ncbi.nlm.nih.gov/42791074/
+- Natsal-4 — cinsel iyi oluş. https://pubmed.ncbi.nlm.nih.gov/43078113/
+- Ghaznavi ve ark. 2019, BMC Public Health — Japonya'da deneyimsizlik. https://pubmed.ncbi.nlm.nih.gov/30955502/
+- Meuwly ve ark. 2021 — İsviçre'de 26 yaşında bakireler. https://pubmed.ncbi.nlm.nih.gov/34404502/
+- Hansen & Laursen 2024 — Danimarka'da geç başlangıç (ikincil atıf: Knudsen 2007). https://doi.org/10.1002/sgp2.12095
+- Barzeva ve ark. 2021 — TRAILS, sosyal geri çekilme ve romantik ilişki. https://pubmed.ncbi.nlm.nih.gov/34251571/
+- Abdellaoui ve ark. 2025, PNAS — hiç seks yapmamış olmanın yordayıcıları. https://pubmed.ncbi.nlm.nih.gov/40956885/
+- Heterososyal kaygı ve cinsel deneyim (1983). https://pubmed.ncbi.nlm.nih.gov/6663447/
+- Weir ve ark. 2021 — otistik yetişkinlerde cinsellik. https://pubmed.ncbi.nlm.nih.gov/34536071/
+- Costello ve ark. — incel erkeklerde ruh sağlığı (İngiltere İçişleri raporu). https://www.gov.uk/government/publications/predicting-harm-among-incels-involuntary-celibates/predicting-harm-among-incels-involuntary-celibates-the-roles-of-mental-health-ideological-belief-and-social-networking-accessible
+- Gesselman, Webster & Garcia 2017, J Sex Res — deneyimsizlik damgası. https://pubmed.ncbi.nlm.nih.gov/26983793/
+- Kanada nitel çalışma — 20–29 yaş deneyimsizler. https://pubmed.ncbi.nlm.nih.gov/36659902/
+- Bozick 2021 — NSFG, ABD'de cinsel etkinsizlik. https://pubmed.ncbi.nlm.nih.gov/34836481/
+- South & Lei 2021, Socius — gençlerde gündelik seks. https://doi.org/10.1177/2378023121996854
+- Lei & South 2020, J Marriage Fam — seksteki düşüşün açıklamaları. https://doi.org/10.1111/jomf.12723
+- Eurostat — ebeveyn evinden ayrılma yaşı. https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table
+- TÜİK Evlenme ve Boşanma İstatistikleri 2024 (ikincil sayfa). https://www.alomaliye.com/2025/02/24/evlenme-ve-bosanma-istatistikleri-2024/
+- Dicle Üniversitesi öğrencileri — evlilik öncesi cinsellik ve bekâret. https://pubmed.ncbi.nlm.nih.gov/21476174/
+- Trakya Üniversitesi öğrencileri — cinsel deneyim. https://pubmed.ncbi.nlm.nih.gov/19230443/
+- Konya'da üniversite öğrencileri 2019–20 — cinsel deneyim. https://dergipark.org.tr/tr/download/article-file/1416731
+- Sakallı-Uğurlu & Glick 2003 — cinsiyetçilik ve evlilik öncesi seks. https://pubmed.ncbi.nlm.nih.gov/14533024/
+- Bruch & Newman 2018, Science Advances — çevrimiçi flörtte hiyerarşi. https://pmc.ncbi.nlm.nih.gov/articles/PMC6082652
+- Mills ve ark. 2021, Nat Hum Behav — ilk cinsel ilişki yaşı GWAS. https://pubmed.ncbi.nlm.nih.gov/34211149/
+- Day ve ark. 2016, Nat Genet — üreme başlangıcının belirleyicileri. https://pubmed.ncbi.nlm.nih.gov/27089180/
+- Dunne ve ark. 1997 — ikizlerde ilk ilişki yaşı kalıtsallığı. https://profiles.wustl.edu/en/publications/genetic-and-environmental-contributions-to-variance-in-age-at-fir/
+- Harden 2012, Psychol Sci — ilk ilişki yaşı ve yetişkin ilişkiler (basın bülteni). https://www.psychologicalscience.org/news/releases/does-true-love-wait-age-of-first-sexual-experience-predicts-romantic-outcomes-in-adulthood.html
+- Sandfort ve ark. 2008 — geç başlangıç ve cinsel sorunlar. https://pmc.ncbi.nlm.nih.gov/articles/PMC2156059/
+- Peragine ve ark. 2022 — ilk ilişki zamanlaması ve cinsel güçlükler. https://pubmed.ncbi.nlm.nih.gov/35858902/
+- Hansen & Laursen 2024 — geç başlayanlarla nitel görüşmeler. https://vbn.aau.dk/ws/files/715468309/Hansen_Laursen_2024_._Late_sexual_debut_A_qualitative_interview_study.pdf
+
+**Porno: yön ve tanı**
+
+- Regnerus, Price & Gordon 2017, Arch Sex Behav — mastürbasyon ve partnerli seks. https://pubmed.ncbi.nlm.nih.gov/28341933/
+- Natsal 2/3 — mastürbasyon ve partnerli seks. https://pubmed.ncbi.nlm.nih.gov/40932457/
+- İsviçre C-SURF kohortu — davranışsal bağımlılıklar ve ruh sağlığı. https://pmc.ncbi.nlm.nih.gov/articles/PMC12486285/
+- Polonya paneli — yalnızlık ve sorunlu siber-seks. https://pubmed.ncbi.nlm.nih.gov/41270313/
+- Kaliforniya genç yetişkin kohortu — depresyon, kaygı ve porno. https://pubmed.ncbi.nlm.nih.gov/39485607/
+- ABD 3 dalgalı çalışma — sorunlu kullanım ve sıkıntı. https://pubmed.ncbi.nlm.nih.gov/40483829/
+- Matković ve ark. 2018 — Hırvat ergen panelleri, ilk ilişki. https://pubmed.ncbi.nlm.nih.gov/29503032/
+- Twenge ve ark. 2017, Arch Sex Behav — seks sıklığındaki düşüş. https://pubmed.ncbi.nlm.nih.gov/28265779/
+- Malcolm & Naufal 2016, Eastern Econ J — internet, porno ve evlilik. https://ideas.repec.org/a/pal/easeco/v42y2016i3p317-334.html
+- Perry & Longest 2019 — porno ve evliliğe geçiş. https://doi.org/10.1007/s12119-018-09581-4
+- Perry 2020 — bekâr erkeklerde porno ve evlenme isteği. https://pubmed.ncbi.nlm.nih.gov/32761283/
+- Willoughby ve ark. 2018 — porno kullanım yörüngeleri. https://pubmed.ncbi.nlm.nih.gov/28972398/
+- Porno kullanım güdüleri ve sorunlu kullanım. https://pubmed.ncbi.nlm.nih.gov/32730047/
+- ICD-11 6C72 Kompulsif Cinsel Davranış Bozukluğu (yansı sayfa). https://www.findacode.com/icd-11/code-1630268048.html
+- DSM-5 ve hiperseksüel bozukluk — sistematik derleme. https://pubmed.ncbi.nlm.nih.gov/28041854/
+- Dickenson ve ark. 2018, JAMA Netw Open — ABD'de CSBD sıkıntısı. https://pubmed.ncbi.nlm.nih.gov/30646355/
+- Briken ve ark. 2022 — Almanya'da CSBD yaygınlığı. https://pubmed.ncbi.nlm.nih.gov/36006765/
+- Bőthe ve ark. 2024, Addiction — 42 ülkelik Uluslararası Seks Anketi. https://pubmed.ncbi.nlm.nih.gov/38413365/
+- Bőthe ve ark. 2020 — sık kullanım ve sorunlu kullanım profilleri. https://pubmed.ncbi.nlm.nih.gov/32033863/
+- Grubbs ve ark. 2015 — algılanan bağımlılık ve sıkıntı. https://pubmed.ncbi.nlm.nih.gov/26372200/
+- Grubbs ve ark. 2018 — algılanan bağımlılık ve sonraki kullanım. https://pubmed.ncbi.nlm.nih.gov/29494859/
+- Grubbs ve ark. 2018 — ahlaki onaylamama ve algılanan bağımlılık. https://pubmed.ncbi.nlm.nih.gov/28833800/
+
+**Müdahaleler**
+
+- López-Pinar, Esparza-Reig & Bőthe 2025 — PPU psikoterapisi meta-analizi. https://pubmed.ncbi.nlm.nih.gov/40126561/
+- GRADE sistematik derleme 2024 — PPU tedavileri. https://pubmed.ncbi.nlm.nih.gov/37880509/
+- Hallberg ve ark. 2019, J Sex Med — grup BDT RCT. https://pubmed.ncbi.nlm.nih.gov/30956109/
+- Crosby & Twohig 2016, Behav Ther — ACT RCT. https://pubmed.ncbi.nlm.nih.gov/27157029/
+- Bőthe ve ark. 2021 — Hands-off çevrimiçi müdahale. https://pubmed.ncbi.nlm.nih.gov/34727088/
+- Lew-Starowicz ve ark. 2022 — paroksetin ve naltrekson RCT. https://pmc.ncbi.nlm.nih.gov/articles/PMC9453901/
+- Borgogna ve ark. 2024 — CSBD ilaç tedavisi derlemesi. https://pubmed.ncbi.nlm.nih.gov/38047874/
+- WFSBP kılavuzu — CSBD tedavisi. https://pubmed.ncbi.nlm.nih.gov/37522807/
+- Fernandez ve ark. 2023, Arch Sex Behav — 7 günlük yoksunluk RCT. https://pubmed.ncbi.nlm.nih.gov/36652136/
+- Garas ve ark. 2025, J Sex Med — No Nut November. https://academic.oup.com/jsm/article/22/9/1649/8215410
+- Jiang ve ark. 2003 — geri çekilmiş testosteron çalışması. https://pubmed.ncbi.nlm.nih.gov/12659241/
+- Exton ve ark. 2001 — cinsel yoksunluk ve testosteron. https://pubmed.ncbi.nlm.nih.gov/11760788/
+- Prause & Binnie 2023 — reboot forumları ve sağlık. https://journals.sagepub.com/doi/abs/10.1177/13634607231157070
+- Fernandez ve ark. 2017 — yoksunluk çabası ve algılanan kompulsiflik. https://doi.org/10.1080/10720162.2017.1344166
+- PornLoS RCT protokolü 2024. https://pubmed.ncbi.nlm.nih.gov/39235861/
+- Henry ve ark. 2022 — porno bağımlılığı uygulamaları içerik analizi. https://pubmed.ncbi.nlm.nih.gov/36227634/
+- Ebeveyn internet filtreleri ve cinsel içerikle karşılaşma 2018. https://pubmed.ncbi.nlm.nih.gov/29995533/
+- Kraus ve ark. 2017 — kaçınma öz-yeterliği ve riskli durumlar. https://pubmed.ncbi.nlm.nih.gov/28889754/
+- Eğer-o zaman planları ve madde kullanımı meta-analizi 2020. https://pubmed.ncbi.nlm.nih.gov/32622228/
+- Bowen & Marlatt 2009 — dürtü sörfü ve sigara. https://pubmed.ncbi.nlm.nih.gov/20025372/
+- Kayma sonrası atıflar ve nüks (sigara) 2011. https://pubmed.ncbi.nlm.nih.gov/21787035/
+- Uykusuzluk ve sorunlu porno kullanımı 2025. https://pubmed.ncbi.nlm.nih.gov/40435138/
+- Yatakta telefon kısıtlama RCT 2023. https://pubmed.ncbi.nlm.nih.gov/37542973/
+- NICE CG159 — sosyal kaygı bozukluğu kılavuzu. https://www.nice.org.uk/guidance/cg159/chapter/Recommendations
+- Mayo-Wilson ve ark. 2014, Lancet Psychiatry — ağ meta-analizi. https://pubmed.ncbi.nlm.nih.gov/26361000/
+- Cuijpers ve ark. 2025 — BDT etkisi ve kontrol türü. https://pubmed.ncbi.nlm.nih.gov/40238104/
+- Clark ve ark. 2023 — internet bilişsel terapi RCT. https://pubmed.ncbi.nlm.nih.gov/35835726/
+- Titov ve ark. 2008/9 — destekli ve desteksiz internet BDT. https://pubmed.ncbi.nlm.nih.gov/19016091/
+- Springer ve ark. 2018 — BDT sonrası remisyon oranları. https://pubmed.ncbi.nlm.nih.gov/29576326/
+- Haemmerlie & Montgomery 1982 — heterososyal kaygı ve gerçek etkileşim. https://scholarsmine.mst.edu/psysci_facwork/61
+- Project Relate 2026 — dijital romantik beceri programı RCT. https://doi.org/10.1177/01650254251414337
+- Sosyal kaygı ve flört günlük çalışması 2024. https://pubmed.ncbi.nlm.nih.gov/39270372/
+- EAU Cinsel ve Üreme Sağlığı Kılavuzu — ED yönetimi. https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction
+- EAU Cinsel ve Üreme Sağlığı Kılavuzu — boşalma bozuklukları. https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/disorders-of-ejaculation
+- Melnik ve ark. 2007, Cochrane — ED'de psikososyal müdahaleler. https://pubmed.ncbi.nlm.nih.gov/17636774/
+- Tadalafil ve ilk ilişki başarısızlığı RCT (Çin). https://pubmed.ncbi.nlm.nih.gov/29722944/
+- AUA/SMSNA — boşalma bozuklukları kılavuzu. https://www.auanet.org/guidelines-and-quality/guidelines/disorders-of-ejaculation
+- Sanders ve ark. 2015 — prezervatifle ilişkili ereksiyon sorunları. https://pubmed.ncbi.nlm.nih.gov/26279414/
+- PDE5i kullanımı ve prezervatif sorunları 2009. https://pubmed.ncbi.nlm.nih.gov/19453932/
+- Santtila ve ark. 2009 — Fin ikizlerde ilk ilişki deneyimi. https://pubmed.ncbi.nlm.nih.gov/19266379/
+- Fin erkeklerde ereksiyon sorunlarının seyri 2012. https://pubmed.ncbi.nlm.nih.gov/22712819/
+- Natsal-3 — 16–21 yaşta cinsel işlev sorunları. https://pubmed.ncbi.nlm.nih.gov/27496078/
+- Palmer ve ark. 2017 — ilk ilişkide cinsel yeterlilik. https://pmc.ncbi.nlm.nih.gov/articles/PMC5214675/
+- Almanca konuşan erkeklerde bekâret kaybı deneyimi 2021. https://pubmed.ncbi.nlm.nih.gov/34387143/
+
+**Türkiye: erişim, hukuk ve veriler**
+
+- Bőthe ve ark. 2024 (Türkiye tablosu) — tam metin. https://uhra.herts.ac.uk/id/eprint/10999/1/add.16431.pdf
+- Kircaburun ve ark. 2023 — Türkiye'de seks bağımlılığı riski. https://doi.org/10.1007/s12144-021-01632-8
+- Kazan Kizilkurt ve ark. 2024 — Türk genç erkeklerde porno ve psikojenik ED. https://pubmed.ncbi.nlm.nih.gov/38052977/
+- SUT (işlenmiş metin) — SGK ilaç ödeme kuralları. https://md.teyit.org/file/1609935830209-03032020-degisiklik-tebligi-islenmis-guncel-2013-sut.pdf
+- Androloji Bülteni 2022 — PDE5i kullanımı ve maliyet. https://doi.org/10.24898/tandro.2022.78095
+- NTV/AA, Ağustos 2026 — Sağlıklı Hayat Merkezlerinde ücretsiz psikolog. https://www.ntv.com.tr/saglik/galeri-saglikta-uzaktan-donem-basladi-artik-bu-bolumler-icin-hastaneye-gitmeye-gerek-yok-81-ilde-ucretsiz-1735929
+- Memurlar.net — 2026 katılım payları. https://www.memurlar.net/haber/1171631/tedavilerde-hasta-katilim-payi-tutarlari-artirildi.html
+- TRSM Yönergesi 2011. https://www.lexpera.com.tr/mevzuat/yonergeler/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge-9453
+- CETAD — Cinsel Terapist Listesi. https://cetad.org.tr/cetad-terapist-listesi
+- Bianet 2004 — CETAD'ın kuruluşu. https://bianet.org/haber/cinsellik-egitimi-ilk-mezunlarini-verdi-35347
+- Soykan ve ark. 2003 — Liebowitz Sosyal Kaygı Ölçeği Türkçe. https://pubmed.ncbi.nlm.nih.gov/14765570/
+- Konkan ve ark. 2013 — GAD-7 Türkçe. https://doi.org/10.4274/npa.y6308
+- Sarı ve ark. 2016 — PHQ-9 Türkçe. https://avesis.ogu.edu.tr/yayin/ca1eb04f-c519-4256-afea-2ce098caa4cb/turkish-reliability-of-the-patient-health-questionnaire-9
+- Siber Pornografi Kullanım Envanteri-9 Türkçe. https://dergipark.org.tr/tr/pub/bagimli/article/1243882
+- Rosenbaum, Aloni & Heruti 2014, J Sex Med — vekil partner terapisi. https://pubmed.ncbi.nlm.nih.gov/24261932/
+- IPSA — vekil partnerlerin hukuki durumu. https://www.surrogatetherapy.org/legal-status
+- IPSA — ücret ve süre. https://www.surrogatetherapy.org/fees-and-length-of-therapy
+- Huysamen 2020 — ücretli seks ve erkeklerin anlatıları. https://pubmed.ncbi.nlm.nih.gov/31408363/
+- Jones ve ark. 2015, Natsal-3 — seks için ödeme yapan erkekler. https://pubmed.ncbi.nlm.nih.gov/25404706/
+- Türkiye'de genelev çalışanlarında CYBE 2009. https://pubmed.ncbi.nlm.nih.gov/19566023/
+- TCK 227 metni (avukat sitesi). https://barandogan.av.tr/blog/mevzuat/tck-madde-227-fuhus-sucu.html
+- Hukuki Haber — AYM 1593/128 iptal kararı. https://www.hukukihaber.net/1593-sayili-umumi-hifzissihha-kanununun-128-maddesine-iliskin-itiraz-basvurulari-hakkinda-karar
+- ABD 2025 İnsan Ticareti Raporu — Türkiye. https://www.ecoi.net/de/dokument/2130565.html
 
 ---
 
 ## 6. Devam notu
 
-<!--DEVAM-->
+1. **Soru:** Her gece porno izleyen, 24 yaşına kadar partnerli cinsel deneyimi olmamış erkek. Porno işlevi nasıl etkiliyor, neden ilişki olmadı, etiyoloji ne, nasıl kırılır?
+2. **Bulgu:** Porno sıklığı ana neden değil. Risk işaretleri sorunlu kullanım, pornoyu gerçek sekse tercih ve mastürbasyon tarzı. Etiyoloji çok etkenli: mizaç ve sosyal kaygı, Türkiye'nin yapısal koşulları, kaçınma döngüsü.
+3. **Öneri:** Önce kendini tara, sonra sosyal kaygıya özel BDT ve kademeli maruz bırakma. Pornoyu yasaklama, azalt; mastürbasyonu gerçek sekse yaklaştır; gerekirse üroloji ve CETAD listesinden bir cinsel terapist.
+4. **Dosyalar:** Bu rapor `RAPOR.md`. İddia defterleri ve doğrulama kararları `ek/dalga1_ham.json` (16 konu) ve `ek/dalga2_ham.json` (4 konu). Konu anahtarları a1…d9; doğrulama durumu her satırın "d" alanında (D doğru, K düzeltildi, Y yanlış, - kontrol edilmedi).
+5. **Açık kalanlar:** PornLoS RCT sonucu (bırakma mı, azaltma mı); Türkiye'de psikolog seanslarının SGK kapsamı; AYM genelev kararının uygulaması.
+
+---
+
+*Maliyet: Seviye L+ · 54 Opus ajanı: 20 üretici, 32 doğrulayıcı, 2 eleştirmen · ayrıca ilk plandaki 5 Sonnet ajanı senin isteğinle durduruldu, çıktısı kullanılmadı · 2 üretim dalgası + doğrulama + 1 eleştiri turu · kontrol noktasını geçen 1 ajan (Türkiye erişim ajanı 38/35: SUT tam metnini aradı) · başta verilen 35–45 ajan tahmini aşıldı: protokol gereği örneklem hatası %10'u geçen 12 konuda defterin tamamı ayrıca doğrulandı.*
