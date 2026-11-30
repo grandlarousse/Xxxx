@@ -5,3 +5,4 @@ __pycache__/
 ek/backtest/*/ara/
 *.pkl
 *.parquet
+veri_genis/
