@@ -40,7 +40,8 @@ def dosya_adi(sembol):
 
 @functools.lru_cache(maxsize=1)
 def meta():
-    m = pd.read_csv(os.path.join(VERI, "meta.csv"))
+    m = pd.read_csv(os.path.join(VERI, "meta.csv"), keep_default_na=False)  # "NA" gibi semboller NaN'a dönmesin
+    m["n"] = pd.to_numeric(m["n"], errors="coerce")
     m = m[m["n"] >= 60].set_index("sembol")  # 1 satırlık bozuk seriler dışarıda
     return m
 

@@ -37,6 +37,7 @@ VG = os.path.join(KOK, "veri_genis")
 CIK = os.path.join(KOK, "ek", "backtest", "genis")
 o.VERI = VG  # ortak kütüphane genişletilmiş veriyi okusun
 BAS = "2007-01-01"
+SON = "2026-11-27"  # 30.11.2026 indirmesinde son çubuk seans içi (yarım gün): dışarıda
 TASARIM = {"A": ("2008-01-01", "2018-12-31", "2019-01-01", "2026-12-31"),
            "B": ("2019-01-01", "2022-12-31", "2023-01-01", "2026-12-31")}
 
@@ -48,15 +49,15 @@ def log(*a):
 # ------------------------------------------------------------------------------------------------ hazırlık
 def hazirla():
     os.makedirs(CIK, exist_ok=True)
-    m = pd.read_csv(os.path.join(VG, "meta.csv"))
-    eski = pd.read_csv(os.path.join(KOK, "veri", "meta.csv"))[["sembol", "gruplar"]]
+    m = pd.read_csv(os.path.join(VG, "meta.csv"), keep_default_na=False, na_values={"n": [""]})
+    eski = pd.read_csv(os.path.join(KOK, "veri", "meta.csv"), keep_default_na=False)[["sembol", "gruplar"]]
     if "gruplar" not in m.columns:
         m = m.merge(eski, on="sembol", how="left")
         m["gruplar"] = m["gruplar"].fillna("")
         m.to_csv(os.path.join(VG, "meta.csv"), index=False)
     m = m[m.n >= 60].set_index("sembol")
     tk = o.takvim()
-    tk = tk[tk >= BAS]
+    tk = tk[(tk >= BAS) & (tk <= SON)]
     abd = m[m.saat_dilimi == "America/New_York"]
     abd = abd[abd.tur.isin(["EQUITY", "ETF"])]
     kaldiracli = {s for s in abd.index if o.kaldiracli(s)}
@@ -140,7 +141,10 @@ def yukle():
 
 
 def matrisler(Za, Zd, hok, ook):
-    """Öncü matrisi X (T x N) ve hedef matrisleri F1, F3 (T x M) (NaN = gözlem yok)."""
+    """Öncü matrisi X (T x N) ve hedef matrisleri F1, F3 (T x M) (NaN = gözlem yok). Sonsuz değerler (işlem görmeyen
+    günlerde standart sapma 0) NaN yapılır; yoksa kırpma onları +-5'lik sahte sinyale çevirirdi."""
+    Za = np.where(np.isfinite(Za), Za, np.nan)
+    Zd = np.where(np.isfinite(Zd), Zd, np.nan)
     Xa = np.where(ook, Za, np.nan)
     X = np.concatenate([Xa, Zd], axis=1)
     X = np.clip(X, -5, 5)
@@ -152,6 +156,18 @@ def matrisler(Za, Zd, hok, ook):
     F1 = np.where(hok, F1, np.nan)
     F3 = np.where(hok, F3, np.nan)
     return X.astype(np.float32), F1.astype(np.float32), F3.astype(np.float32)
+
+
+def alt_kume(Za, Zd, hok, ook, ac, dc, min_gun=300):
+    """X, F1, F3'ü üretir ve en az `min_gun` gözlemi olan öncü ve hedef sütunlarıyla sınırlar.
+    Dönen: X, F1, F3, Zt (hedeflerin aynı gün Z'si), oncu adları, hedef adları, hedef sütun indisleri (ac içinde)."""
+    X, F1, F3 = matrisler(Za, Zd, hok, ook)
+    oi = np.where((~np.isnan(X)).sum(0) >= min_gun)[0]
+    hi = np.where((~np.isnan(F1)).sum(0) >= min_gun)[0]
+    oncu = np.array(ac + dc)[oi]
+    hedef = np.array(ac)[hi]
+    Zt = np.where(np.isfinite(Za[:, hi]), Za[:, hi], np.nan)
+    return X[:, oi], F1[:, hi], F3[:, hi], Zt, oncu, hedef, hi
 
 
 def tara_pencere(X, F, i0, i1, lag=0, min_n=400):
@@ -188,16 +204,16 @@ def tara():
     from scipy.stats import norm
 
     Za, Zd, hok, ook, ac, dc, gun = yukle()
-    X, F1, F3 = matrisler(Za, Zd, hok, ook)
-    oncu = np.array(ac + dc)
-    hedef = np.array(ac)
+    X, F1, F3, Zt, oncu, hedef, _ = alt_kume(Za, Zd, hok, ook, ac, dc)
+    del Za, Zd
+    gc.collect()
     N, M = len(oncu), len(hedef)
     log("öncü:", N, "hedef:", M, "gün:", len(gun))
     idx = lambda d: int(np.searchsorted(gun.values, np.datetime64(d)))  # noqa: E731
     satirlar, kalib = [], []
     for tas, (ib, ie, ob, oe) in TASARIM.items():
         i0, i1, j0, j1 = idx(ib), idx(pd.Timestamp(ie) + pd.Timedelta(days=1)), idx(ob), idx(pd.Timestamp(oe) + pd.Timedelta(days=1))
-        rho = ayni_gun_korelasyon(X, Za, i0, i1)
+        rho = ayni_gun_korelasyon(X, Zt, i0, i1)
         for ad, F, lag in (("h1", F1, 0), ("h3", F3, 2)):
             n_is, b_is, t_is = tara_pencere(X, F, i0, i1, lag, min_n=400 if tas == "A" else 300)
             n_os, b_os, t_os = tara_pencere(X, F, j0, j1, lag, min_n=300)
@@ -249,10 +265,14 @@ def yuruyen(K=5, t_min=4.0, pencere_yil=4):
     o yıl boyunca sinyal = seçilen öncülerin işaretli z ortalaması (normalize). Sinyal >= 1 -> AL, <= -1 -> SAT (ayrı raporlanır).
     Getiri: hedefin ertesi gün ham getirisi; maliyet işlem günündeki likidite dilimine göre (ortak.maliyet_serisi mantığı)."""
     Za, Zd, hok, ook, ac, dc, gun = yukle()
-    X, F1, _ = matrisler(Za, Zd, hok, ook)
+    X, F1, _, Zt, oncu, hedef, hi = alt_kume(Za, Zd, hok, ook, ac, dc)
+    hok = hok[:, hi]
+    ac = list(hedef)
+    del Za, Zd
+    gc.collect()
     N, M = X.shape[1], F1.shape[1]
-    dv = np.load(os.path.join(VG, "dv.npy"))
-    adj = None
+    ayni = oncu[:, None] == hedef[None, :]
+    dv = np.load(os.path.join(VG, "dv.npy"))[:, hi]
     # ham ertesi gün getirisi (hedef)
     m = o.meta()
     tk = pd.DatetimeIndex(gun)
@@ -268,10 +288,9 @@ def yuruyen(K=5, t_min=4.0, pencere_yil=4):
         i1 = int(np.searchsorted(gun.values, np.datetime64(f"{y}-01-01")))
         j1 = int(np.searchsorted(gun.values, np.datetime64(f"{y + 1}-01-01")))
         n, b, t = tara_pencere(X, F1, i0, i1, 0, min_n=500)
-        rho = ayni_gun_korelasyon(X, Za, i0, i1)
+        rho = ayni_gun_korelasyon(X, Zt, i0, i1)
         t[np.abs(rho) > 0.9] = np.nan
-        dd = np.arange(M)
-        t[dd, dd] = np.nan  # öncü j == hedef j (ilk M öncü ABD kâğıtlarıdır)
+        t[ayni] = np.nan
         at = np.nan_to_num(np.abs(t), nan=0.0)
         # her hedef için en iyi K öncü
         top = np.argpartition(-at, K, axis=0)[:K]  # K x M
@@ -323,7 +342,7 @@ def endustri():
     Za, Zd, hok, ook, ac, dc, gun = yukle()
     tk = pd.DatetimeIndex(gun)
     dv = pd.DataFrame(np.load(os.path.join(VG, "dv.npy")), index=tk, columns=ac)
-    Z = pd.DataFrame(Za, index=tk, columns=ac).clip(-5, 5)
+    Z = pd.DataFrame(np.where(np.isfinite(Za), Za, np.nan), index=tk, columns=ac).clip(-5, 5)
     liste = pd.read_csv(os.path.join(VG, "liste.csv"), keep_default_na=False).set_index("sembol")
     end = liste["endustri"].reindex(ac)
     gruplar = {e: [s for s in g.index] for e, g in end.groupby(end) if e and len(g) >= 6}
@@ -370,7 +389,9 @@ def guc(cift_sayisi=300, tohum=7):
     from scipy.stats import norm
 
     Za, Zd, hok, ook, ac, dc, gun = yukle()
-    X, F1, _ = matrisler(Za, Zd, hok, ook)
+    X, F1, _, _, _, _, _ = alt_kume(Za, Zd, hok, ook, ac, dc)
+    del Za, Zd
+    gc.collect()
     rng = np.random.default_rng(tohum)
     i0 = int(np.searchsorted(gun.values, np.datetime64("2008-01-01")))
     i1 = int(np.searchsorted(gun.values, np.datetime64("2019-01-01")))
