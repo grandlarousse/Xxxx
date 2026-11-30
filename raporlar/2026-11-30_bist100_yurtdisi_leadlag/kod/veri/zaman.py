@@ -35,15 +35,18 @@ TAB.update({
     "^NSEI": ("NSE", "Asia/Kolkata", [("2000-01-01", "15:30")]),
     "TRY=X": ("Yahoo FX (00:00 UTC anlık)", "UTC", [("2000-01-01", "00:00")]),  # ldate t 'kapanışı' = t 00:00 UTC
 })
-for s in ["XU100.IS", "XU030.IS", "XBANK.IS"]: TAB[s] = ("Borsa İstanbul", "Europe/Istanbul", [("2000-01-01", "17:40"), ("2015-11-30", "18:10")])
+for s in ["XU100.IS", "XU030.IS", "XBANK.IS"]: TAB[s] = ("Borsa İstanbul", "Europe/Istanbul", [("2000-01-01", "17:40"), ("2016-11-14", "18:10")])
 
 # BIST pay piyasası seans tablosu (yerel saat, Europe/Istanbul; 2016-09 öncesi DST zoneinfo ile).
 # kesim = 'gece' penceresinin bittiği an (açılış seansı emir toplama başlangıcı; muhafazakâr), surekli_bas, kapanis (kapanış seansı sonu)
 BIST_SEANS = [
-    # (başlangıç, kesim, sürekli başlangıç, sürekli bitiş, kapanış, durum)
+    # (başlangıç, kesim, sürekli başlangıç, sürekli bitiş, kapanış, durum)  — C1/A4 düzeltmesi 30.11.2026
     ("2000-01-01", "09:30", "09:30", "17:30", "17:40", "dogrulanmadi"),
-    ("2015-11-30", "09:40", "10:00", "18:00", "18:10", "son 2 yil saatlik/5dk ile dogrulandi (07:00/15:00 UTC); 2015-11..2024 dogrulanmadi"),
+    ("2015-11-30", "09:15", "09:35", "17:30", "17:40", "A4: BISTECH tek seans (öğle duraklaması var), açılış 09:15-09:35, kapanış seansı 17:30-17:40"),
+    ("2016-11-14", "09:40", "10:00", "18:00", "18:10", "A4 + son 3 ay 5 dk ile doğrulandı (kapanış 15:10 UTC)"),
 ]
+# Tokyo, Seul, Tayvan her dönemde BIST açılış emir toplamasından (en erken 06:15 UTC) önce kapanır -> 'bilinmiyor' kuralından muaf (C1)
+EXEMPT_NEAR = {"^N225", "^KS11", "^TWII"}
 UNVERIFIED_BEFORE = pd.Timestamp("2015-11-30")
 MARGIN_UNVERIFIED = pd.Timedelta(minutes=45)  # doğrulanmamış dönemde kesime ±45 dk yakın kapanış -> 'bilinmiyor' (gün-içi sayılır)
 
@@ -79,7 +82,7 @@ def bist_times(days):
         hm = _rule([(r[0], r[1 + j]) for r in BIST_SEANS], d)
         cols[name + "_utc"] = local_to_utc(d, hm, "Europe/Istanbul")
     out = pd.DataFrame(cols, index=d)
-    out["seans_dogrulandi"] = d >= pd.Timestamp("2024-11-01")
+    out["seans_dogrulandi"] = d >= pd.Timestamp("2015-11-30")
     return out
 
 

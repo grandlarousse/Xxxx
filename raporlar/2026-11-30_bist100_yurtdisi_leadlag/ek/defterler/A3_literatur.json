@@ -1,0 +1,149 @@
+[
+ {
+  "no": 1,
+  "claim": "S&P 500 İMKB'yi 4 güne kadar pozitif etkiler, tersi yok (günlük, 1987–2004)",
+  "source": "https://repository.bilkent.edu.tr/items/59540919-299e-40f9-818d-a7df294d3eb9",
+  "quote": "S&P500 returns have a positive effect on ISE returns for up to four days (sayfa özetinden)",
+  "confidence": "orta"
+ },
+ {
+  "no": 2,
+  "claim": "ABD şoklarının Türkiye'ye hem eşzamanlı hem 1 dönem gecikmeli etkisi var",
+  "source": "https://repository.bilkent.edu.tr/items/eed424c9-32bd-40bd-b2f7-38a0e10f05d7",
+  "quote": "unexpected shocks in the US stock markets have both contemporaneous and first period effects on the Turkish stock market",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 3,
+  "claim": "Getiride S&P500'den BIST100'e tek yönlü yayılım",
+  "source": "https://ideas.repec.org/h/eme/csefzz/s1569-375920190000101003.html",
+  "quote": "a one-way spillover from the S&P500 index to the BIST100 index emerged",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 4,
+  "claim": "BIST100–S&P500 koşullu korelasyon ort. ~0,20, en zayıf çift (2013–2023, kapanış)",
+  "source": "https://open.metu.edu.tr/bitstream/handle/11511/108307/thesis.pdf",
+  "quote": "the correlation oscillates around a mean of 0.20",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 5,
+  "claim": "ABD sektör bilgisi Türk sektörlerine taşar; örneklem dışı öngörü ekonomik kazanç sağlamaz",
+  "source": "https://avesis.tedu.edu.tr/yayin/a4dcbb97-932f-4c2d-a1cc-7b5d91e81a57/do-industries-lead-the-stock-market-evidence-from-an-emerging-stock-market",
+  "quote": "out-of-sample predictability cannot be exploited to extract economic gains",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 6,
+  "claim": "Kapalı piyasalarda ETF getirisi yerel gece gap'ini öngörür",
+  "source": "https://ora.ox.ac.uk/objects/uuid:ff7cb246-7307-4650-88fb-cc40a229622a/files/sbk128d32q",
+  "quote": "a one percentage point ETF return predicts a 0.197 percentage point overnight gap, with a t-statistic of 8.39",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 7,
+  "claim": "Türkiye'yi içeren MEA grubunda katsayı küçük ve anlamsız",
+  "source": "https://ora.ox.ac.uk/objects/uuid:ff7cb246-7307-4650-88fb-cc40a229622a/files/sbk128d32q",
+  "quote": "(γ = 0.068) that is not statistically significant ... (Israel, South Africa, Turkey)",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 8,
+  "claim": "Ülke ETF'leri yabancı piyasa kapalıyken ABD'ye aşırı tepki verir",
+  "source": "https://econ.biu.ac.il/sites/econ/files/shared/riedp_1-13.pdf",
+  "quote": "suggests an overreaction to US market returns when foreign markets are closed",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 9,
+  "claim": "S&P'nin Asya dayanak endekslerinin ertesi gün getirisine etkisi ort. %49",
+  "source": "https://econ.biu.ac.il/sites/econ/files/shared/riedp_1-13.pdf",
+  "quote": "On average this effect is 49%.",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 10,
+  "claim": "Avrupa dayanak endekslerinde ertesi gün etkisi ort. %38 (ETF'de %81)",
+  "source": "https://econ.biu.ac.il/sites/econ/files/shared/riedp_1-13.pdf",
+  "quote": "On average this effect is 38%.",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 11,
+  "claim": "ABD gün-içi getirisi Japonya ertesi gününü öngörür, ama maliyet ve vergiden sonra kâr yok",
+  "source": "https://ideas.repec.org/a/bla/jfinan/v45y1990i4p1297-1306.html",
+  "quote": "excess profits in Japan vanish when transactions costs and transfer taxes are included (arama özeti)",
+  "confidence": "orta"
+ },
+ {
+  "no": 12,
+  "claim": "Tokyo–NY: gündüz getirisi karşı piyasanın gece getirisiyle korele; gecikmeli taşma neredeyse yok",
+  "source": "https://www.nber.org/papers/w3911",
+  "quote": "there are no significant lagged spillovers in returns and volatilities",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 13,
+  "claim": "ABD yenilikleri diğer piyasalara hızla yayılır",
+  "source": "https://ideas.repec.org/a/cup/jfinqa/v24y1989i02p241-256_01.html",
+  "quote": "Innovations in the U.S. are rapidly transmitted to other markets in a clearly recognizable fashion.",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 14,
+  "claim": "Gecikmeli ABD getirisi gelişmiş ülkeleri aylık öngörür",
+  "source": "https://econpapers.repec.org/RePEc:bla:jfinan:v:68:y:2013:i:4:p:1633-1662",
+  "quote": "lagged U.S. returns significantly predict returns in numerous non-U.S. industrialized countries",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 15,
+  "claim": "ABD'nin öngörü rolü zamanla değişir; elastic-net ile zayıf",
+  "source": "https://i-rep.emu.edu.tr/items/32c97fff-b7a6-4b20-b7ae-2b55b0501ca2/full",
+  "quote": "its role based on the adaptive elastic net model is weak",
+  "confidence": "orta"
+ },
+ {
+  "no": 16,
+  "claim": "Asya endeks vadelileri uç ABD hareketinden sonra gün içinde ters döner; maliyet sonrası kârlı",
+  "source": "https://scholars.hkbu.edu.hk/en/publications/do-the-prices-of-stock-index-futures-in-asia-overreact-to-us-mark/",
+  "quote": "Profitable opportunities exist after considering transaction cost.",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 17,
+  "claim": "KOSPI 200'ün S&P'ye aşırı tepkisi 2000–2009'da vardı, 2009'da gece vadelisi açılınca kayboldu",
+  "source": "https://ideas.repec.org/a/taf/applec/v47y2015i54p5868-5885.html",
+  "quote": "2000–2009 aşırı tepki; gece vadelisiyle kayboldu (arama özeti, birebir değil)",
+  "confidence": "orta"
+ },
+ {
+  "no": 18,
+  "claim": "ABD ilk yarım saat getirisi 16 gelişmiş piyasada gün içi getiriyi öngörür ve işlenebilir",
+  "source": "https://ideas.repec.org/a/eee/finmar/v57y2022ics138641812100001x.html",
+  "quote": "US first half-hour return exhibits cross-country intraday predictability which is economically exploitable",
+  "confidence": "orta"
+ },
+ {
+  "no": 19,
+  "claim": "Turkcell'in fiyat keşfi ağırlıkla NYSE'de; ortak işlem saati dar",
+  "source": "https://ideas.repec.org/a/mes/emfitr/v51y2015i1p247-258.html",
+  "quote": "overlapping period extends to two hours ... only a two-week period",
+  "confidence": "orta"
+ },
+ {
+  "no": 20,
+  "claim": "VİOP akşam seansı 19:00–23:00; endeks vadelileri işlem görür",
+  "source": "https://infoyatirim.com/blog/kesfet/viop-aksam-seansi-hakkinda-bilinmesi-gerekenler",
+  "quote": "19:00-23:00 saatleri arasında",
+  "confidence": "orta"
+ },
+ {
+  "no": 21,
+  "claim": "BIST'te açılış çağrı seansı açılış getirisini düşürüp oynaklığı artırdı (2006–2012)",
+  "source": "https://ideas.repec.org/a/bdd/journl/v9y2015i1p103-126.html",
+  "quote": "opening call session significantly decreased average return while increasing volatility (arama özeti)",
+  "confidence": "orta"
+ }
+]

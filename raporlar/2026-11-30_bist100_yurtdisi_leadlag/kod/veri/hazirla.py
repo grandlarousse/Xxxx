@@ -19,7 +19,8 @@ for s, k in [("XU100.IS", "XU100"), ("XU030.IS", "XU030"), ("XBANK.IS", "XBANK")
     d = ortak.load_daily(s); b[k] = d
     Q[f"{k}_tatil_kopya_atilan"] = d.attrs["n_tatil_kopya"]
 x = b["XU100"]
-cal = x.index
+# C1: 2023-02-08 işlemleri iptal edildi -> takvimden at; 02-07 -> 02-15 tek pencere
+cal = x.index[x.index != pd.Timestamp("2023-02-08")]
 bt = zaman.bist_times(cal)
 G = pd.DataFrame(index=cal); G.index.name = "d"
 for k in ["XU100", "XU030"]:
@@ -29,6 +30,7 @@ for k in ["XU100", "XU030"]:
     G[f"{k}_gap"] = np.log(d["o"] / pc); G[f"{k}_id"] = np.log(d["c"] / d["o"]); G[f"{k}_cc"] = np.log(d["c"] / pc)
     stale = (d["o"] == pc) | (d["o"] == d["c"])
     G[f"{k}_bayat_acilis"] = stale
+    G[f"{k}_islem_yok"] = (d["c"] == pc)  # C1: C == önceki C
     # aşırı değer: rejime bağlı simetrik eşik (2020-03-13 öncesi ±%20, sonrası ±%10; endeks için yalnız bayrak)
     pre = cal < pd.Timestamp("2020-03-13")
     up = np.where(pre, np.log(1.20), np.log(1.10)); dn = np.where(pre, np.log(0.80), np.log(0.90))
@@ -59,7 +61,7 @@ for s in FOR:
     j_on = i + 1                                          # aksi halde sonraki günün gece penceresi
     # doğrulanmamış dönemde kesime 45 dk yakın 'gece' kapanışı -> bilinmiyor -> gün-içi sayılır
     jj = np.clip(j_on, 0, len(cal) - 1)
-    near = (~in_day) & (j_on < len(cal)) & unver[jj] & ((kes[jj] - t) < np.timedelta64(int(zaman.MARGIN_UNVERIFIED.total_seconds() // 60), "m"))
+    near = (s not in zaman.EXEMPT_NEAR) & (~in_day) & (j_on < len(cal)) & unver[jj] & ((kes[jj] - t) < np.timedelta64(int(zaman.MARGIN_UNVERIFIED.total_seconds() // 60), "m"))
     tgt_day = np.where(in_day, i, np.where(near, jj, -1)); tgt_on = np.where(~in_day & ~near & (j_on < len(cal)), j_on, -1)
     nm = s
     on = pd.Series(r.values).groupby(tgt_on).agg(["sum", "count", "size"]); dy = pd.Series(r.values).groupby(tgt_day).agg(["sum", "count", "size"])

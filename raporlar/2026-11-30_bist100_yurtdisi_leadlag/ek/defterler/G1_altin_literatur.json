@@ -1,0 +1,191 @@
+[
+ {
+  "no": 1,
+  "claim": "Altın hisseler için ortalamada hedge, aşırı düşüşlerde güvenli liman",
+  "source": "https://econpapers.repec.org/RePEc:bla:finrev:v:45:y:2010:i:2:p:217-229",
+  "quote": "gold is a hedge against stocks on average and a safe haven in extreme stock market conditions",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 2,
+  "claim": "Güvenli liman etkisi ~15 işlem günü sürüyor",
+  "source": "https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp198.pdf",
+  "quote": "Gold is a safe haven for stocks only for 15 trading days after an extreme shock occurred",
+  "confidence": "yüksek (WP sürümü)"
+ },
+ {
+  "no": 3,
+  "claim": "Şokun ertesi günü altın alan kaybeder",
+  "source": "https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp198.pdf",
+  "quote": "investors who start purchasing gold the day after an extreme negative shock lose money after about 15 trading days",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 4,
+  "claim": "13 ülkenin 7'sinde güçlü güvenli liman; USD ölçümü bunu zayıflatıyor",
+  "source": "https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp310.pdf",
+  "quote": "evidence of the strong-form safe haven for seven of the thirteen countries",
+  "confidence": "orta (arama özeti)"
+ },
+ {
+  "no": 5,
+  "claim": "Aylık gözlemlerin %17'sinde hisse ve altın birlikte negatif",
+  "source": "https://people.duke.edu/~charvey/Research/Published_Papers/P113_The_golden_dilemma.pdf",
+  "quote": "17% of the monthly stock and gold return observations fall in Quadrant 3",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 6,
+  "claim": "10 yıllık TIPS reel getirisi ile reel altın fiyatı korelasyonu -0.82 (1997-2012)",
+  "source": "https://people.duke.edu/~charvey/Research/Published_Papers/P113_The_golden_dilemma.pdf",
+  "quote": "The correlation between 10-year TIPS real yields and the real price of gold is –0.82.",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 7,
+  "claim": "Uzun İngiltere örneğinde korelasyon -0.31",
+  "source": "https://people.duke.edu/~charvey/Research/Published_Papers/P113_The_golden_dilemma.pdf",
+  "quote": "the correlation between real yields and the real price of gold falls to –0.31",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 8,
+  "claim": "Altın fiyat keşfinde NY vadelisi daha büyük rol oynuyor (1997-2014)",
+  "source": "https://ideas.repec.org/a/wly/jfutmk/v36y2016i6p564-586.html",
+  "quote": "New York futures play a larger role",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 9,
+  "claim": "5 dakikalık aşırı S&P düşüşüne altın hızlı ve pozitif tepki veriyor",
+  "source": "https://ideas.repec.org/a/eee/finlet/v33y2020ics1544612319301448.html",
+  "quote": "extreme negative 5-min S&P500 returns lead to a positive reaction of the gold price",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 10,
+  "claim": "Hisseler satıldıkça altının negatif korelasyonu artıyor",
+  "source": "https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20448",
+  "quote": "gold's negative correlation to equities and other risk assets increases as these assets sell off",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 11,
+  "claim": "Yükselen piyasada korelasyon pozitifleşebiliyor",
+  "source": "https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20448",
+  "quote": "It can also deliver positive correlation with equities and other risk assets in positive markets",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 12,
+  "claim": "2022 ve 2025 hisse düşüşlerinde altın pozitif kaldı",
+  "source": "https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20448",
+  "quote": "gold's performance remained positive",
+  "confidence": "yüksek (yüzde verilmemiş)"
+ },
+ {
+  "no": 13,
+  "claim": "2008-09 krizinde altın USD bazında +%21",
+  "source": "https://www.gold.org/goldhub/research/gold-strategic-asset-2026-edition/20448",
+  "quote": "21% in US dollars from December 2007 to February 2009",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 14,
+  "claim": "Mart 2020'de altın teminat çağrısı satışıyla düştü",
+  "source": "https://gold.org/goldhub/research/gold-prices-swing-as-markets-sell-off",
+  "quote": "forced to sell to meet margin requirements",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 15,
+  "claim": "Mart 2020: altın 24 Şub-16 Mar arasında ~%10 düştü",
+  "source": "https://ii.co.uk/analysis-commentary/why-did-safe-haven-gold-fall-value-during-market-sell-ii512586",
+  "quote": "~10%",
+  "confidence": "orta (arama özeti)"
+ },
+ {
+  "no": 16,
+  "claim": "Mart 2026: altın -%12, 2013'ten beri en kötü ay",
+  "source": "https://www.kitco.com/news/article/2026-04-08/dissecting-what-really-happened-and-what-didnt-during-golds-iran-war",
+  "quote": "weakest month since June 2013",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 17,
+  "claim": "Mart 2026 düşüşü kaldıraç azaltma kaynaklı (WGC)",
+  "source": "https://www.kitco.com/news/article/2026-04-08/dissecting-what-really-happened-and-what-didnt-during-golds-iran-war",
+  "quote": "Elevated margin debt relative to market capitalisation probably contributed to widespread equity selling",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 18,
+  "claim": "Altın-TIPS korelasyonu 1997-2004'te %69 (işaret belirtilmemiş)",
+  "source": "https://www.rbcwealthmanagement.com/en-us/insights/golds-regime-change",
+  "quote": "the coefficient of correlation was 69%",
+  "confidence": "orta"
+ },
+ {
+  "no": 19,
+  "claim": "Korelasyon 2022-23'te %3, 2024 sonrasında %7",
+  "source": "https://www.rbcwealthmanagement.com/en-us/insights/golds-regime-change",
+  "quote": "with a correlation of just 3%",
+  "confidence": "orta (RBC hesabı)"
+ },
+ {
+  "no": 20,
+  "claim": "Merkez bankaları 2010-21'de yılda ort. 473 t, 2022-24'te >1.000 t aldı",
+  "source": "https://www.rbcwealthmanagement.com/en-us/insights/golds-regime-change",
+  "quote": "central banks purchased an average of 473 tons of gold annually",
+  "confidence": "yüksek"
+ },
+ {
+  "no": 21,
+  "claim": "2025 merkez bankası alımı 863 t (2024 revize 1.092 t)",
+  "source": "https://gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/central-banks",
+  "quote": "863t",
+  "confidence": "yüksek (arama özeti)"
+ },
+ {
+  "no": 22,
+  "claim": "52 haftalık kayan korelasyon 25 yılda -0.40 ile +0.40 bandında",
+  "source": "https://www.fisherinvestments.com/en-us/insights/market-commentary/gold-4000-isnt-foretelling-much",
+  "quote": "roughly between -0.40 and 0.40 over the past 25 years",
+  "confidence": "orta"
+ },
+ {
+  "no": 23,
+  "claim": "2026'da altın-S&P korelasyonu >0.50 (Brooks)",
+  "source": "https://www.kucoin.com/news/flash/robin-brooks-gold-and-bitcoin-correlation-surpasses-0-50-safe-haven-status-in-question",
+  "quote": ">0.50",
+  "confidence": "düşük (pencere belirsiz)"
+ },
+ {
+  "no": 24,
+  "claim": "Altın fiyatı hisse getirisini pozitif öngörüyor (aykırı kanıt)",
+  "source": "https://english.phbs.pku.edu.cn/uploadfile/2024/0530/20240530100231471.pdf",
+  "quote": "gold prices significantly and positively predict stock returns",
+  "confidence": "orta (hakemsiz WP, işlem maliyeti testi yok)"
+ },
+ {
+  "no": 25,
+  "claim": "Altın tahminine dayalı işlem kuralı maliyet sonrası al-tut'u geçmiyor",
+  "source": "https://repository.up.ac.za/bitstream/2263/45456/3/Aye_Forecasting_2015.pdf",
+  "quote": "does not lead to superior performance relative to the performance of the buy-and-hold trading strategy",
+  "confidence": "orta (arama özeti)"
+ },
+ {
+  "no": 26,
+  "claim": "2026'da kümülatif getiri: Asya saatleri +%3.4, ABD saatleri -%28.1",
+  "source": "https://www.stonex.com/en-gb/news-and-analysis/gold-outlook-asia-buys-the-dip-us-hammers-the-rip-2026-11-16",
+  "quote": "3.4% / 28.1%",
+  "confidence": "düşük (tek yıl, piyasa yorumu)"
+ },
+ {
+  "no": 27,
+  "claim": "Gün-içi şapka biçimli mevsimsellik: doğu saatlerinde yükseliş",
+  "source": "https://research.cbs.dk/en/studentProjects/gold-price-dynamics-around-the-clock/",
+  "quote": "gold appreciating during eastern trading hours",
+  "confidence": "düşük (öğrenci tezi)"
+ }
+]
