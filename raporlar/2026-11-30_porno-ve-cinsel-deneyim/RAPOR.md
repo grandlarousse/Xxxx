@@ -1,35 +1,62 @@
 # Porno, geç cinsel deneyim ve çıkış yolu
 
-30 Kasım 2026 · Seviye L+ · Kanıta dayalı araştırma raporu. Bir hekim ya da terapist muayenesinin yerini tutmaz.
+30 Kasım 2026 · Kanıta dayalı araştırma raporu. Bir hekim ya da terapist muayenesinin yerini tutmaz.
 
 ---
 
 ## 1. Kısa yanıt
 
-1. **Porno ve seks:** Her gece porno izlemek, partnerle ereksiyon ya da boşalma sorununun nedeni olarak gösterilemiyor. Büyük çalışmalarda risk, izleme sıklığıyla değil üç şeyle ilişkili: kontrolü kaybetme hissi, pornoyu gerçek sekse tercih etme ve partnerin taklit edemeyeceği bir mastürbasyon tarzı.
-2. **Neden 24'e kadar olmadı:** Tek bir neden yok. Büyük olasılıkla üç etken bir arada: mizaç (utangaçlık, sosyal kaygı), Türkiye'nin koşulları (aileyle yaşama, geç evlilik, evlilik öncesi seks normları) ve "kaçındıkça kaygının büyüdüğü" bir döngü. Porno bu döngüde daha çok yatıştırıcı ve sonuç; ana neden olduğuna dair kanıt yok.
-3. **Olağan dışı değil:** Türkiye'de üniversiteli erkeklerin kabaca yarısı hiç cinsel ilişki yaşamamış.
-4. **Nasıl kırılır:** En güçlü kanıt, sosyal kaygıyı ve kaçınmayı hedefleyen terapide ve gerçek hayatta kademeli adımlarda. Pornoyu yasaklamak yerine azalt, mastürbasyon alışkanlığını gerçek sekse yaklaştır. Ereksiyon sorunu yaşarsan ürolog ve cinsel terapiste git.
+1. **Porno ve seks:**
+   - Çoğu çalışmada izleme sıklığı ereksiyon ve boşalma sorunlarıyla ilişkisiz.
+   - Ama 20'li yaşlardaki en büyük izleme çalışmasında sık ve artan kullanım, küçük ama tutarlı biçimde daha kötü cinsel işlevle ilişkiliydi.
+   - En tutarlı risk işareti kontrolü kaybetme hissi. Pornoyu gerçek sekse tercih etmek ve kendine özgü mastürbasyon tarzı ise küçük klinik çalışmalarda öne çıkıyor.
+   - Senin gibi hiç deneyimi olmayan erkekler bu çalışmalarda az temsil ediliyor.
+2. **Neden 24'e kadar olmadı:** Tek bir neden yok. Araştırmalarda öne çıkanlar şunlar:
+   - mizaç ve sosyal kaygı,
+   - Türkiye'nin koşulları: aileyle yaşama, geç evlilik, evlilik öncesi seks normları,
+   - kaçındıkça kaygının büyüdüğü bir döngü.
+
+   Sende hangisinin ağır bastığını bir değerlendirme gösterir. Pornonun ana neden olduğuna dair kanıt yok, sonuç olduğuna dair de yok; ilişki büyük olasılıkla iki yönlü.
+3. **Olağan dışı değil:** Bazı Türk üniversitelerindeki yerel anketlerde erkek öğrencilerin kabaca yarısı hiç cinsel ilişki yaşamamıştı.
+4. **Nasıl kırılır:**
+   - Sosyal kaygın yüksekse en güçlü kanıt bilişsel davranışçı terapide (BDT). Ama BDT'nin ilk ilişkiye ulaşmayı hızlandırdığını doğrudan gösteren çalışma yok.
+   - Gerçek hayatta kademeli adımlar at.
+   - Pornoyu yasaklama, azalt.
+   - Mastürbasyon alışkanlığını gerçek sekse yaklaştır.
+   - Ereksiyon sorunu yaşarsan ürolog ve cinsel terapiste git.
 
 ---
 
 ## 2. Ne yapmalıyım
 
+> **Önce güvenlik:** Kendini öldürmeyi ya da kendine zarar vermeyi düşünüyorsan bugün en yakın acil servise git ya da 112'yi ara. 182 bir randevu hattıdır, kriz hattı değil.
+
 ### Bu hafta: durumunu ölç (yaklaşık 30 dakika, kendi başına)
 
-1. **Bedenin sağlam mı?** Sabah ereksiyonun oluyor mu? Pornosuz mastürbasyonda ereksiyon ve boşalma oluyor mu? İkisi de evetse sorun büyük olasılıkla bedensel değil, kaygı ve alışkanlıkla ilgili (tıptaki adıyla "psikojenik"). Hayırsa ya da emin değilsen bir kez üroloji (tercihen androloji) muayenesi ol. Genç erkekte de ereksiyon sorunu ileride kalp-damar riskiyle ilişkili bulunmuş.
+1. **Bedenin sağlam mı?** Sabah ereksiyonun oluyor mu? Pornosuz mastürbasyonda ereksiyon ve boşalma oluyor mu? İkisi de evetse sorun büyük olasılıkla bedensel değil, kaygı ve alışkanlıkla ilgili (tıptaki adıyla "psikojenik"). Pornosuz zorlanman tek başına bedensel bir sorun olduğunu göstermez; alışkanlıkla da ilgili olabilir. Emin değilsen bir kez üroloji (tercihen androloji) muayenesi ol. Genç erkekte de ereksiyon sorunu kalp-damar riskiyle ilişkili bulunmuş; muayene bunu dışlar.
+
+   Şunlardan biri varsa ürologa mutlaka git:
+   - cinsel isteğin belirgin azalması,
+   - penis ağrısı ya da eğriliği,
+   - şeker hastalığı belirtileri (çok su içme, sık idrara çıkma),
+   - anabolik steroid, saç dökülmesi ilacı (finasterid) ya da antidepresan kullanımı,
+   - yoğun alkol ya da madde kullanımı.
+
+   Önceki denemelerin ereksiyon kaybı ya da çok erken boşalmayla bittiyse, bu çoğu zaman performans kaygısıyla ilgilidir. O durumda en doğru başlangıç noktası bir cinsel terapist.
 2. **Porno kullanımın bir "sorun" mu?** İzleme sıklığı tek başına tanı değildir. Şu üç soruya dürüstçe yanıt ver:
    - Azaltmayı defalarca deneyip başaramadın mı?
    - Uykuna, işine ya da okuluna, ilişki fırsatlarına somut zarar veriyor mu?
    - Sıkıntın kontrolü kaybetmekten mi, yoksa değerlerinle (din, ahlak) çatışmaktan mı geliyor?
 
-   Kısa tarama ölçekleri de var: PPCS-6'da 20 ve üstü, BPS'de 4 ve üstü puan "bir uzmanla konuş" demektir, tanı değildir. Bu iki ölçeğin ayrıca geçerlik çalışması yapılmış bir Türkçe formu bulunamadı. Türkçede geçerliği gösterilmiş seçenek Siber Pornografi Kullanım Envanteri-9.
-3. **Sosyal kaygı ve ruh hâli:** Kadınlarla tanışmaktan ya da yargılanmaktan korkup kaçınıyor musun? Son iki haftada çökkünlük ya da isteksizlik var mı? Bunlar yüksekse raporun en önemli tedavi hedefi burası. Türkçe geçerliği olan ölçekler: sosyal kaygı için Liebowitz Sosyal Kaygı Ölçeği, depresyon için PHQ-9, kaygı için GAD-7 (8 ve üstü dikkat gerektirir). Bunlar tarama aracıdır; yüksek puan, bir uzmanla görüşme gerekçesidir.
+   İlk iki sorudan birine "evet" diyorsan bir uzmanla konuş. Ölçek bilgisi 3.4'te.
+3. **Sosyal kaygı ve ruh hâli:** Kadınlarla tanışmaktan ya da yargılanmaktan korkup kaçınıyor musun? Son iki haftada çökkünlük ya da isteksizlik var mı? Bunlar belirginse raporun en önemli tedavi hedefi burası.
+
+   Kendi başına iki kısa ölçek doldurabilirsin, ikisinin de Türkçe formu geçerli: depresyon için PHQ-9, kaygı için GAD-7 (8 ve üstü dikkat gerektirir). PHQ-9'un son sorusuna (ölüm ya da kendine zarar düşüncesi) 0 dışında bir yanıt verdiysen, toplam puan ne olursa olsun bu hafta bir hekimle konuş. Sosyal kaygıyı ölçen Liebowitz ölçeğinin de Türkçesi var, ama onu bir uzmanın uygulaması daha doğru.
 
 ### İlk 1–3 ay: döngüyü kır
 
-4. **Sosyal kaygı ve kaçınma için bilişsel davranışçı terapiye (BDT) başla.** BDT, düşünce ve davranış kalıplarını adım adım değiştiren, kanıtı en güçlü terapi türüdür. En iyi sonuç sosyal kaygıya özel bireysel BDT'de. Terapist destekli internet BDT'si de yüz yüzeye yakın etkili. Terapiye ulaşamıyorsan BDT temelli bir kendi kendine yardım kitabı kullan ve seni düzenli izleyen bir destekçi bul. Desteksiz programları çoğu kişi bitiremiyor.
-5. **Gerçek hayatta kademeli adımlar at.** Korktuğun sosyal durumları kolaydan zora sırala, haftada birkaç kez birini yap. Örnek sıra:
+4. **Sosyal kaygın belirginse bilişsel davranışçı terapiye (BDT) başla.** BDT, düşünce ve davranış kalıplarını adım adım değiştiren, kanıtı en güçlü terapi türüdür. Sosyal kaygı belirtilerini azalttığı iyi gösterilmiş. İlk ilişkiye ulaşmayı hızlandırdığı ise doğrudan test edilmemiş. En iyi sonuç sosyal kaygıya özel bireysel BDT'de. Terapist destekli internet BDT'si de yüz yüzeye yakın etkili. Terapiye ulaşamıyorsan BDT temelli bir kendi kendine yardım kitabı kullan ve seni düzenli izleyen bir destekçi bul. Desteksiz programları çoğu kişi bitiremiyor.
+5. **Gerçek hayatta kademeli adımlar at.** Korktuğun sosyal durumları yaz, her birine 0–10 arası bir kaygı puanı ver ve kolaydan zora sırala. Haftada birkaç kez birini yap. Örnek sıra:
    - Kadınların da olduğu bir ortama katıl: kurs, kulüp, spor, gönüllülük.
    - Orada sohbet başlat.
    - Numara iste.
@@ -37,11 +64,11 @@
 
    Amaç her seferinde "başarmak" değil, kaçınmayı bırakmak. Kendini korumak için yaptığın şeyleri de azalt: hep telefona bakmak, konuşmayı hemen kısa kesmek gibi. Flört tüyosu okumak tek başına işe yaramıyor; işe yarayan gerçek deneyim.
 6. **Pornoyu yasaklama; azalt ve yönet.**
-   - Telefonu ve bilgisayarı gece yatak odasının dışında bırak. Yatakta telefonu kısıtlamak, kontrollü bir çalışmada uyku kalitesini artırdı. Uykusuzluk da sorunlu kullanımla ilişkili.
+   - Telefonu ve bilgisayarı gece yatak odasının dışında bırak. Telefonu çalar saat olarak kullanıyorsan ucuz bir çalar saat al. Yatakta telefonu kısıtlamak, kontrollü bir çalışmada uyku kalitesini artırdı. Uykusuzluk da sorunlu kullanımla ilişkili.
    - Kendi tetikleyicilerini yaz ve her biri için bir "eğer-o zaman" planı yap. Örnek: "Eğer gece canım sıkılıp telefonu elime alırsam, o zaman salona geçip 10 dakika başka bir şey yaparım." Araştırmalarda tetikleyiciler üç kümede toplanıyor: uyarılma, can sıkıntısı ve fırsat; alkol, belli mekânlar ve kolay erişim; olumsuz duygular.
    - Dürtü geldiğinde onu bastırmaya çalışma. Fark et ve geçmesini bekle ("dürtü sörfü"). Sigarada bu yöntem dürtüyü azaltmadı ama içilen sigarayı azalttı.
    - Engelleyici uygulamalar yardımcı olabilir ama tek başına yetmez. İncelenen 170 "porno bırakma" uygulamasının hiçbiri etkinlik kanıtı göstermiyordu. Gün sayacı olan uygulamalarda dikkatli ol.
-   - 2–4 haftalık bir ara bir "deney" olarak denenebilir; kısa süreli bırakma zararsız görünüyor. Ama gün sayan, kaymayı "başarısızlık" sayan forum kültürü (NoFap) sıkıntıyı artırabiliyor. Kayma olursa kendini cezalandırma, plana geri dön.
+   - Bir haftalık bir aranın zararsız olduğu kontrollü bir çalışmada gösterildi. Daha uzun bir ara da bir "deney" olarak denenebilir. Ama gün sayan, kaymayı "başarısızlık" sayan forum kültürü (NoFap) sıkıntıyı artırabiliyor. Kayma olursa kendini cezalandırma, plana geri dön.
    - Kontrol kaybı varsa ya da pornoyu gerçek sekse tercih ediyorsan, kısa süreli bir terapi en kanıtlı seçenek. Bu terapi BDT ya da ACT (kabul ve kararlılık terapisi; dürtüyle savaşmak yerine onu fark edip değerlerine göre davranmayı öğreten bir yöntem) olabilir.
 7. **Mastürbasyon tarzını gerçek sekse yaklaştır.**
    - Daha yumuşak tut, daha yavaş ol, kayganlaştırıcı kullan.
@@ -52,15 +79,16 @@
 
 ### İlk ilişkiye hazırlık
 
-8. **Prezervatifle önceden prova yap.** Mastürbasyon sırasında prezervatif takmayı dene ve sana uyan bedeni bul. ABD'de 18–24 yaş erkeklerin yaklaşık %62'si prezervatifle ilişkili ereksiyon kaybı yaşamış. Bunun başlıca nedeni kaygı ve dikkat dağınıklığı.
+8. **Prezervatifle önceden prova yap.** Mastürbasyon sırasında prezervatif takmayı dene ve sana uyan bedeni bul. Prezervatif ve kayganlaştırıcıyı internetten ya da marketin self-servis kasasından alabilirsin. 479 kişilik bir ABD örnekleminde 18–24 yaş erkeklerin yaklaşık %62'si prezervatifle ilişkili ereksiyon kaybı yaşamıştı. Olası nedenler kaygı, dikkat dağınıklığı ve uymayan beden.
 9. **Beklentini ayarla.** İlk denemelerde ereksiyon kaybı ya da erken boşalma sık görülür ve çoğu erkekte zamanla geçer. İlk ilişkinin yaşından çok bağlamı önemli: güvendiğin ve en az senin kadar istekli bir partner, korunma, baskıyla değil kendi kararınla.
 10. **Deneyimsizliğini ilk buluşmada söylemek zorunda değilsin.** Ama bunu saklamak için ilişkilerden kaçmak döngüyü sürdürür. İlişki ilerledikçe söylemek, kaygıyı azaltır.
+11. **Rıza:** Her adımda karşındakinin istekli olup olmadığını sor ve yanıtını dinle. Pornoda görülen sert davranışlar (boğma, tokat gibi) ancak önceden açıkça konuşulup kabul edilirse yapılır. "Hayır" ya da sessizlik onay değildir.
 
 ### Ne zaman bir uzmana gitmelisin?
 
-- **Partnerle denemelerde ereksiyon ya da boşalma sorunu tekrar ediyorsa:** üroloji/androloji ve cinsel terapi. Hekim uygun görürse kısa süreli bir ereksiyon ilacını (PDE5 inhibitörü, ör. sildenafil ya da tadalafil) terapiyle birlikte kullanmak kılavuzlarda en iyi uygulama sayılıyor. Bu ilaçları reçetesiz ve tek başına kullanma.
+- **Partnerle denemelerde ereksiyon ya da boşalma sorunu tekrar ediyorsa:** üroloji/androloji ve cinsel terapi. Hekim uygun görürse kısa süreli bir ereksiyon ilacını (PDE5 inhibitörü, ör. sildenafil ya da tadalafil) terapiyle birlikte kullanmak kılavuzlarda en iyi uygulama sayılıyor. Bu ilaçları reçetesiz ve tek başına kullanma. İlaç kaygıyı geçici olarak aşmana yardım eder ama kaygıyı tedavi etmez; terapiyle birlikte ve kısa süreli düşün. Kalp için nitrat grubu ilaç kullanıyorsan bu ilaçlar tehlikelidir.
 - **Sosyal kaygı günlük hayatını kısıtlıyorsa:** psikiyatri ya da klinik psikolog (BDT).
-- **Depresyon, yoğun yalnızlık ya da kendine zarar verme düşüncen varsa:** beklemeden psikiyatriye git. Acil durumda 112'yi ara.
+- **Depresyon ya da yoğun yalnızlık varsa:** beklemeden psikiyatriye git. Kendine zarar verme düşüncesi için bölümün başındaki güvenlik notuna bak.
 
 ### Türkiye'de nereye, ne kadara?
 
@@ -81,6 +109,10 @@ Toplum Ruh Sağlığı Merkezleri (TRSM) ağır ruhsal hastalıklar (ör. şizof
 - "Bırakırsan testosteronun yükselir" gibi vaatlere ve ücretli "reboot" ya da "boşalma eğitimi" kurslarına para verme. Testosteron iddiasının dayandığı çalışma 2021'de geri çekildi.
 - Yalnızca izleme sıklığına bakarak kendine "porno bağımlısıyım" etiketi koyma. Bu etiketin kendisi sıkıntıyı artırıyor.
 
+### Değerlerinle (din, ahlak) çatışma yaşıyorsan
+
+Hedefin evlilik ya da ciddi bir ilişkiyse de yol aynı başlar: tanışmak, yakınlık kurmak, kaygıyla baş etmek. Porno konusundaki sıkıntın çoğunlukla değer çatışmasından geliyorsa bunu terapide açıkça söyle. Araştırmalar "bağımlıyım" duygusunun büyük kısmının bu çatışmadan beslendiğini gösteriyor. Amaç kendine "bağımlı" etiketi koymak değil, davranışını değerlerinle uyumlu hâle getirmek. ACT, değerlere göre davranmayı doğrudan hedefleyen bir yöntem.
+
 ### Seks işçisi ya da "vekil partner" düşünüyorsan
 
 Bazı erkekler deneyimsizliği bu yollarla kırmayı düşünüyor. Karar senin; ama olgular şunlar:
@@ -100,8 +132,8 @@ Ayrıntılar 3.5'te.
 
 ### 3.1 Düzeltilmesi gereken üç varsayım
 
-1. **"Porno beni ilişkisiz bıraktı."** Kanıt bunu desteklemiyor.
-   - ABD'de seks sıklığındaki düşüş, porno kullanımıyla bağlantılı bulunmadı; düşüş en çok porno izlemeyenlerde görüldü.
+1. **"Porno beni ilişkisiz bıraktı."** Bunu gösteren kanıt yok; dolaylı veriler de desteklemiyor. Ama hiçbiri sık izleyen yetişkin bekârlarda doğrudan test edilmedi.
+   - ABD'de tüm yetişkinlerde seks sıklığındaki düşüş, porno kullanımıyla bağlantılı bulunmadı; düşüş en çok porno izlemeyenlerde görüldü.
    - İsviçre'de 26 yaşında hiç partneri olmamış kişilerin porno kullanmış olma olasılığı daha düşüktü (OR 0,67). OR (olasılık oranı), bir grubun öbürüne göre bir şeyi yaşama olasılığını gösterir; 1'in altı "daha az olası" demektir.
    - Hırvatistan'daki iki ergen panelinde (aynı gençlerin yıllarca izlendiği çalışmalar) erkeklerde porno ile ilk ilişki arasında ilişki yoktu.
    - İsviçre çalışmasında hiç ilişki yaşamamış erkeklerin en sık gerekçesi "fırsat olmadı"ydı. Araştırmacılar bu grubu sosyal açıdan daha az aktif olarak tanımlıyor.
@@ -110,7 +142,7 @@ Ayrıntılar 3.5'te.
    Bekâr ve deneyimsiz erkekte porno sıklığının sonraki ilk ilişkiyi yordayıp yordamadığını doğrudan test eden bir izleme çalışması yok. Elimizdeki dolaylı kanıt, deneyimsizliğin asıl yordayıcısının sosyal geri çekilme ve fırsat eksikliği olduğunu gösteriyor.
 2. **"Her gece izledim, ereksiyonum bozulmuştur."** Büyük örneklemlerde izleme sıklığı ile ereksiyon arasında ilişki ya yok ya da çok zayıf (bkz. 3.2).
 3. **"24'te deneyimsiz olmak çok anormal."** Değil.
-   - Türk üniversite örneklemlerinde erkeklerin %44–52'si ilişki yaşamış; yani kabaca yarısı yaşamamış.
+   - Bazı Türk üniversitelerindeki yerel anketlerde erkek öğrencilerin %44–52'si ilişki yaşamıştı; yani kabaca yarısı yaşamamıştı. Ama bu anketler ülkeyi temsil etmiyor ve 24 yaş için ayrı veri yok.
    - Türkiye'de erkeklerin ortalama ilk evlenme yaşı 28,3, ebeveyn evinden ayrılma yaşı 29,9.
    - ABD'de 1990'larda doğanların %15'i 20–24 yaşında, 18'inden beri hiç partner yaşamamıştı.
 
@@ -123,12 +155,17 @@ Ayrıntılar 3.5'te.
 - **Sıklık tek başına risk değil:**
   - Hırvatistan, Norveç ve Portekiz'deki iki büyük çalışmada (2.737 ve 1.211 kişi) porno, genç erkeklerde ereksiyon ya da orgazm güçlüğü için önemli bir risk etkeni çıkmadı.
   - ABD'de üç örneklemde, biri bir yıl izlenmiş, yalnızca porno kullanmanın ereksiyon sorunu (ED) ile neredeyse hiç ilişkisi bulunmadı. Nedensellik kanıtı da yok (Grubbs ve Gola 2019).
-  - 30 yaş altını da içeren 3.586 kişilik çalışmada sıklık ereksiyonla ilişkisizdi; kaygı ve depresyon daha güçlü yordayıcıydı. Ama yazarlar genç ve deneyimsiz erkeklerde bir risk alt grubu olabileceğini dışlamıyor. Bu grup senin grubun.
+  - 30 yaş altını da içeren 3.586 kişilik çalışmada sıklık ereksiyonla ilişkisizdi; kaygı ve depresyon daha güçlü yordayıcıydı. Ama yazarlar genç ve deneyimsiz erkeklerde bir risk alt grubu olabileceğini dışlamıyor. Senin gibi erkekler bu çalışmalarda az temsil ediliyor.
 - **Tutarlı risk işaretleri:**
   - Macaristan ağırlıklı 14.581 kişide sorunlu kullanım cinsel işlev sorunlarıyla orta düzeyde ilişkiliydi; sıklık ise zayıf ve ters yönde ilişkiliydi.
   - Uluslararası bir ankette (18–35 yaş) gerçek seksi pornodan daha az uyarıcı bulanlarda ED olasılığı yaklaşık 2,3 kattı. Haftalık izleme süresi ise anlamlı değildi.
   - ABD'de bir askerî üroloji kliniğinde, pornolu mastürbasyonu partnerli sekse tercih edenlerin %78'inde işlev bozukluğu vardı.
-- **Aykırı bulgu:** 21.898 kişinin üç kez ölçüldüğü bir panelde, erkeklerde porno kullanımı arttıkça genel cinsel işlev biraz azaldı (β≈−0,10). β, bir değişkenin öbürüyle ilişkisinin gücüdür; 0,10 küçük bir etkidir. Bu çalışma yalnızca ereksiyonu ölçmüyor ve ters yönü (sorunu olanın daha çok izlemesi) dışlayamıyor.
+- **Aykırı ve önemli bulgu:** Senin yaş grubundaki en büyük izleme çalışması, Fransızca konuşan ülkelerde 100 binden fazla kişiyi kapsıyor; 21.898 kişi üç kez ölçüldü. Bu çalışmada erkeklerde başlangıçta yüksek olan ve zamanla artan porno kullanımı şunlarla ilişkiliydi:
+  - daha düşük cinsel öz-yeterlik (cinsellikte kendine güven),
+  - daha kötü cinsel işlev,
+  - partnerin bildirdiği daha düşük doyum.
+
+  Etki küçük (β≈−0,10). β, bir değişkenin öbürüyle ilişkisinin gücüdür; 0,10 küçük ama göz ardı edilemeyecek bir etkidir. Çalışma yalnızca ereksiyonu ölçmüyor ve ters yönü (sorunu olanın daha çok izlemesi) dışlayamıyor. Örneklem bir YouTube kanalının izleyicilerinden toplandı. Yine de "sıklık hiç önemli değil" demek bu bulguyla çelişir.
 - **Genç erkekte ED sanıldığından yaygın:** ABD'nin temsilî verisinde 18–24 yaşta %17,9, İsviçre'de 18–25 yaşta %30 (çoğu hafif). Gençlerde en tutarlı yordayıcı kötü ruh sağlığı.
 - **Sonuç:** Pornoyu bırakınca ereksiyonun düzeldiğini gösteren kontrollü çalışma yok; bu iddia vaka raporlarına dayanıyor.
 
@@ -145,7 +182,7 @@ Ayrıntılar 3.5'te.
 **Doyum, beklenti, beden**
 
 - **Doyum:** 50 çalışmalık bir meta-analizde (çok sayıda çalışmanın birleştirildiği analiz) erkeklerde daha çok porno, biraz daha düşük cinsel ve ilişki doyumuyla ilişkiliydi (r≈−0,13). r, iki şey arasındaki ilişkinin gücüdür; 0,13 küçük bir etkidir. Daha yeni bir meta-analizde erkeklerdeki fark anlamlı çıkmadı.
-- **Deneyimsizlerde etki daha güçlü olabilir:** Hollanda'da üç kez ölçülen ergenlerde porno cinsel doyumu düşürdü, düşük doyum da sonra daha çok kullanıma yol açtı. Etki, cinsel deneyimi az ya da hiç olmayanlarda daha güçlüydü. Ancak 1.289 Hırvat ergenin altı kez ölçüldüğü bir çalışma bu doyum etkisini hiç bulamadı; yani bulgu tekrarlanmadı.
+- **Deneyimsizlerde etki daha güçlü olabilir:** Hollanda'da üç kez ölçülen ergenlerde daha çok porno sonraki düşük cinsel doyumla, düşük doyum da sonraki daha çok kullanımla ilişkiliydi. Etki, cinsel deneyimi az ya da hiç olmayanlarda daha güçlüydü. Ancak 1.289 Hırvat ergenin altı kez ölçüldüğü bir çalışma bu doyum etkisini hiç bulamadı; yani bulgu tekrarlanmadı.
 - **Deneyimsiz erkekte beklenti:** Küçük bir çalışmada (45 istemsiz bekâr erkek) "gelecekteki partnerim benden porno oyuncusu gibi görünmemi ve performans göstermemi bekler" inancı yaygındı. Bu inanç beden ve genital imgeden memnuniyetsizlikle ilişkiliydi.
 - **Beklenti ve kaygı:** 487 üniversiteli erkekte daha çok porno şunlarla ilişkiliydi: sevişirken porno sahnelerini zihinde canlandırma, partnerden porno davranışları isteme, performans ve beden kaygısı, yakınlıktan daha az zevk alma.
 - **Penis boyutu:** İsveç'te 3.503 erkekte genital imgeyi porno değil gerçek boyut yordadı. Ortalama gerilmiş boy 12,5 cm'ydi. Pornodaki bedenler ortalamayı temsil etmez.
@@ -161,7 +198,7 @@ Ayrıntılar 3.5'te.
 
 ### 3.3 Neden 24 yaşına kadar olmadı? (Etiyoloji)
 
-Etiyoloji, bir durumun nedenleri ve oluş yoludur. Kanıt tek bir nedene değil, birbirini besleyen etkenlere işaret ediyor. Klinikte kullanılan "yatkınlaştıran, ortam, sürdüren" çerçevesiyle:
+Etiyoloji, bir durumun nedenleri ve oluş yoludur. Kanıt tek bir nedene değil, birbirini besleyen etkenlere işaret ediyor. Bunlar nüfus düzeyindeki ilişkiler; sende hangisinin ağır bastığını bir değerlendirme gösterir. Klinikte kullanılan "yatkınlaştıran, ortam, sürdüren" çerçevesiyle:
 
 | Etken türü | Kanıtta öne çıkanlar | Değiştirilebilir mi? |
 |---|---|---|
@@ -224,7 +261,7 @@ Kanıt karışık:
 - ABD'de geç başlayan erkeklerde uyarılma, ereksiyon ve orgazm sorunları daha sıktı (OR 1,46–1,74).
 - İngiltere'de 25 yaşından sonra ilk ilişki, düşük cinsel iyi oluşla ilişkiliydi.
 
-Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve cinsel ketlenme. Mesaj: geç kalmak kader değil, ama kaygıyı ele almak önemli.
+Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve cinsel ketlenme var. Mesaj: geç kalmak kader değil, ama kaygıyı ele almak önemli.
 
 ### 3.4 Porno neden mi, sonuç mu? "Porno bağımlılığı" bir tanı mı?
 
@@ -237,8 +274,11 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
   - Kaliforniya'da depresyon ve kaygının bir arada olması günlük porno izlemeyi yordadı (OR 2,72).
 - **Ama:** ABD'de 4.363 kişinin bir yıl izlendiği çalışmada sorunlu kullanım ile sıkıntı arasındaki bağ büyük ölçüde kalıcı bir kişi özelliğinden geliyordu. Zaman içinde birinin öbürünü değiştirmesi ihmal edilebilir düzeydeydi.
 - **Kullanım güdüleri:** Sorunlu kullanımla en çok ilişkili güdüler stres azaltma ve duygusal kaçış.
-- **Evlilik:** Bir ekonomi çalışması porno ile düşük evlilik arasında nedensel bağ iddia ediyor. Başka bir panelde ise yoğun kullananlar, hiç izlemeyenlerden farklı değildi.
-- **Sonuç:** Porno büyük olasılıkla ana neden değil; kaçış ve yatıştırma işlevi gören, döngünün bir parçası. Bu yüzden yalnızca pornoyu hedeflemek yerine kaygıyı, yalnızlığı, ruh hâlini ve kaçınmayı hedeflemek daha mantıklı. Bekâr ve deneyimsiz erkeklerde bu yönü doğrudan test eden bir izleme çalışması bulunamadı; bu, alanda bir boşluk.
+- **Evlilik:** Kanıt çelişkili.
+  - Bir ekonomi çalışması, araç değişken denen bir istatistik yöntemiyle porno ile düşük evlilik arasında nedensel bağ iddia ediyor; ama yöntemi tartışmalı.
+  - ABD'de bir panelde yoğun izleyen erkekler, orta düzeyde izleyenlerden daha az evlenmişti ama hiç izlemeyenlerden farklı değildi.
+  - Bekâr erkeklerde porno daha yüksek evlenme isteğiyle ilişkili; ancak bu bulgu kesitsel.
+- **Sonuç:** Pornonun ana neden olduğuna dair kanıt yok; sonuç olduğuna dair de yok. İlişki büyük olasılıkla iki yönlü ya da ortak bir kişilik özelliğinden geliyor. İsviçre panelinde porno belirtilerinin sonraki sosyal kaygıyı yordama etkisi (β=0,086), tersinden (0,059) biraz büyüktü. Pratik anlamı: yalnızca pornoyu değil, kaygıyı, yalnızlığı, ruh hâlini ve kaçınmayı birlikte hedeflemek. Bekâr ve deneyimsiz erkeklerde bu yönü doğrudan test eden bir izleme çalışması bulunamadı; bu, alanda bir boşluk.
 
 **Tanı**
 
@@ -255,6 +295,7 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
   - Aynı ankette Türkiye örnekleminin %6,5'i risk grubunda; Türkiye ortalama puanda en yüksek beş ülke arasında. Türkiye rakamı kadın-erkek ayrımı yapmıyor ve ülkeyi temsil etmiyor.
 - **Sık izlemek ≠ sorun:** Yaklaşık 15 bin kişide sık ama sorunsuz izleyenler %19–29, sık ve sorunlu izleyenler %3–8 idi.
 - **"Bağımlıyım" algısı:** Sıkıntıyı yordar, ama ileride daha çok izlemeyi yordamaz. Ahlaki onaylamamayla güçlü ilişkilidir.
+- **Kendini tarama ölçekleri:** PPCS-6'da 20 ve üstü, BPS'de 4 ve üstü puan "bir uzmanla konuş" demektir, tanı değildir. Bu iki ölçeğin ayrıca geçerlik çalışması yapılmış bir Türkçe formu bulunamadı. Türkçede geçerliği gösterilmiş seçenek Siber Pornografi Kullanım Envanteri-9.
 
 ### 3.5 Nasıl kırılır: kanıtlar
 
@@ -264,6 +305,7 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
 - **Etki büyüklükleri:**
   - 101 kontrollü çalışmalık bir analizde bireysel BDT, bekleme listesine göre en büyük etkiyi gösterdi (SMD −1,19). SMD, tedavi grubuyla kontrol grubu arasındaki farkın standart ölçüsüdür; 0,8 ve üstü büyük sayılır.
   - Destekli kendi kendine yardımın etkisi −0,86, desteksizin −0,75'ti.
+  - Bu sayılar sosyal kaygı bozukluğu tanısı olanlarda belirti azalmasını ölçüyor; flört ya da ilk ilişkiyi ölçmüyor.
   - İnternet üzerinden verilen bilişsel terapi yüz yüzeyle eşdeğer sonuç verdi. Terapistin harcadığı süre 6,45 saatti, yüz yüzede 15,8 saat.
 - **Sınırlar:**
   - Desteksiz bir internet programında tüm dersleri bitirenler %33'te kaldı; destekli grupta oran %77'ydi.
@@ -272,7 +314,7 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
 - **Flörte özel kanıt:**
   - 1982'de 26 kaygılı erkekle yapılan küçük bir kontrollü çalışmada, önceden ayarlanmış olumlu gerçek tanışmalar kaygıyı azalttı. Altı ay sonra bu erkekler daha çok flört ediyordu.
   - Buna karşılık 802 kişilik güncel bir çalışmada tek oturumluk dijital "romantik beceri" programı, yalnızca bilgi veren kontrolden iyi çıkmadı.
-  - Ders: tüyo değil, gerçek deneyim.
+  - Bundan çıkan ders (bir çıkarım): tüyo değil, gerçek deneyim.
   - Sosyal kaygısı olan gençler flört uygulamalarını öbürleri kadar kullanıyor, ama buluşmaları daha olumsuz yaşıyor. Sorun çoğu zaman fırsat değil, deneyimin nasıl yaşandığı.
 
 **Porno kullanımını azaltma**
@@ -287,7 +329,7 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
   - 176 kişilik 7 günlük kontrollü çalışmada yoksunluk belirtisi görülmedi. İstek artışı yalnızca hem sorunlu hem her gün kullananlarda vardı.
   - Kanada'da "No Nut November" katılımcılarının cinsel iyi oluşunda fark çıkmadı.
   - Testosteron iddiasının kaynağı olan çalışma geri çekildi. Kalan kanıt, 10 erkekte üç hafta sonra hafif bir yükseklik; klinik anlamı yok.
-  - NoFap forumlarına daha çok katılım daha fazla depresyon, kaygı ve ereksiyon güçlüğüyle ilişkiliydi. Nüks sonrası katılımcıların %28,9'u intihar düşüncesi bildirdi. Bu kesitsel bir çalışma ve yön belirsiz: sorunu fazla olanlar foruma daha çok gidiyor olabilir.
+  - NoFap forumlarına daha çok katılım daha fazla depresyon, kaygı ve ereksiyon güçlüğüyle ilişkiliydi. Nüks sonrası katılımcıların %28,9'u intihar düşüncesi bildirdi; bu oran ikincil kaynaktan, paydası belirsiz. Bu kesitsel bir çalışma ve yön belirsiz: sorunu fazla olanlar foruma daha çok gidiyor olabilir.
   - 14 günlük bir denemede bırakma çabası ve başarısız denemeler, kullanımdan bağımsız olarak "bağımlıyım" algısını artırdı.
   - Tam bırakma ile azaltmayı karşılaştıran Almanya'daki büyük çalışma (PornLoS) sürüyor; sonuç henüz yok.
 - **Kendi kendine araçlar:** Porno özelinde kontrollü kanıt yok; öneriler başka alışkanlıklardan aktarılıyor.
@@ -359,7 +401,17 @@ Hepsi ilişki, neden-sonuç değil. Ortak etken büyük olasılıkla kaygı ve c
   - 1'i yanlış çıktı ve rapora alınmadı.
 - Sonuca dayanak olan ve şaşırtıcı bulunan bütün satırlar tek tek kontrol edildi. Diğer satırlardan örneklem alındı. Örneklemde hata oranı %10'u geçen 12 konunun bütün satırları kontrol edildi. Örneklemi temiz çıkan konularda kalan 76 satır kontrol edilmedi.
 - 155 kaynak linkinin tamamı tek bir betikle denetlendi. Yayıncı sitelerinde engele takılan 9 DOI'nin varlığı Crossref kaydından doğrulandı.
-- İki bağımsız eleştirmen taslağa itiraz etti. <!--ELESTIRI-->
+- **İki bağımsız eleştirmen taslağa itiraz etti:** biri yöntem ve kanıt açısından, öbürü klinik uygulanabilirlik açısından. Her biri 10 itiraz getirdi.
+  - **Kabul edilen başlıca düzeltmeler:**
+    - 20'li yaşlardaki en büyük izleme çalışması (Sommet ve Berent) kısa yanıta taşındı.
+    - "Porno sonuçtur" ifadesi "ne neden ne sonuç olduğu gösterildi; büyük olasılıkla iki yönlü" diye düzeltildi.
+    - Türkiye öğrenci verisinin genellenmesi sınırlandı.
+    - Nedensellik bildiren fiiller yumuşatıldı.
+    - Evlilik bulguları iki yönüyle verildi.
+    - Güvenlik notu bölümün başına taşındı.
+    - Organik ereksiyon sorununa işaret eden belirtiler, PHQ-9'un son sorusu, rıza, değer ya da din çatışması yaşayan okur için bir yol ve kısmi deneyim olasılığı eklendi.
+    - Ölçek listesi sadeleştirildi.
+  - **Rapora alınmayanlar:** "Türkiye'de 7/24 ulusal intihar hattı yok" ve "ereksiyon ilaçları pratikte reçetesiz satılıyor" iddiaları bu oturumda doğrulanmadı. PHQ-9 için sayısal bir eşik ve belirli bir kitap adı da defterde olmadığı için verilmedi.
 
 ---
 
@@ -541,7 +593,10 @@ Raporda kullanılan başlıca kaynaklar. Bütün iddia defterleri (507 satır, h
 ## 6. Devam notu
 
 1. **Soru:** Her gece porno izleyen, 24 yaşına kadar partnerli cinsel deneyimi olmamış erkek. Porno işlevi nasıl etkiliyor, neden ilişki olmadı, etiyoloji ne, nasıl kırılır?
-2. **Bulgu:** Porno sıklığı ana neden değil. Risk işaretleri sorunlu kullanım, pornoyu gerçek sekse tercih ve mastürbasyon tarzı. Etiyoloji çok etkenli: mizaç ve sosyal kaygı, Türkiye'nin yapısal koşulları, kaçınma döngüsü.
+2. **Bulgu:**
+   - Porno sıklığının ana neden olduğu gösterilmedi. Kesitsel çalışmaların çoğunda ilişki yok; en büyük izleme panelinde küçük olumsuz bir ilişki var.
+   - Risk işaretleri: sorunlu kullanım (güçlü kanıt), pornoyu gerçek sekse tercih ve mastürbasyon tarzı (zayıf kanıt).
+   - Etiyoloji çok etkenli: mizaç ve sosyal kaygı, Türkiye'nin yapısal koşulları, kaçınma döngüsü. Porno ile bu etkenler arasındaki ilişki büyük olasılıkla iki yönlü.
 3. **Öneri:** Önce kendini tara, sonra sosyal kaygıya özel BDT ve kademeli maruz bırakma. Pornoyu yasaklama, azalt; mastürbasyonu gerçek sekse yaklaştır; gerekirse üroloji ve CETAD listesinden bir cinsel terapist.
 4. **Dosyalar:** Bu rapor `RAPOR.md`. İddia defterleri ve doğrulama kararları `ek/dalga1_ham.json` (16 konu) ve `ek/dalga2_ham.json` (4 konu). Konu anahtarları a1…d9; doğrulama durumu her satırın "d" alanında (D doğru, K düzeltildi, Y yanlış, - kontrol edilmedi).
 5. **Açık kalanlar:** PornLoS RCT sonucu (bırakma mı, azaltma mı); Türkiye'de psikolog seanslarının SGK kapsamı; AYM genelev kararının uygulaması.
