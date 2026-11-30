@@ -1,0 +1,17 @@
+{
+ "k_D8": 0.9902405426202203,
+ "SR0_yillik_DSR": 0.6093118920486098,
+ "V_SR_gunluk": 0.00018295859833778515,
+ "dislanan_gun": {
+  "yarim": 47,
+  "tatil_donus": 204
+ },
+ "dislanan_gun_IS": {
+  "yarim": 25,
+  "tatil_donus": 107
+ },
+ "orneklem": [
+  "2004-11-18",
+  "2026-11-27"
+ ]
+}

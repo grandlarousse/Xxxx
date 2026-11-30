@@ -1,0 +1,17 @@
+kural,hedef,GC_MGC_vadeli,ES_MES_vadeli,CFD,VIOP_ons_altin,ETF
+H1 ES→GC c=0.5,GC,evet (1–2 bps),—,evet (2 bps),kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H1 ES→GC c=1,GC,evet (1–2 bps),—,evet (2 bps),kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H1 GC→ES c=0.5,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,hayır (GLD/SPY gece işlem görmez)
+H1 GC→ES c=1,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,hayır (GLD/SPY gece işlem görmez)
+H2 ES→GC 4s c=0.5,GC,evet (1–2 bps),—,"evet (2 bps + gecelik swap 1,5–2 bps)",kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H2 ES→GC 4s c=1,GC,evet (1–2 bps),—,"evet (2 bps + gecelik swap 1,5–2 bps)",kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H2 GC→ES 4s c=0.5,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,hayır (GLD/SPY gece işlem görmez)
+H2 GC→ES 4s c=1,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,hayır (GLD/SPY gece işlem görmez)
+H3 ES→ES gece→09-10ET,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,"hayır (09:30 öncesi sinyal; ETF açılışta girer, hedef penceresi kayar)"
+H3 GC→ES gece→09-10ET,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,"hayır (09:30 öncesi sinyal; ETF açılışta girer, hedef penceresi kayar)"
+H3 ES→GC gece→09-10ET,GC,evet (1–2 bps),—,evet (2 bps),hayır (şartname: ABD kapanışı/Asya gecesi dışı),"hayır (09:30 öncesi sinyal; ETF açılışta girer, hedef penceresi kayar)"
+H4 ES→GC 09-16ET→ertesi 09ET,GC,evet (1–2 bps),—,"evet (2 bps + gecelik swap 1,5–2 bps)",hayır (şartname: ABD kapanışı/Asya gecesi dışı),hayır (GLD/SPY gece işlem görmez)
+H4 GC→ES 09-16ET→ertesi 09ET,ES,—,"evet (1–2 bps, doğrulanmadı)","evet (endeks CFD, doğrulanmadı)",—,hayır (GLD/SPY gece işlem görmez)
+H5 ES z<-2→GC 1s,GC,evet (1–2 bps),—,evet (2 bps),kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H5 ES z<-2→GC 4s,GC,evet (1–2 bps),—,evet (2 bps),kısmen (yalnız VİOP seans saatlerindeki sinyaller; 15 bps),hayır (GLD/SPY gece işlem görmez)
+H5 ES z<-2→GC sonraki 16ET,GC,evet (1–2 bps),—,"evet (2 bps + gecelik swap 1,5–2 bps)",hayır (şartname: ABD kapanışı/Asya gecesi dışı),hayır (GLD/SPY gece işlem görmez)

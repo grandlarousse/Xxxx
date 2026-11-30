@@ -90,3 +90,31 @@ def getiri(h, sym, adim=1, pre=""):
     r = h[c].diff(adim)
     bad = bad | ~fr | ~fr.shift(adim, fill_value=False)
     return r.mask(bad)
+
+
+def panel_v2():
+    """G4 düzeltilmiş saatlik panel (saatlik_utc_v2.parquet): roll_v2_* = takvim ∪ boşluk ∪ 16:00 baz sıçraması;
+    sicrama_v2_* ex-ante; veri_hata (>=4 vadelide aynı anda boşluk); ozel_gun = tatil | yarim_gun | tatil_donus;
+    islem_gunu (CME seans tarihi), saat_ET (bar bitişi)."""
+    return pd.read_parquet(os.path.join(OUT, "saatlik_utc_v2.parquet"))
+
+
+def getiri_v2(h, sym, adim=1, sicrama_haric=False, ozel_haric=True):
+    """panel_v2() üzerinde adim saatlik log getiri. NaN: başlangıç/bitişte taze bar yok, pencere hafta sonuna,
+    roll_v2'ye, veri_hata'ya (ve ozel_haric ise özel güne; sicrama_haric ise sicrama_v2'ye) değiyor.
+    CME günlük arası (cme_ara) maske DEĞİL. Eski getiri() değişmedi."""
+    bad = h["hafta_sonu"].astype(bool) | h["veri_hata"].astype(bool)
+    if f"roll_v2_{sym}" in h:
+        bad = bad | h[f"roll_v2_{sym}"].astype(bool)
+    if sicrama_haric and f"sicrama_v2_{sym}" in h:
+        bad = bad | h[f"sicrama_v2_{sym}"].astype(bool)
+    if ozel_haric:
+        bad = bad | h["ozel_gun"].astype(bool)
+    bad = bad.astype(int).rolling(adim, min_periods=adim).max().fillna(1).astype(bool)
+    fr = h[f"barvar_v2_{sym}"] if f"barvar_v2_{sym}" in h else h[f"barvar_{sym}"]
+    fr = fr.astype(bool)
+    # başlangıç CME arasında (17-18 ET) ise 17:00 kapanışı geçerli başlangıç fiyatıdır
+    fr0 = fr | (h["cme_ara"].astype(bool) & fr.shift(1, fill_value=False))
+    r = h[sym].diff(adim)
+    bad = bad | ~fr | ~fr0.shift(adim, fill_value=False)
+    return r.mask(bad)

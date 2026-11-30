@@ -45,7 +45,7 @@ def main():
     bad = (F["date"].dt.strftime("%Y%m%d") != F["file"].str[5:13]).sum(); print("tarih/dosya uyumsuz satır:", bad)
     F["und"] = F["und_raw"].str.replace(r"^D_", "", regex=True).str.replace(r"D$", "", regex=True)
     F["root"] = F["code"].str.extract(r"^F_(.*?)\d{4}$")[0]
-    F["scale"] = np.where((F["ctype"] == "D_IX_FUT") & (F["settle"] < 1000) & (F["date"] < "2020-08-01"), 100.0, 1.0)
+    F["scale"] = np.where((F["ctype"] == "D_IX_FUT") & (F["settle"] < 1000) & (F["date"] < "2020-08-01"), 10.0, 1.0)  # 27.07.2020 öncesi endeks/1000 fiyat; yeni ölçek = endeks/100 -> x10
     F["mult"] = F["value_tl"] / (F["qty"] * F["vwap"])
     for c in ["code", "name", "market", "segment", "ctype", "cclass", "und_raw", "und", "root", "file"]:
         if c in F: F[c] = F[c].astype("category")
