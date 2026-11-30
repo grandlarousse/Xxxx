@@ -177,7 +177,7 @@ Ayrıntılar 3.5'te.
   - Japonya'da 5.331 kişide sık mastürbasyon gecikmiş boşalmayla hafif ilişkiliydi (OR 1,24).
 - **Erkeklerin kendi gösterdiği neden kaygı:** Boşalmakta zorlanan 351 erkekte en sık neden kaygı (%41), ardından yetersiz uyarım (%23); pornoyu gösteren çok azdı.
 - **Sorun çoğu zaman duruma bağlı:** 4.209 erkekte sorunlar mastürbasyonda, partnerli seksten tutarlı biçimde daha hafifti.
-- **Kanıtın gücü:** Çalışmalar küçük ve klinik, yani kanıt zayıf. Ama klinik uzlaşı güçlü ve EAU kılavuzu tedaviyi bu yöne kuruyor.
+- **Kanıtın gücü:** Zayıf (küçük klinik çalışmalar), ama EAU kılavuzu tedaviyi bu yöne kuruyor.
 
 **Doyum, beklenti, beden**
 
@@ -187,13 +187,12 @@ Ayrıntılar 3.5'te.
 - **Beklenti ve kaygı:** 487 üniversiteli erkekte daha çok porno şunlarla ilişkiliydi: sevişirken porno sahnelerini zihinde canlandırma, partnerden porno davranışları isteme, performans ve beden kaygısı, yakınlıktan daha az zevk alma.
 - **Penis boyutu:** İsveç'te 3.503 erkekte genital imgeyi porno değil gerçek boyut yordadı. Ortalama gerilmiş boy 12,5 cm'ydi. Pornodaki bedenler ortalamayı temsil etmez.
 - **Ahlaki çatışma:** Porno ile doyum arasındaki olumsuz ilişki dine bağlı erkeklerde daha güçlü, dine bağlılığı düşük erkeklerde neredeyse yok. Türkiye gibi dindar bir bağlamda bu önemli.
-- **Olumlu yanı da var:** ABD'de 18–24 yaşta "seks nasıl yapılır" sorusunda en sık yararlı bulunan kaynak porno (%24,5). Danimarka'da kullanıcılar küçük olumsuz, orta düzeyde olumlu etki bildirdi.
+- **Olumlu yanı da var:** Danimarka'da kullanıcılar küçük olumsuz, orta düzeyde olumlu etki bildirdi.
 
 **Beyin**
 
-- "Beynin yeniden kablolandı, dopamin reseptörlerin yandı" iddiasını destekleyen boylamsal (aynı kişileri zaman içinde izleyen) ya da önce-sonra beyin çalışması yok. 2026'da 28 yazarlı bir uzman derlemesi açıkça "boylamsal veri yok" diyor.
-- Kontrolünü kaybetmiş küçük bir grupta erotik ipuçlarına karşı daha güçlü bir "isteme" tepkisi var. Ama sağlıklı 74 erkekte bu tepki ne izleme süresiyle ne de sorunlu kullanımla ilişkiliydi.
-- İzleme saati ile beynin kaudat bölgesinin hacmi arasında bulunan ters ilişki kesitsel (tek bir anda yapılan) bir çalışmadan geliyor. Yazarlar bunun pornonun sonucu değil, nedeni de olabileceğini yazıyor.
+- "Beynin yeniden kablolandı, dopamin reseptörlerin yandı" iddiasını destekleyen boylamsal (aynı kişileri zaman içinde izleyen) beyin çalışması yok; 2026 tarihli bir uzman derlemesi de bunu söylüyor.
+- Kontrolünü kaybetmiş küçük bir grupta erotik ipuçlarına daha güçlü bir "isteme" tepkisi var. Sağlıklı 74 erkekte ise bu tepki izleme süresiyle ilişkisizdi.
 - Pratik anlamı: Kalıcı hasar kanıtı yok. Öğrenilmiş bir alışkanlık, yeniden öğrenmeyle değiştirilebilir.
 
 ### 3.3 Neden 24 yaşına kadar olmadı? (Etiyoloji)
@@ -212,7 +211,6 @@ Etiyoloji, bir durumun nedenleri ve oluş yoludur. Kanıt tek bir nedene değil,
 - **ABD:** 18–24 yaş erkeklerde son bir yılda hiç seks yapmayanlar 2000–02'de %18,9'ken 2016–18'de %30,9'a çıktı.
 - **İngiltere:** 16–24 yaş erkeklerde "hiç seks yapmamış" oranı %18,2'den %28,4'e çıktı. Ama ankete katılım oranı %24'e düştü ve yanıtlardaki yanlılık değişti; artış abartılmış olabilir.
 - **Japonya:** 18–39 yaş erkeklerin %25,8'i hiç karşı cinsle ilişki yaşamamış (2015).
-- **Danimarka:** 24 yaşında ilk ilişkiyi yaşamamış olanların yaklaşık %6 olduğu tahmin ediliyor (ikincil kaynak).
 - **Türkiye:** Ülkeyi temsil eden veri yok. Üniversite örneklemlerindeki %44–52'lik deneyim oranı, Türkiye'de bu oranın Batı'dan belirgin yüksek olabileceğini düşündürüyor (bu bir çıkarım).
 - **Çoğu kişi sonradan başlıyor:** ABD'de 18'inde deneyimsiz olanların sekizde birinden biraz fazlası ortalama 28,5 yaşında hâlâ deneyimsizdi. Yani büyük çoğunluk aradaki yıllarda başlıyor.
 
@@ -221,9 +219,7 @@ Etiyoloji, bir durumun nedenleri ve oluş yoludur. Kanıt tek bir nedene değil,
 - İkiz çalışmalarında ilk ilişki yaşındaki farkların genetik payı döneme göre %0 ile %72 arasında değişiyor.
 - 387 bin kişilik genetik çalışmada 371 gen varyantı bulundu, ama bunlardan hesaplanan genetik puan farkın yalnızca %5–6'sını öngörüyor.
 - Genetik bir analize göre erken ergenlik, erken ilk ilişkiye nedensel olarak katkı yapıyor. Geç ergenlik bunun tersi yönde işliyor.
-- İngiltere'de yaklaşık 400 bin kişilik veride hiç seks yapmamış kişiler (yaklaşık %1) daha eğitimliydi ama daha gergin, yalnız ve mutsuzdu.
-  - Erkeklerde durum, üst beden gücü gibi fiziksel özelliklerle kadınlara göre daha güçlü ilişkiliydi.
-  - Kadın sayısının az, gelir eşitsizliğinin yüksek olduğu bölgelerde daha sıktı.
+- İngiltere'de yaklaşık 400 bin kişilik veride hiç seks yapmamış kişiler (yaklaşık %1) daha eğitimliydi ama daha gergin, yalnız ve mutsuzdu. Kadın sayısının az olduğu bölgelerde daha sıktı.
 - Uyarı: Kalıtsallık bir nüfus istatistiğidir; tek bir kişinin kaderini söylemez.
 
 **Kişisel etkenler**
@@ -246,12 +242,12 @@ Etiyoloji, bir durumun nedenleri ve oluş yoludur. Kanıt tek bir nedene değil,
   - Evlilik öncesi seks yapan kadınlara olumsuz bakışı, kadını "koruma" kılığındaki cinsiyetçilik yordadı.
 
   Bu normlar, evlilik öncesi ilişki kurulabilecek kadın sayısını daraltıyor olabilir. Bu bir çıkarım; doğrudan test edilmemiş.
-- **Çevrimiçi flört:** Uygulamalarda keskin bir "arzu edilirlik hiyerarşisi" oluşuyor. Ortalama bir erkek için uygulama, tek başına yavaş bir kanal.
+- **Çevrimiçi flört:** Uygulamalarda keskin bir "arzu edilirlik hiyerarşisi" oluşuyor.
 
 **Sürdüren döngü**
 
-- **Damga:** Deneyimsiz yetişkinler damgalandıklarını hissediyor ve partner olarak daha az tercih ediliyor; deneyimsizler bile birbirini tercih etmiyor. Bu bulgular varsayımsal senaryolara dayanıyor.
-- **Söyleyememe:** Danimarka'da görüşülen geç başlayanlar, yaş ilerledikçe durumu söylemenin zorlaştığını, bazılarının ilişkiden çekildiğini anlattı.
+- **Damga:** Deneyimsiz yetişkinler partner olarak daha az tercih ediliyor (varsayımsal senaryolarla ölçüldü).
+- **Söyleyememe:** Danimarka'da görüşülen geç başlayanlar, yaş ilerledikçe durumu söylemenin zorlaştığını ve bazılarının ilişkiden çekildiğini anlattı.
 - **Asıl eksik yakınlık:** Kanada'da 20–29 yaş deneyimsizlerle yapılan görüşmelerde en belirgin güçlük bekâretin kendisi değil, yakınlık eksikliğiydi.
 
 **Geç başlamak zararlı mı?**
@@ -324,7 +320,7 @@ Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve ci
   - ACT ile 28 erkek: izleme ACT grubunda %93, bekleme listesinde %21 azaldı. Üç ay sonra %35'i tamamen bırakmış, %74'ü en az %70 azaltmıştı.
   - İsveç'te 137 erkekle grup BDT bekleme listesinden iyiydi; etki 3–6 ayda korundu.
 - **Çevrimiçi program:** "Hands-off" programı büyük etki gösterdi (d=1,32), ama müdahale grubunun %89,4'ü programı bıraktı. Bu yüzden sonuç kırılgan.
-- **İlaç:** Paroksetin ve naltreksonla 73 erkekte yapılan çalışmada ilaçlar uzman görüşmesine dayalı ölçümlerde plaseboyu geçti, kişilerin kendi bildirimlerinde fark çıkmadı. Uyuşukluk sık görüldü (%29–38). Uzman derlemesi ilacın araştırma dışında tercihen kullanılmamasını öneriyor. Uluslararası kılavuz da ilk seçenek olarak terapiyi gösteriyor.
+- **İlaç:** Paroksetin ve naltreksonla 73 erkekte yapılan çalışmada ilaçlar uzman görüşmesine dayalı ölçümlerde plaseboyu geçti, kişilerin kendi bildirimlerinde fark çıkmadı. Uyuşukluk sık görüldü (%29–38). Uzman derlemesi ilacın araştırma dışında tercihen kullanılmamasını öneriyor.
 - **Bırakma (NoFap) kanıtı:**
   - 176 kişilik 7 günlük kontrollü çalışmada yoksunluk belirtisi görülmedi. İstek artışı yalnızca hem sorunlu hem her gün kullananlarda vardı.
   - Kanada'da "No Nut November" katılımcılarının cinsel iyi oluşunda fark çıkmadı.
@@ -333,11 +329,10 @@ Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve ci
   - 14 günlük bir denemede bırakma çabası ve başarısız denemeler, kullanımdan bağımsız olarak "bağımlıyım" algısını artırdı.
   - Tam bırakma ile azaltmayı karşılaştıran Almanya'daki büyük çalışma (PornLoS) sürüyor; sonuç henüz yok.
 - **Kendi kendine araçlar:** Porno özelinde kontrollü kanıt yok; öneriler başka alışkanlıklardan aktarılıyor.
-  - 170 "porno bırakma" uygulamasının hiçbiri etkinlik ya da güvenlik kanıtına atıf yapmıyordu. Yalnızca içerik engelleyenler en çok indirilenlerdi ama kullanıcı memnuniyetinde en düşük puanı aldılar.
   - Ergenlerde ebeveyn filtresi, cinsel içerikle karşılaşmayı pratikte değiştirmedi.
-  - "Eğer-o zaman" planlarının etkisi genel hedeflerde orta-büyük; alkol ve sigarada küçük (g=0,31).
-  - Günlük hayatta, dürtüyü bastırmaktan çok tetikleyici durumu baştan değiştirmek (ortam seçimi) hedefe ilerlemeyi yordadı.
-  - Sigarayı bırakanlarda, ilk kaymadan sonra duyulan suçluluk nüksü yordamadı. Nüksü hızlandıran şey, "yapabilirim" inancının düşmesiydi. Ders: kaymayı felaket gibi yorumlama.
+  - "Eğer-o zaman" planlarının etkisi alkol ve sigarada küçük (g=0,31).
+  - Dürtüyü bastırmaktan çok tetikleyici durumu baştan değiştirmek, hedefe ilerlemeyi yordadı.
+  - Sigarada nüksü ilk kaymadan sonraki suçluluk değil, "yapabilirim" inancının düşmesi hızlandırdı.
 
 **Cinsel terapi ve tıbbi yol**
 
@@ -359,7 +354,7 @@ Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve ci
 
 **Vekil partner terapisi ve ücretli seks**
 
-- **Vekil partner terapisi:** Masters ve Johnson'la başladı. 2014 tarihli bir derleme etkinliğini destekleyen yayımlanmış kanıt olmadığını yazıyor. Tek karşılaştırmalı veri vajinismuslu 32 kadından geliyor; erkeklere genellenemez. Uluslararası meslek örgütüne göre vekil partnerlerin hukuki durumu dünyanın çoğunda tanımsız. ABD'de ücret saati 125–200 dolar ve tedavi en az 30 saat sürüyor. Türkiye'de uygulamaya dair kayıt bulunamadı.
+- **Vekil partner terapisi:** 2014 tarihli bir derleme etkinliğini destekleyen yayımlanmış kanıt olmadığını yazıyor. Uluslararası meslek örgütüne göre hukuki durumu dünyanın çoğunda tanımsız. ABD'de ücret saati 125–200 dolar ve tedavi en az 30 saat sürüyor.
 - **İlk deneyimi seks işçisiyle yaşamak:** Sonraki ilişki ve cinsel işlevi ölçen bir izleme çalışması yok.
   - Güney Afrika'da 43 erkekle yapılan görüşmelerde ücretli seks, performans beklentisinden muaf "güvenli" bir alan olarak anlatıldı.
   - İngiltere'de 6.293 erkekte, partner sayısı hesaba katıldıktan sonra da ücretli seks cinsel yolla bulaşan enfeksiyon tanısıyla ilişkiliydi (aOR 2,34).
@@ -386,11 +381,7 @@ Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve ci
   - Devlet hastanesinde psikolog seanslarının SGK kapsamı belirsiz kaldı.
   - TCK 227 metni avukat sitesinden alındı; Anayasa Mahkemesi kararının resmî metnine erişilemedi.
   - "Cinsel terapist" unvanının yasal korumasız olduğu bilgisi bir sağlık sitesinden.
-- **Birincil kaynağı görülmeyen sayılar:**
-  - Danimarka'da 24 yaşında yaklaşık %6 oranı ikincil atıf.
-  - Wright 2017 meta-analizindeki r≈−0,13 ikincil kaynaktan.
-  - Harden 2012 bulgusu basın bülteni ve özetten.
-  - Huysamen çalışmasının "dörtte bir" oranı ise rapora alınmadı.
+- **Birincil kaynağı görülmeyen sayılar:** Wright 2017'deki r≈−0,13 ve Harden 2012 bulgusu ikincil kaynaktan.
 
 **Doğrulama kapsamı**
 
@@ -400,18 +391,10 @@ Hepsi ilişki, neden-sonuç değil. Olası ortak etkenler arasında kaygı ve ci
   - 80'i kısmen doğruydu ve düzeltildi. Örnekler: Jacobs 2021'in dergisi; "practice dating" yöntemi 1974 değil 1975; testosteron çalışmasının geri çekildiği; Lei ve South'un yayın yılı.
   - 1'i yanlış çıktı ve rapora alınmadı.
 - Sonuca dayanak olan ve şaşırtıcı bulunan bütün satırlar tek tek kontrol edildi. Diğer satırlardan örneklem alındı. Örneklemde hata oranı %10'u geçen 12 konunun bütün satırları kontrol edildi. Örneklemi temiz çıkan konularda kalan 76 satır kontrol edilmedi.
-- 155 kaynak linkinin tamamı tek bir betikle denetlendi. Yayıncı sitelerinde engele takılan 9 DOI'nin varlığı Crossref kaydından doğrulandı.
-- **İki bağımsız eleştirmen taslağa itiraz etti:** biri yöntem ve kanıt açısından, öbürü klinik uygulanabilirlik açısından. Her biri 10 itiraz getirdi.
-  - **Kabul edilen başlıca düzeltmeler:**
-    - 20'li yaşlardaki en büyük izleme çalışması (Sommet ve Berent) kısa yanıta taşındı.
-    - "Porno sonuçtur" ifadesi "ne neden ne sonuç olduğu gösterildi; büyük olasılıkla iki yönlü" diye düzeltildi.
-    - Türkiye öğrenci verisinin genellenmesi sınırlandı.
-    - Nedensellik bildiren fiiller yumuşatıldı.
-    - Evlilik bulguları iki yönüyle verildi.
-    - Güvenlik notu bölümün başına taşındı.
-    - Organik ereksiyon sorununa işaret eden belirtiler, PHQ-9'un son sorusu, rıza, değer ya da din çatışması yaşayan okur için bir yol ve kısmi deneyim olasılığı eklendi.
-    - Ölçek listesi sadeleştirildi.
-  - **Rapora alınmayanlar:** "Türkiye'de 7/24 ulusal intihar hattı yok" ve "ereksiyon ilaçları pratikte reçetesiz satılıyor" iddiaları bu oturumda doğrulanmadı. PHQ-9 için sayısal bir eşik ve belirli bir kitap adı da defterde olmadığı için verilmedi.
+- Rapordaki bütün kaynak linkleri tek bir betikle denetlendi. Yayıncı sitelerinde engele takılan 9 DOI'nin varlığı Crossref kaydından doğrulandı.
+- **İki bağımsız eleştirmen (yöntem ve klinik) 10'ar itiraz getirdi.**
+  - **Kabul edilenler:** En büyük izleme çalışması kısa yanıta taşındı. "Porno sonuçtur" ifadesi "büyük olasılıkla iki yönlü" diye düzeltildi. Türkiye verisinin genellenmesi sınırlandı, nedensellik dili yumuşatıldı. Güvenlik notu, organik ereksiyon sorununun belirtileri, rıza ve değer çatışması için bir yol eklendi.
+  - **Alınmayanlar:** Bu oturumda doğrulanmayan iki iddia: "7/24 ulusal intihar hattı yok" ve "ilaçlar pratikte reçetesiz satılıyor".
 
 ---
 
@@ -447,8 +430,6 @@ Raporda kullanılan başlıca kaynaklar. Bütün iddia defterleri (507 satır, h
 - Hustad ve ark. 2022 — İsveç, genital imge ve porno. https://pubmed.ncbi.nlm.nih.gov/35853798/
 - Hald & Malamuth 2008, Arch Sex Behav — algılanan etkiler. https://pubmed.ncbi.nlm.nih.gov/17851749/
 - Perry & Whitehead 2019 — dindarlık, porno ve doyum. https://pubmed.ncbi.nlm.nih.gov/29377724/
-- ABD temsilî anket — gençlerin yararlı bulduğu seks bilgisi kaynakları. https://pubmed.ncbi.nlm.nih.gov/33398696/
-- Kühn & Gallinat 2014, JAMA Psychiatry — beyin yapısı ve porno. https://pubmed.ncbi.nlm.nih.gov/24871202/
 - Voon ve ark. 2014, PLoS One — ipucu tepkisi. https://pubmed.ncbi.nlm.nih.gov/25013940/
 - Gola ve ark. 2017, Neuropsychopharmacology — ventral striatum. https://pubmed.ncbi.nlm.nih.gov/28409565/
 - Markert ve ark. 2021 — sağlıklı erkeklerde ödül tepkisi. https://pubmed.ncbi.nlm.nih.gov/33822748/
@@ -464,7 +445,6 @@ Raporda kullanılan başlıca kaynaklar. Bütün iddia defterleri (507 satır, h
 - Natsal-4 — cinsel iyi oluş. https://pubmed.ncbi.nlm.nih.gov/43078113/
 - Ghaznavi ve ark. 2019, BMC Public Health — Japonya'da deneyimsizlik. https://pubmed.ncbi.nlm.nih.gov/30955502/
 - Meuwly ve ark. 2021 — İsviçre'de 26 yaşında bakireler. https://pubmed.ncbi.nlm.nih.gov/34404502/
-- Hansen & Laursen 2024 — Danimarka'da geç başlangıç (ikincil atıf: Knudsen 2007). https://doi.org/10.1002/sgp2.12095
 - Barzeva ve ark. 2021 — TRAILS, sosyal geri çekilme ve romantik ilişki. https://pubmed.ncbi.nlm.nih.gov/34251571/
 - Abdellaoui ve ark. 2025, PNAS — hiç seks yapmamış olmanın yordayıcıları. https://pubmed.ncbi.nlm.nih.gov/40956885/
 - Heterososyal kaygı ve cinsel deneyim (1983). https://pubmed.ncbi.nlm.nih.gov/6663447/
