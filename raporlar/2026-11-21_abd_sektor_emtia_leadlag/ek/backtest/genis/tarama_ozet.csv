@@ -1,0 +1,5 @@
+tasarim,ufuk,secim,sinama,cift,is_abs_t_ge4,beklenen_ge4_normal,bh_secilen,bh_esik_abs_t,secilen_oos_tuttu,secilen_oos_tuttu_oran,sansla_beklenen_oran_teorik,sansla_beklenen_oran_ampirik,secilen_ort_hizali_oos_t
+A,h1,2008-01-01..2018-12-31,2019-01-01..2026-12-31,3266279,319,206.9,2,5.44,0,0.0,0.0062,0.007,2.233
+A,h3,2008-01-01..2018-12-31,2019-01-01..2026-12-31,3264606,171,206.8,0,,0,,0.0062,0.0053,
+B,h1,2019-01-01..2022-12-31,2023-01-01..2026-12-31,5076779,173,321.6,0,,0,,0.0062,0.0058,
+B,h3,2019-01-01..2022-12-31,2023-01-01..2026-12-31,5076523,47,321.6,0,,0,,0.0062,0.0049,

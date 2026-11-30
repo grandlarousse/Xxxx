@@ -19,7 +19,7 @@ Tanımlar:
   hedef  : F_t = Z_{t+1} (h1) ya da (Z_{t+1}+Z_{t+2}+Z_{t+3})/sqrt(3) (h3); ±10'da kırpılır.
   işlenebilir hedef (t günü): ham kapanış >= 5 $ ve 60 günlük medyan dolar hacmi (1 gün gecikmeli) >= 10 mn $.
   öncü uygunluğu (t günü): ABD kâğıdıysa kapanış >= 1 $ ve dolar hacmi >= 1 mn $; ABD dışı seriler her zaman.
-  t      : White t = sum(x f) / sqrt(sum(x^2 f^2)); h3'te düz ağırlıklı HAC (2 gecikme). İkizler (aynı gün artık korelasyonu > 0,9) dışarıda.
+  t      : White t = sum(x f) / sqrt(sum(x^2 f^2)); h3'te Newey-West HAC (2 gecikme). İkizler (aynı gün artık korelasyonu > 0,9) dışarıda.
 """
 import gc
 import os
@@ -181,7 +181,9 @@ def tara_pencere(X, F, i0, i1, lag=0, min_n=400):
     pay = x0.T @ f0
     v = (x0 ** 2).T @ (f0 ** 2)
     for k in range(1, lag + 1):
-        v += 2 * ((x0[k:] * x0[:-k]).T @ (f0[k:] * f0[:-k]))
+        # Newey-West (Bartlett) ağırlığı: çift düzeyinde varyansın pozitif kalmasını garanti eder. Düz ağırlık (1)
+        # bazı çiftlerde varyansı sıfıra yaklaştırıp t'yi 15-25'e şişiriyordu (B tasarımı, h3; 30.11.2026).
+        v += 2 * (1 - k / (lag + 1)) * ((x0[k:] * x0[:-k]).T @ (f0[k:] * f0[:-k]))
     sxx = (x0 ** 2).T @ mf.astype(np.float64)
     with np.errstate(invalid="ignore", divide="ignore"):
         t = pay / np.sqrt(np.where(v > 0, v, np.nan))
@@ -329,9 +331,10 @@ def yuruyen(K=5, t_min=4.0, pencere_yil=4):
                                   t_net=round(float(o.nw_t(np.where(kac > 0, np.nan_to_num(gunluk), 0.0), 0)), 2),
                                   isabet=round(float((gs > 0).mean()), 3)))
     df = pd.DataFrame(sonuc)
-    df.to_csv(os.path.join(CIK, "yuruyen.csv"), index=False)
-    pd.DataFrame(secim_kayit).to_csv(os.path.join(CIK, "yuruyen_secim.csv"), index=False)
-    S.iloc[-5:].T[S.iloc[-5:].T.abs().sum(1) > 0].to_csv(os.path.join(CIK, "yuruyen_son_sinyaller.csv"))
+    ek = f"_t{t_min:g}_K{K}"
+    df.to_csv(os.path.join(CIK, f"yuruyen{ek}.csv"), index=False)
+    pd.DataFrame(secim_kayit).to_csv(os.path.join(CIK, f"yuruyen_secim{ek}.csv"), index=False)
+    S.iloc[-5:].T[S.iloc[-5:].T.abs().sum(1) > 0].to_csv(os.path.join(CIK, f"yuruyen_son_sinyaller{ek}.csv"))
     print(df.to_string(index=False))
 
 
@@ -422,4 +425,8 @@ def guc(cift_sayisi=300, tohum=7):
 
 
 if __name__ == "__main__":
-    {"hazirla": hazirla, "tara": tara, "yuruyen": yuruyen, "endustri": endustri, "guc": guc}[sys.argv[1]]()
+    adim = sys.argv[1]
+    if adim == "yuruyen" and len(sys.argv) > 2:
+        yuruyen(t_min=float(sys.argv[2]), K=int(sys.argv[3]) if len(sys.argv) > 3 else 5)
+    else:
+        {"hazirla": hazirla, "tara": tara, "yuruyen": yuruyen, "endustri": endustri, "guc": guc}[adim]()
