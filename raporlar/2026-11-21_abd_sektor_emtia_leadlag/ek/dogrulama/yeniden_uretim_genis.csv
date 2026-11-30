@@ -1,0 +1,38 @@
+olcu,benim,ana_ajan,tolerans,tur,karar
+oncu sayisi,4080.0,4157.0,0.05,oran,UYUSUYOR
+hedef sayisi,2539.0,2539.0,0.05,oran,UYUSUYOR
+gecerli cift,3170117.0,3266279.0,0.05,oran,UYUSUYOR
+|t_secim|>=4,286.0,319.0,0.05,oran,UYUSMUYOR
+beklenen |t|>=4 (normal),200.8,207.0,0.05,oran,UYUSUYOR
+BH q=0.10 secilen,1.0,2.0,0.0,mutlak,UYUSMUYOR
+BH esik |t|,5.534,5.44,0.05,fark,UYUSMUYOR
+kalibrasyon 0-1 ort hizali t,0.0098,0.01,0.05,fark,UYUSUYOR
+kalibrasyon 0-1 cift,2095845.0,2159052.0,0.05,oran,UYUSUYOR
+kalibrasyon 1-2 ort hizali t,0.0286,0.029,0.05,fark,UYUSUYOR
+kalibrasyon 1-2 cift,907112.0,934583.0,0.05,oran,UYUSUYOR
+kalibrasyon 2-3 ort hizali t,0.0593,0.061,0.05,fark,UYUSUYOR
+kalibrasyon 2-3 cift,156427.0,161463.0,0.05,oran,UYUSUYOR
+kalibrasyon 3-4 ort hizali t,0.1086,0.112,0.05,fark,UYUSUYOR
+kalibrasyon 3-4 cift,10447.0,10862.0,0.05,oran,UYUSUYOR
+kalibrasyon 4-5 ort hizali t,0.265,0.302,0.05,fark,UYUSUYOR
+kalibrasyon 4-5 cift,278.0,309.0,0.05,oran,UYUSMUYOR
+kalibrasyon 5-6 ort hizali t,0.8805,0.815,0.05,fark,UYUSMUYOR
+kalibrasyon 5-6 cift,8.0,10.0,0.05,oran,UYUSMUYOR
+kalibrasyon 6+ ort hizali t,,,0.05,fark,-
+kalibrasyon 6+ cift,0.0,,0.05,oran,-
+taban oran |t|<1 -> hizali t>=2.5,0.00694,0.007,0.0005,fark,UYUSUYOR
+yuruyen butun islem,43070.0,44784.0,0.05,oran,UYUSUYOR
+yuruyen butun brut bps/islem,7.74,7.8,2.0,fark,UYUSUYOR
+yuruyen butun net bps/islem,-1.29,-1.2,2.0,fark,UYUSUYOR
+yuruyen butun t (gunluk portfoy),-0.65,-0.59,0.3,fark,UYUSUYOR
+yuruyen buyuk islem,18198.0,18988.0,0.05,oran,UYUSUYOR
+yuruyen buyuk net bps/islem,2.66,2.3,2.0,fark,UYUSUYOR
+yuruyen buyuk t (gunluk portfoy),0.88,0.99,0.3,fark,UYUSUYOR
+"|t_secim|>=4, ana ajan oncu kumemle kisitli (parquet, 2 ondalik)",286.0,288.0,0.05,oran,UYUSUYOR
+ortak 2134 cift: corr(t_secim),0.99998,1.0,0.001,fark,UYUSUYOR
+ortak 2134 cift: corr(t_sinama),0.99991,1.0,0.001,fark,UYUSUYOR
+ABD oncu ciftleri (2030): medyan |dt_secim|,0.0028,0.0,0.05,fark,UYUSUYOR
+ABD oncu ciftleri (2030): n_secim birebir orani,1.0,1.0,0.0,fark,UYUSUYOR
+yabanci oncu ciftleri (104): medyan |dt_secim|,0.0366,0.0,0.05,fark,UYUSUYOR
+30 cift: max |dt_secim| (26 eslesen),0.061,0.0,0.1,fark,UYUSUYOR
+30 cift: max |dt_sinama| (26 eslesen),0.086,0.0,0.1,fark,UYUSUYOR

@@ -1,0 +1,11 @@
+bicim,tasarim,is_t,cift,ort_hizali_oos_t
+hedef_sakin,A,0-1,1620347,0.002
+hedef_sakin,A,1-2,692786,0.002
+hedef_sakin,A,2-3,110025,0.004
+hedef_sakin,A,3-4,5703,0.013
+hedef_sakin,A,4-+,111,-0.112
+hedef_sakin,B,0-1,2336951,0.0
+hedef_sakin,B,1-2,1009267,0.0
+hedef_sakin,B,2-3,145637,-0.007
+hedef_sakin,B,3-4,6186,-0.007
+hedef_sakin,B,4-+,87,-0.067

@@ -1,0 +1,7 @@
+sinama,cift,t_h1,t_h3,beklenen_t_h1,bh_bulunan,ters_yon_ort_t,ters_yon_bh
+sentetik,0->1 (1 gun),4.98,3.33,5.5,,,
+sentetik,1->0 (ters),1.22,1.46,,,,
+sentetik,2->3 (2 gun),-1.19,2.04,,,,
+sentetik,4->5 (ayni gun ikiz),-1.01,-1.14,,,,
+sentetik,diger |t|>=3 sayisi,2.0,,,,,
+"gercek Z + 0,10 (Z duzeyinde, 2008-2018)",159 cift,3.68,,,0.138,-0.24,0.0
