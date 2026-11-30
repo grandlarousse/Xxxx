@@ -1,0 +1,17 @@
+tasarim,grup,cift,kural,donem,k1_islem,k1_brut_bps,k1_fazla_brut_bps,k1_net_bps,k1_fazla_net_bps,k1_t_fazla_net,k1_t_ham_net,a1_islem,a1_brut_bps,a1_fazla_brut_bps,a1_net_bps,a1_fazla_net_bps,a1_t_fazla_net,a1_t_ham_net
+A,hepsi,48,ikiz - hedef z farki >= 1: geride kalani AL,secim,909,8.3,5.9,-0.3,-2.6,-0.33,-0.23,909,2.7,1.2,-5.9,-7.4,-1.47,-1.1
+A,hepsi,48,ikiz - hedef z farki >= 1: geride kalani AL,sinama,563,7.8,-2.4,-0.4,-10.5,-1.96,-1.25,563,-8.3,-13.5,-16.5,-21.7,-3.03,-2.6
+A,hepsi,48,ikiz - hedef z farki >= 2: geride kalani AL,secim,83,5.7,5.8,-2.2,-2.0,0.25,0.21,83,-21.9,-31.5,-29.7,-39.3,-1.77,-0.86
+A,hepsi,48,ikiz - hedef z farki >= 2: geride kalani AL,sinama,91,40.1,26.4,30.6,16.8,0.5,0.37,91,15.4,-13.1,5.8,-22.6,-0.2,0.28
+A,hisse-hisse,9,ikiz - hedef z farki >= 1: geride kalani AL,secim,117,3.3,8.9,-5.2,0.3,0.18,-0.09,117,-5.2,2.9,-13.7,-5.6,-0.12,-0.63
+A,hisse-hisse,9,ikiz - hedef z farki >= 1: geride kalani AL,sinama,177,20.0,-7.3,8.0,-19.4,-1.42,0.14,177,7.6,-1.7,-4.5,-13.7,-1.25,-0.65
+A,hisse-hisse,9,ikiz - hedef z farki >= 2: geride kalani AL,secim,21,-5.4,5.1,-12.6,-2.0,0.27,0.14,21,-38.7,-36.8,-45.9,-44.0,-0.8,-0.82
+A,hisse-hisse,9,ikiz - hedef z farki >= 2: geride kalani AL,sinama,50,26.2,16.9,14.5,5.2,0.37,0.5,50,51.0,29.4,39.3,17.7,0.65,1.23
+B,hepsi,151,ikiz - hedef z farki >= 1: geride kalani AL,secim,772,27.7,22.3,19.5,14.2,0.45,0.55,772,2.0,-0.0,-6.1,-8.1,-0.89,-0.64
+B,hepsi,151,ikiz - hedef z farki >= 1: geride kalani AL,sinama,865,-14.3,-4.4,-23.0,-13.1,-1.08,-0.86,865,-15.7,-7.8,-24.5,-16.5,-1.81,-2.55
+B,hepsi,151,ikiz - hedef z farki >= 2: geride kalani AL,secim,92,115.6,84.1,107.3,75.9,1.39,1.32,92,43.2,10.2,34.9,2.0,-0.1,-0.22
+B,hepsi,151,ikiz - hedef z farki >= 2: geride kalani AL,sinama,94,-103.4,-36.3,-112.6,-45.4,-0.9,-2.72,94,-65.6,-34.8,-74.7,-43.9,-1.43,-2.46
+B,hisse-hisse,18,ikiz - hedef z farki >= 1: geride kalani AL,secim,70,100.7,51.0,92.6,42.8,1.48,1.41,70,58.9,45.0,50.7,36.9,1.34,1.33
+B,hisse-hisse,18,ikiz - hedef z farki >= 1: geride kalani AL,sinama,77,-32.1,-45.3,-43.7,-56.8,-1.68,-0.97,77,-36.7,-40.5,-48.2,-52.0,-1.3,-1.06
+B,hisse-hisse,18,ikiz - hedef z farki >= 2: geride kalani AL,secim,26,77.7,79.6,68.8,70.7,0.61,0.88,26,47.4,48.6,38.6,39.7,0.27,0.75
+B,hisse-hisse,18,ikiz - hedef z farki >= 2: geride kalani AL,sinama,19,,,,,,,19,,,,,,

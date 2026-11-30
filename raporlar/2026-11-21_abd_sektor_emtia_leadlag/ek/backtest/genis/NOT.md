@@ -51,8 +51,12 @@ Gerçek verideki rastgele 300 çifte bilinen büyüklükte öncülük eklendi:
 | 0,10 sd | ~20 bps | %34 |
 | 0,15 sd | ~30 bps | %91 |
 
-Yani tarama, işlem başına ~25–30 bps ve üstündeki çift etkilerini büyük olasılıkla bulurdu; ~10 bps'lik etkileri tek tek bulamaz. Bu büyüklükteki etkiler 5–20 bps maliyetle zaten sınırda; yürüyen seçim (havuzlu) testi de bunların toplamda para kazandırmadığını gösteriyor.
+Çürütücünün düzeltmesi: etki hedefin Z'sine eklenip bütün hizalama ve maskelerden geçirilince 0,10 sd'lik etkinin bulunma oranı %34 değil %14. Ayrıca 0,05 sd'lik bir etki gerçekte olsaydı işlenebilirdi (öncü z ≥ 2 olduğunda brüt 32–41 bps, net +21–31 bps), ama tek bir çiftte 8 yılda t ≈ 1,1 verir: veriden seçilemez. Doğru gerekçe "bulunamayan etkiler işlenemez" değil, "böyle etkiler varsa bile önceden seçilemiyor; seçilenler de sınamada maliyeti karşılamıyor".
 
 ## Sonuç
 
-~6.000 ABD hisse/ETF ve 150 yabancı seri arasında, kapanışta alıp 1–3 gün tutarak işlenebilir öncü → takipçi ilişkisi bulunamadı. Bağımsız yeniden üretim ve çürütme: `ek/dogrulama/YENIDEN_URETIM_GENIS.md`, `ek/dogrulama/CURUTME_GENIS.md`.
+~6.000 ABD hisse/ETF ve 150 yabancı seri arasında, kapanışta alıp 1–3 gün tutarak işlenebilir öncü → takipçi ilişkisi bulunamadı. Küçük bir ilişki var (seçimde güçlü görünen çiftler sınamada da hafif aynı yönde; ilk N çiftlik havuzlar sınamada artık getiride t 2–4), ama yalnız alımlı portföye çevrilince fazla brüt getiri 0–3 bps; maliyetten sonra −5 ile −9 bps.
+
+Çürütücünün ek testleri (`kod/curutme_genis.py`, `ek/dogrulama/CURUTME_GENIS.md`): sektörden de arındırma, yalnız büyük öncü hareketleri (|z| ≥ 2 ve ≥ 3), hedefin sakin olduğu günler, ilk 50/200/1.000/5.000 çiftlik havuzlar, Asya ADR'lerinin ABD hareketini ertesi gün yakalaması, ikiz kâğıtlar arasında fark kapanması, yarıiletken/bellek grubu: hiçbirinde işlenebilir aday yok. MU → WDC (yalnız alım, kapanışta giriş, korumasız): 2008–18 +21 bps (t 1,7), 2019–22 +26 (t 1,0), 2023–26 +34 (t 1,2); yön tutarlı ama hiçbir dönemde anlamlı değil, kazancın çoğu gecede.
+
+Bağımsız yeniden üretim (`ek/dogrulama/YENIDEN_URETIM_GENIS.md`): sayılar tutuyor (2.134 ortak çiftte t korelasyonu 0,9999); sonucu değiştiren hata yok. 

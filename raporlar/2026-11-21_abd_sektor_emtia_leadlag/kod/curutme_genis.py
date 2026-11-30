@@ -463,9 +463,50 @@ def guc():
     kaydet(pd.DataFrame(rows), "guc_para.csv")
 
 
+# ------------------------------------------------------------------------------------------------ 5a-ters) SPY düşüşünde ADR al
+def adr_ters():
+    """adr() sonucu: SPY yükselişinden sonra Asya ADR'leri gece GERİ veriyor (aşırı tepki). Yalnız-alım karşılığı:
+    SPY/QQQ z <= -1 / -2 olan gün kapanışta ADR sepetini AL, ertesi açılışta (gece) ya da kapanışta sat."""
+    gun = pd.to_datetime(pd.read_csv(os.path.join(VG, "gunler.csv")).iloc[:, 0])
+    tk = pd.DatetimeIndex(gun)
+    hepsi = sorted({s for v in ADR.values() for s in v} | {"SPY", "QQQ"})
+    adj = pd.read_parquet(os.path.join(VG, "panel_adjclose.parquet")).reindex(index=tk, columns=hepsi)
+    ao = pd.read_parquet(os.path.join(VG, "panel_ao.parquet")).reindex(index=tk, columns=hepsi)
+    cl = pd.read_parquet(os.path.join(VG, "panel_close.parquet")).reindex(index=tk, columns=hepsi)
+    vo = pd.read_parquet(os.path.join(VG, "panel_volume.parquet")).reindex(index=tk, columns=hepsi)
+    dv = (cl * vo).rolling(60, min_periods=20).median().shift(1)
+    r = adj.pct_change(fill_method=None)
+    gece = (ao.shift(-1) / adj - 1).where(lambda x: x.abs() <= 0.5)
+    kk = (adj.shift(-1) / adj - 1).where(lambda x: x.abs() <= 0.5)
+    mal = pd.DataFrame(np.where(dv >= 100e6, 5, np.where(dv >= 20e6, 10, 20)) / 1e4, index=tk, columns=hepsi)
+    ok = (cl >= 5) & (dv >= 10e6)
+    rows = []
+    for oncu in ("SPY", "QQQ"):
+        z = r[oncu] / r[oncu].rolling(60, min_periods=40).std()
+        for esik in (-1.0, -2.0):
+            for bolge, uy in list(ADR.items()) + [("Asya_ev_piyasali_hepsi", sum([ADR[k] for k in ("Japonya", "Kore", "Tayvan", "Hindistan", "Cin_HK_ikincil")], []))]:
+                uy = [u for u in uy if u in adj.columns]
+                for donem, (b, e) in {"2008-2018": ("2008", "2018"), "2019-2022": ("2019", "2022"), "2023-2026": ("2023", "2026")}.items():
+                    sl = slice(b, e)
+                    rec = dict(oncu=oncu, kural=f"z<={esik:g}: kapanista AL", bolge=bolge, donem=donem)
+                    for ad, RR in (("gece", gece), ("kk1", kk)):
+                        m = ok[uy].loc[sl] & (z.loc[sl] <= esik).values[:, None] & RR[uy].loc[sl].notna()
+                        net = (RR[uy] - mal[uy]).loc[sl].where(m)
+                        kos = RR[uy].loc[sl].where(ok[uy].loc[sl])
+                        g = net.mean(axis=1).dropna()
+                        rec[f"{ad}_islem"] = int(m.values.sum())
+                        rec[f"{ad}_brut_bps"] = round(float(np.nanmean(RR[uy].loc[sl].where(m).values)) * 1e4, 1)
+                        rec[f"{ad}_kosulsuz_bps"] = round(float(np.nanmean(kos.values)) * 1e4, 1)
+                        rec[f"{ad}_net_bps"] = round(float(np.nanmean(net.values)) * 1e4, 1)
+                        rec[f"{ad}_t_net"] = round(float(o.nw_t(g.values, 0)), 2)
+                        rec[f"{ad}_gun"] = len(g)
+                    rows.append(rec)
+    kaydet(pd.DataFrame(rows), "adr_ters.csv")
+
+
 if __name__ == "__main__":
     a = sys.argv[1]
     if a == "kosul":
         kosul(sys.argv[2])
     else:
-        {"kod": kod, "temel": temel, "sektor": sektor, "adr": adr, "ikiz": ikiz, "guc": guc}[a]()
+        {"kod": kod, "temel": temel, "sektor": sektor, "adr": adr, "adr_ters": adr_ters, "ikiz": ikiz, "guc": guc}[a]()

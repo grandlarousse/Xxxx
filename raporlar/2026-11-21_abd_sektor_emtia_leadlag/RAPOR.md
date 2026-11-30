@@ -4,7 +4,7 @@
 
 ## 1. Kısa yanıt
 
-- **"A yükseldi, ertesi gün B'yi al" türü öncülük ABD'de günlük veride yok.** Yaklaşık 63 bin işlem testi ve 404 bin çiftlik tarama yaptık; sıkı ölçütle tek bir "sağlam" sinyal çıkmadı. Bilgi aynı gün fiyatlanıyor.
+- **"A yükseldi, ertesi gün B'yi al" türü işlenebilir öncülük ABD'de günlük veride yok.** İlk çalışmada 628 likit hisse ve 289 ETF arasında 404 bin çift, 30 Kasım'da ise ABD'de işlem gören ~5.800 hisse ve 240 ETF arasında 3–5 milyon çift tarandı (bölüm 5.8). Küçük bir ilişki var, ama maliyetten sonra para kazandırmıyor. Bilgi büyük ölçüde aynı gün fiyatlanıyor.
 - **Denenebilir üç kural kaldı** (bölüm 3): panik günü dönüşü (VIX > 25 iken günün dibinde kapanan QQQ'yu al), MU → WDC, rafineri marjı → VLO. Üçü de bağımsız kodla yeniden üretildi; çürütme testlerinden zayıflayarak geçti. Senin uygulayacağın hâlleriyle (yalnız alım, korumasız) 2019 sonrası kanıtları zayıf: "işe yarar" değil, "denenebilir" say.
 - **Beklenti küçük:** işlem başına net %0,2–0,3. Makul pozisyon boyutuyla üç kuralın toplam katkısı yılda sermayenin %1,5–2'si düzeyinde; kötü yılda eksi. "Ciddi kazanç" beklentisini bu veriler desteklemiyor.
 - **Maliyet belirleyici:** hesaplar gidiş-dönüş 5 bps (bps = yüzde birin yüzde biri) maliyetle yapıldı. Yüzde 0,25 komisyon alan kurumda maliyet 50 bps'i aşar ve hiçbir kural çalışmaz.
@@ -46,7 +46,7 @@ Terimler. **VIX**: S&P 500 opsiyonlarından hesaplanan beklenen oynaklık endeks
 - **Kural:** MU'nun piyasadan arındırılmış günlük getirisinin z'si ≥ +1 ise kapanışta WDC al, 3 gün tut.
 - **Sıklık:** yılda ~33 sinyal.
 - **Gerçekçi beklenti:** 20–50 bps/işlem. WDC'nin 3 günlük oynaklığı uzun dönemde ~%5, şu an ~%9.
-- **Güçlü kanıt:** iki yönlü ve SPY ile korunmuş hâli: 1.444 işlem, +51 bps, t 3,7 / 2,4. MU, 158 aday öncü arasında 1. sırada; ters yönde etki yok. Ertesi açılış girişi +41 bps.
+- **Güçlü kanıt:** iki yönlü ve SPY ile korunmuş hâli: 1.444 işlem, +51 bps, t 3,7 / 2,4. Geniş taramada (30 Kasım) yalnız alım ve korumasız: 2008–18 +21 bps (t 1,7), 2019–22 +26 (t 1,0), 2023–26 +34 (t 1,2). MU, 158 aday öncü arasında 1. sırada; ters yönde etki yok. Ertesi açılış girişi +41 bps.
 - **Zayıf kanıt:** korumasız alım +52 bps ama t 1,0 / 1,7; en iyi 10 işlem çıkınca +21 bps. Seçim dönemindeki güç satış bacağından geliyor.
 - **Güven:** korumalı hâli KOŞULLU; korumasız alım İZLE düzeyi. Küçük boy.
 - **Kontrol göstergeleri (22 Kasım ek testi; 14 süzgeç denendi, `kod/mu_wdc_suzgec.py`):**
@@ -209,6 +209,16 @@ Büyük tepki (|z| ≥ 2) veren 19.056 bilanço olayında, tepki günü kapanı�
 **MU → WDC.** Önceden yazılı bir hipotezdi (bellek fiyat döngüsü: MU'nun haberi depolama hisselerine birkaç günde yayılır). MU'yu 59 yarıiletken ve 99 rastgele hisseyle değiştirince MU birinci çıkıyor; ters yön sıfır; hedefin aynı gün tepkisi hesaba katılınca da anlamlı. Zayıf yanı: seçim dönemindeki gücü satış bacağından geliyor, yalnız alım yapan için kanıt daha zayıf.
 
 **Rafineri marjı → VLO.** Öncüye özgü: ham petrol, Brent ve XLE aynı etkiyi vermiyor, benzin marjı veriyor. Öncü bir gün geciktirilince etki kayboluyor (olması gereken bu). Ama korumalı hâli yalnız sakin piyasada çalışıyor, korumasız alımın 2019 sonrası kanıtı zayıf ve sonuç en iyi 10 işleme duyarlı.
+
+### 5.8 Bütün ABD hisseleri (30 Kasım 2026 ek taraması)
+
+Ayrıntı: `ek/backtest/genis/NOT.md`.
+- **Evren:** Nasdaq listesindeki bütün adi hisse ve ADR'ler (5.785), 240 ETF, 151 yabancı/vadeli seri; 2007–2026. İşlenebilir hedef: fiyat ≥ 5 $ ve günlük hacim ≥ 10 mn $ (günde ~2.450 kâğıt). Daha küçük hisseler kapanış fiyatları bayat ve maliyetleri yüksek olduğu için hedef olarak dışarıda.
+- **Bütün çiftler:** 3,3 milyon (seçim 2008–2018 / sınama 2019–2026) ve 5,1 milyon (2019–2022 / 2023–2026) çift. Şans düzeltmesinden sonra 2 çift seçildi; ikisi de sınamada tutmadı. Seçimde en güçlü görünen çiftlerin etkisinin ~%93'ü sonradan kayboluyor. Sınamada tutan birkaçı (Asya ADR'leri) ertesi açılışta kazandırmıyor.
+- **Her yıl yeniden seçim** (gerçek zamanlı uygulanabilirlik): 2012–2026'da 44.784 alım, işlem başına net −1,2 bps.
+- **Endüstri içinde büyükten küçüğe yayılım:** yok; hafif tersine dönüş.
+- **Denetim:** bağımsız yeniden üretim sayıları tuttu; çürütücü 9 ek biçimde (sektörden arındırma, yalnız büyük hareketler, havuzlar, ADR'ler, ikizler, yarıiletken grubu) işlenebilir aday bulamadı. Ayrıca MU → WDC'yi yalnız alım ve korumasız olarak üç dönemde sınadı: +21 / +26 / +34 bps ama t 1,7 / 1,0 / 1,2. Yön tutarlı, kanıt zayıf.
+- **Sınır:** tarama işlem başına ~25–30 bps ve üstündeki çift etkilerini büyük olasılıkla bulur; ~10 bps'lik etkileri tek tek bulamaz. Böyle etkiler varsa bile önceden seçilemiyor; seçilenler sınamada maliyeti karşılamıyor.
 
 ## 6. Uygulama: emir, saat, maliyet
 
