@@ -57,3 +57,16 @@ Klasör: `2026-11-10_arastirma_verimliligi/`
 
 - `RAPOR.md`: 23 oturumun kullanım analizi (maliyet, alt ajan sayısı, kota payı), ajan sayısı eşikleri, yapılacaklar ve depo dışı kullanım için kısa prompt.
 - Depo kökündeki `CLAUDE.md`: araştırma protokolü. Varsayılan dalda durduğunda her oturuma ve alt ajana kendiliğinden yüklenir.
+
+---
+
+# BIST 100 ← yurt dışı endeksler lead-lag ve ABD endeksleri ↔ altın (30.11.2026)
+
+Klasör: `2026-11-30_bist100_yurtdisi_leadlag/`
+
+- `RAPOR.md`: Sentez. Hangi yurt dışı endeksler önemli (TradingView kodlarıyla), ertesi sabah açılış boşluğu tablosu, kullanıcının "akşam al, ertesi gün sat" kuralının bütün işlenebilir rotalarda testi (kapanış, VİOP akşam seansı gerçek fiyatları, sabah, çok günlü, seans içi), ABD endeksleri ↔ XAUUSD bölümü, doğrulama kapsamı.
+- `notlar/`: Dondurulmuş yöntem şartnameleri ve iki yöntem denetimi.
+- `ek/`: Ajan notları, sonuç tabloları, iddia defterleri ve doğrulamaları, bağımsız yeniden üretim.
+- `veri/`, `kod/`: İşlenmiş paneller ve betikler. `kod/b3_saatlik/aksam_topla.py` VİOP akşam fiyatlarını her gün biriktirir.
+
+Yatırım tavsiyesi değildir.

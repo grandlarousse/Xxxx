@@ -1,0 +1,51 @@
+blok,olcu,orneklem,n,corr,p,beta
+aynı gün,"corr(S&P_t, XU100_cc_t) TL",P0_2010_16,1592,0.3502,0.0000,0.5271
+aynı gün,"corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)",P0_2010_16,1592,0.4148,0.0000,0.7834
+önceki gün,"corr(S&P_t-1, XU100_cc_t) TL",P0_2010_16,1645,0.1182,0.0004,0.1780
+önceki gün,"corr(S&P_t-1, XU100_gap_t) TL",P0_2010_16,1657,0.2534,0.0000,0.1813
+önceki gün,"corr(S&P_t-1, XU100_id_t) TL",P0_2010_16,1658,-0.0001,0.9981,-0.0001
+ayrıştırma,"corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)",P0_2010_16,1645,-0.0066,0.8139,-0.0261
+ayrıştırma,"corr(ES_res kapanış sonrası kısım, XU100_cc_t)",P0_2010_16,1645,0.1258,0.0003,0.2007
+ayrıştırma,"corr(ES_res, XU100_gap_t)",P0_2010_16,1657,0.2741,0.0000,0.2079
+ayrıştırma,"corr(ES_res, XU100_id_t)",P0_2010_16,1658,-0.0035,0.9117,-0.0048
+aynı gün,"corr(S&P_t, XU100_cc_t) TL",P1_2016_11+,2311,0.2367,0.0000,0.3278
+aynı gün,"corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)",P1_2016_11+,2311,0.2426,0.0000,0.4301
+aynı gün,"corr(S&P_t, XU100_cc_t) USD, kur F_USDTRY uzlaşma 15:10 (hizalı)",P1_2016_11+,2230,0.2369,0.0000,0.4223
+önceki gün,"corr(S&P_t-1, XU100_cc_t) TL",P1_2016_11+,2389,0.0457,0.1021,0.0641
+önceki gün,"corr(S&P_t-1, XU100_gap_t) TL",P1_2016_11+,2437,0.1885,0.0011,0.1166
+önceki gün,"corr(S&P_t-1, XU100_id_t) TL",P1_2016_11+,2438,-0.0299,0.2372,-0.0379
+önceki gün,"corr(S&P_t-1, XU100_cc_t) USD (F kur)",P1_2016_11+,2303,0.0481,0.0793,0.0865
+ayrıştırma,"corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)",P1_2016_11+,2388,0.0052,0.7778,0.0231
+ayrıştırma,"corr(ES_res kapanış sonrası kısım, XU100_cc_t)",P1_2016_11+,2388,0.0364,0.2103,0.0521
+ayrıştırma,"corr(ES_res, XU100_gap_t)",P1_2016_11+,2436,0.1555,0.0050,0.0979
+ayrıştırma,"corr(ES_res, XU100_id_t)",P1_2016_11+,2437,-0.0233,0.3506,-0.0301
+aynı gün,"corr(S&P_t, XU100_cc_t) TL",P2_2022+,1145,0.1782,0.0000,0.2873
+aynı gün,"corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)",P2_2022+,1145,0.1897,0.0000,0.3183
+aynı gün,"corr(S&P_t, XU100_cc_t) USD, kur F_USDTRY uzlaşma 15:10 (hizalı)",P2_2022+,1145,0.1777,0.0000,0.3131
+önceki gün,"corr(S&P_t-1, XU100_cc_t) TL",P2_2022+,1187,0.0750,0.0058,0.1226
+önceki gün,"corr(S&P_t-1, XU100_gap_t) TL",P2_2022+,1200,0.2256,0.0000,0.1547
+önceki gün,"corr(S&P_t-1, XU100_id_t) TL",P2_2022+,1201,-0.0161,0.5853,-0.0237
+önceki gün,"corr(S&P_t-1, XU100_cc_t) USD (F kur)",P2_2022+,1187,0.0985,0.0012,0.1758
+ayrıştırma,"corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)",P2_2022+,1187,0.0319,0.2891,0.3041
+ayrıştırma,"corr(ES_res kapanış sonrası kısım, XU100_cc_t)",P2_2022+,1187,0.0741,0.0075,0.1223
+ayrıştırma,"corr(ES_res, XU100_gap_t)",P2_2022+,1200,0.2102,0.0000,0.1454
+ayrıştırma,"corr(ES_res, XU100_id_t)",P2_2022+,1201,-0.0081,0.7918,-0.0120
+saatlik ES penceresi,"corr(ES A_15_20_onceki, XU100_gap_t)",saatlik,573,0.2408,0.0000,0.2556
+saatlik ES penceresi,"corr(ES A_15_20_onceki, XU100_id_t)",saatlik,574,-0.0044,0.9321,-0.0083
+saatlik ES penceresi,"corr(ES A_15_20_onceki, XU100_cc_t)",saatlik,570,0.1145,0.0038,0.2485
+saatlik ES penceresi,"corr(ES B_20_0630, XU100_gap_t)",saatlik,571,0.4248,0.0000,0.5927
+saatlik ES penceresi,"corr(ES B_20_0630, XU100_id_t)",saatlik,574,0.0497,0.3197,0.1209
+saatlik ES penceresi,"corr(ES B_20_0630, XU100_cc_t)",saatlik,569,0.2511,0.0000,0.7121
+saatlik ES penceresi,"corr(ES C_0630_15, XU100_gap_t)",saatlik,571,-0.0593,0.3351,-0.0746
+saatlik ES penceresi,"corr(ES C_0630_15, XU100_id_t)",saatlik,573,0.2923,0.0000,0.6531
+saatlik ES penceresi,"corr(ES C_0630_15, XU100_cc_t)",saatlik,568,0.2152,0.0001,0.5537
+saatlik ES penceresi,"corr(ES D_15_20_ayni, XU100_gap_t)",saatlik,572,-0.0871,0.0383,-0.0933
+saatlik ES penceresi,"corr(ES D_15_20_ayni, XU100_id_t)",saatlik,574,-0.0113,0.7122,-0.0218
+saatlik ES penceresi,"corr(ES D_15_20_ayni, XU100_cc_t)",saatlik,569,-0.0487,0.2115,-0.1068
+saatlik ES penceresi,"corr(ES ES_15_15, XU100_gap_t)",saatlik,560,0.3767,0.0000,0.2890
+saatlik ES penceresi,"corr(ES ES_15_15, XU100_id_t)",saatlik,562,0.2071,0.0011,0.2864
+saatlik ES penceresi,"corr(ES ES_15_15, XU100_cc_t)",saatlik,558,0.3530,0.0000,0.5560
+saatlik eşzamanlı,"corr(ES 15:10→15:10, XU100_cc) TL",saatlik,558,0.3530,0.0000,0.5560
+saatlik eşzamanlı,"corr(ES 15:10→15:10, XU100_cc) USD (TRY=X saatlik)",saatlik,558,0.3510,0.0000,0.5786
+saatlik örneklem kıyas,"corr(S&P_t, XU100_cc_t) TL (aynı günler)",saatlik,549,0.2008,0.0042,0.2974
+saatlik örneklem kıyas,"corr(S&P_t-1, XU100_cc_t) TL (aynı günler)",saatlik,558,0.1275,0.0011,0.1867

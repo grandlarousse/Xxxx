@@ -1,0 +1,758 @@
+tablo,kimlik,p,p_BH
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) TL|P0_2010_16",2.7416e-28,5.1884e-26
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)|P0_2010_16",2.5726e-45,1.9475e-42
+izlenim,"önceki gün|corr(S&P_t-1, XU100_cc_t) TL|P0_2010_16",0.00037446,0.0015379
+izlenim,"önceki gün|corr(S&P_t-1, XU100_gap_t) TL|P0_2010_16",1.9621e-12,4.6416e-11
+izlenim,"önceki gün|corr(S&P_t-1, XU100_id_t) TL|P0_2010_16",0.99809,0.99809
+izlenim,"ayrıştırma|corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)|P0_2010_16",0.81387,0.88014
+izlenim,"ayrıştırma|corr(ES_res kapanış sonrası kısım, XU100_cc_t)|P0_2010_16",0.00029838,0.0012981
+izlenim,"ayrıştırma|corr(ES_res, XU100_gap_t)|P0_2010_16",7.6138e-17,3.0335e-15
+izlenim,"ayrıştırma|corr(ES_res, XU100_id_t)|P0_2010_16",0.91168,0.9441
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) TL|P1_2016_11+",7.3437e-18,3.4745e-16
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)|P1_2016_11+",1.1068e-21,7.6171e-20
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) USD, kur F_USDTRY uzlaşma 15:10 (hizalı)|P1_2016_11+",3.7602e-20,2.1896e-18
+izlenim,"önceki gün|corr(S&P_t-1, XU100_cc_t) TL|P1_2016_11+",0.10211,0.19519
+izlenim,"önceki gün|corr(S&P_t-1, XU100_gap_t) TL|P1_2016_11+",0.0010865,0.0038577
+izlenim,"önceki gün|corr(S&P_t-1, XU100_id_t) TL|P1_2016_11+",0.23723,0.38703
+izlenim,"önceki gün|corr(S&P_t-1, XU100_cc_t) USD (F kur)|P1_2016_11+",0.079324,0.15802
+izlenim,"ayrıştırma|corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)|P1_2016_11+",0.77778,0.85879
+izlenim,"ayrıştırma|corr(ES_res kapanış sonrası kısım, XU100_cc_t)|P1_2016_11+",0.21027,0.35373
+izlenim,"ayrıştırma|corr(ES_res, XU100_gap_t)|P1_2016_11+",0.0049807,0.014282
+izlenim,"ayrıştırma|corr(ES_res, XU100_id_t)|P1_2016_11+",0.35065,0.51342
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) TL|P2_2022+",1.6972e-06,1.3373e-05
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) USD, kur TRY=X 00:00 UTC (hizasız)|P2_2022+",3.5955e-07,3.1285e-06
+izlenim,"aynı gün|corr(S&P_t, XU100_cc_t) USD, kur F_USDTRY uzlaşma 15:10 (hizalı)|P2_2022+",1.7136e-06,1.3373e-05
+izlenim,"önceki gün|corr(S&P_t-1, XU100_cc_t) TL|P2_2022+",0.0057738,0.016309
+izlenim,"önceki gün|corr(S&P_t-1, XU100_gap_t) TL|P2_2022+",2.1054e-11,4.5536e-10
+izlenim,"önceki gün|corr(S&P_t-1, XU100_id_t) TL|P2_2022+",0.58533,0.71932
+izlenim,"önceki gün|corr(S&P_t-1, XU100_cc_t) USD (F kur)|P2_2022+",0.0012273,0.0042039
+izlenim,"ayrıştırma|corr(ES_on görülen kısım β̂·cc_t-1, XU100_cc_t)|P2_2022+",0.28911,0.45124
+izlenim,"ayrıştırma|corr(ES_res kapanış sonrası kısım, XU100_cc_t)|P2_2022+",0.0075481,0.020554
+izlenim,"ayrıştırma|corr(ES_res, XU100_gap_t)|P2_2022+",8.8067e-10,1.2121e-08
+izlenim,"ayrıştırma|corr(ES_res, XU100_id_t)|P2_2022+",0.79177,0.86739
+izlenim,"saatlik ES penceresi|corr(ES A_15_20_onceki, XU100_gap_t)|None",7.5701e-10,1.102e-08
+izlenim,"saatlik ES penceresi|corr(ES A_15_20_onceki, XU100_id_t)|None",0.93207,0.95607
+izlenim,"saatlik ES penceresi|corr(ES A_15_20_onceki, XU100_cc_t)|None",0.0037634,0.011534
+izlenim,"saatlik ES penceresi|corr(ES B_20_0630, XU100_gap_t)|None",2.7928e-06,2.0727e-05
+izlenim,"saatlik ES penceresi|corr(ES B_20_0630, XU100_id_t)|None",0.31968,0.48111
+izlenim,"saatlik ES penceresi|corr(ES B_20_0630, XU100_cc_t)|None",3.931e-06,2.7811e-05
+izlenim,"saatlik ES penceresi|corr(ES C_0630_15, XU100_gap_t)|None",0.33511,0.49755
+izlenim,"saatlik ES penceresi|corr(ES C_0630_15, XU100_id_t)|None",3.98e-10,6.5497e-09
+izlenim,"saatlik ES penceresi|corr(ES C_0630_15, XU100_cc_t)|None",7.7613e-05,0.00038401
+izlenim,"saatlik ES penceresi|corr(ES D_15_20_ayni, XU100_gap_t)|None",0.038279,0.084728
+izlenim,"saatlik ES penceresi|corr(ES D_15_20_ayni, XU100_id_t)|None",0.71223,0.81452
+izlenim,"saatlik ES penceresi|corr(ES D_15_20_ayni, XU100_cc_t)|None",0.2115,0.35501
+izlenim,"saatlik ES penceresi|corr(ES ES_15_15, XU100_gap_t)|None",7.2014e-10,1.0903e-08
+izlenim,"saatlik ES penceresi|corr(ES ES_15_15, XU100_id_t)|None",0.0010602,0.0038037
+izlenim,"saatlik ES penceresi|corr(ES ES_15_15, XU100_cc_t)|None",2.44e-10,4.198e-09
+izlenim,"saatlik eşzamanlı|corr(ES 15:10→15:10, XU100_cc) TL|None",2.44e-10,4.198e-09
+izlenim,"saatlik eşzamanlı|corr(ES 15:10→15:10, XU100_cc) USD (TRY=X saatlik)|None",9.7731e-11,1.8044e-09
+izlenim,"saatlik örneklem kıyas|corr(S&P_t, XU100_cc_t) TL (aynı günler)|None",0.0041891,0.012436
+izlenim,"saatlik örneklem kıyas|corr(S&P_t-1, XU100_cc_t) TL (aynı günler)|None",0.0010808,0.0038577
+gunluk,ES=F|gap|P0_2010_16|corr,7.6138e-17,3.0335e-15
+gunluk,ES=F|id|P0_2010_16|corr,0.91168,0.9441
+gunluk,ES=F|cc|P0_2010_16|corr,0.00029838,0.0012981
+gunluk,ES=F|gap|P1_2016_11+|corr,0.0049807,0.014282
+gunluk,ES=F|id|P1_2016_11+|corr,0.35065,0.51342
+gunluk,ES=F|cc|P1_2016_11+|corr,0.21027,0.35373
+gunluk,ES=F|Fgap|P1_2016_11+|corr,2.3343e-05,0.00013593
+gunluk,ES=F|gap|P2_2022+|corr,8.8067e-10,1.2121e-08
+gunluk,ES=F|id|P2_2022+|corr,0.79177,0.86739
+gunluk,ES=F|cc|P2_2022+|corr,0.0075481,0.020554
+gunluk,ES=F|Fgap|P2_2022+|corr,8.1576e-07,6.7123e-06
+gunluk,^GSPC|gap|P0_2010_16|corr,3.095e-17,1.3782e-15
+gunluk,^GSPC|id|P0_2010_16|corr,0.98793,0.99186
+gunluk,^GSPC|cc|P0_2010_16|corr,0.00013012,0.00060061
+gunluk,^GSPC|gap|P1_2016_11+|corr,0.0011411,0.0039591
+gunluk,^GSPC|id|P1_2016_11+|corr,0.38048,0.5405
+gunluk,^GSPC|cc|P1_2016_11+|corr,0.08938,0.17529
+gunluk,^GSPC|Fgap|P1_2016_11+|corr,1.2701e-05,7.8168e-05
+gunluk,^GSPC|gap|P2_2022+|corr,1.0743e-09,1.4522e-08
+gunluk,^GSPC|id|P2_2022+|corr,0.70895,0.81452
+gunluk,^GSPC|cc|P2_2022+|corr,0.0097021,0.025502
+gunluk,^GSPC|Fgap|P2_2022+|corr,8.6127e-07,7.0105e-06
+gunluk,NQ=F|gap|P0_2010_16|corr,6.5652e-18,3.3132e-16
+gunluk,NQ=F|id|P0_2010_16|corr,0.97123,0.97639
+gunluk,NQ=F|cc|P0_2010_16|corr,8.8761e-05,0.00043072
+gunluk,NQ=F|gap|P1_2016_11+|corr,0.00013574,0.00062274
+gunluk,NQ=F|id|P1_2016_11+|corr,0.56323,0.70241
+gunluk,NQ=F|cc|P1_2016_11+|corr,0.031119,0.070529
+gunluk,NQ=F|Fgap|P1_2016_11+|corr,1.4751e-06,1.1754e-05
+gunluk,NQ=F|gap|P2_2022+|corr,6.1913e-10,9.5649e-09
+gunluk,NQ=F|id|P2_2022+|corr,0.80312,0.87477
+gunluk,NQ=F|cc|P2_2022+|corr,0.0021787,0.0070181
+gunluk,NQ=F|Fgap|P2_2022+|corr,2.7652e-07,2.4626e-06
+gunluk,YM=F|gap|P0_2010_16|corr,3.5563e-14,1.0768e-12
+gunluk,YM=F|id|P0_2010_16|corr,0.89078,0.93397
+gunluk,YM=F|cc|P0_2010_16|corr,0.00037082,0.001534
+gunluk,YM=F|gap|P1_2016_11+|corr,0.010629,0.027631
+gunluk,YM=F|id|P1_2016_11+|corr,0.2766,0.43622
+gunluk,YM=F|cc|P1_2016_11+|corr,0.38056,0.5405
+gunluk,YM=F|Fgap|P1_2016_11+|corr,4.0258e-05,0.00022083
+gunluk,YM=F|gap|P2_2022+|corr,3.1416e-08,3.4974e-07
+gunluk,YM=F|id|P2_2022+|corr,0.48682,0.63648
+gunluk,YM=F|cc|P2_2022+|corr,0.046668,0.099515
+gunluk,YM=F|Fgap|P2_2022+|corr,5.2902e-06,3.674e-05
+gunluk,RTY=F|gap|P1_2016_11+|corr,0.00012949,0.00060061
+gunluk,RTY=F|id|P1_2016_11+|corr,0.71523,0.81663
+gunluk,RTY=F|cc|P1_2016_11+|corr,0.046069,0.098762
+gunluk,RTY=F|Fgap|P1_2016_11+|corr,2.2571e-06,1.7086e-05
+gunluk,RTY=F|gap|P2_2022+|corr,3.715e-10,6.2494e-09
+gunluk,RTY=F|id|P2_2022+|corr,0.94712,0.96017
+gunluk,RTY=F|cc|P2_2022+|corr,0.0040565,0.012111
+gunluk,RTY=F|Fgap|P2_2022+|corr,6.4212e-07,5.3416e-06
+gunluk,TUR|gap|P0_2010_16|corr,0.0011454,0.0039591
+gunluk,TUR|gap|P0_2010_16|kismi,0.42003,0.57602
+gunluk,TUR|id|P0_2010_16|corr,0.19924,0.33894
+gunluk,TUR|id|P0_2010_16|kismi,0.09502,0.18349
+gunluk,TUR|cc|P0_2010_16|corr,0.0020302,0.006596
+gunluk,TUR|cc|P0_2010_16|kismi,0.07269,0.14694
+gunluk,TUR|gap|P1_2016_11+|corr,6.1785e-05,0.00032063
+gunluk,TUR|gap|P1_2016_11+|kismi,0.00070416,0.0027058
+gunluk,TUR|id|P1_2016_11+|corr,0.3744,0.53779
+gunluk,TUR|id|P1_2016_11+|kismi,0.46107,0.61127
+gunluk,TUR|cc|P1_2016_11+|corr,0.66314,0.77829
+gunluk,TUR|cc|P1_2016_11+|kismi,0.78718,0.86487
+gunluk,TUR|Fgap|P1_2016_11+|corr,0.00010677,0.00050514
+gunluk,TUR|Fgap|P1_2016_11+|kismi,0.00040687,0.0016383
+gunluk,TUR|gap|P2_2022+|corr,1.1089e-07,1.1045e-06
+gunluk,TUR|gap|P2_2022+|kismi,2.3283e-05,0.00013593
+gunluk,TUR|id|P2_2022+|corr,0.049074,0.10406
+gunluk,TUR|id|P2_2022+|kismi,0.042365,0.092422
+gunluk,TUR|cc|P2_2022+|corr,0.60523,0.7354
+gunluk,TUR|cc|P2_2022+|kismi,0.89486,0.93565
+gunluk,TUR|Fgap|P2_2022+|corr,1.8697e-07,1.7261e-06
+gunluk,TUR|Fgap|P2_2022+|kismi,1.567e-05,9.4143e-05
+gunluk,TUR_Fkur|gap|P1_2016_11+|corr,5.9364e-06,4.0585e-05
+gunluk,TUR_Fkur|gap|P1_2016_11+|kismi,1.2101e-05,7.5088e-05
+gunluk,TUR_Fkur|id|P1_2016_11+|corr,0.01758,0.043491
+gunluk,TUR_Fkur|id|P1_2016_11+|kismi,0.027001,0.062316
+gunluk,TUR_Fkur|cc|P1_2016_11+|corr,0.99585,0.99717
+gunluk,TUR_Fkur|cc|P1_2016_11+|kismi,0.84719,0.90582
+gunluk,TUR_Fkur|Fgap|P1_2016_11+|corr,3.0224e-14,9.9477e-13
+gunluk,TUR_Fkur|Fgap|P1_2016_11+|kismi,8.9597e-12,1.9948e-10
+gunluk,TUR_Fkur|gap|P2_2022+|corr,2.0392e-08,2.304e-07
+gunluk,TUR_Fkur|gap|P2_2022+|kismi,7.1143e-06,4.7657e-05
+gunluk,TUR_Fkur|id|P2_2022+|corr,0.072792,0.14694
+gunluk,TUR_Fkur|id|P2_2022+|kismi,0.067881,0.13776
+gunluk,TUR_Fkur|cc|P2_2022+|corr,0.4307,0.58631
+gunluk,TUR_Fkur|cc|P2_2022+|kismi,0.83857,0.90042
+gunluk,TUR_Fkur|Fgap|P2_2022+|corr,7.9024e-08,8.3085e-07
+gunluk,TUR_Fkur|Fgap|P2_2022+|kismi,7.5704e-06,4.9833e-05
+gunluk,EEM|gap|P0_2010_16|corr,1.9415e-13,4.8991e-12
+gunluk,EEM|gap|P0_2010_16|kismi,0.038884,0.085816
+gunluk,EEM|id|P0_2010_16|corr,0.033984,0.076566
+gunluk,EEM|id|P0_2010_16|kismi,3.7174e-06,2.6801e-05
+gunluk,EEM|cc|P0_2010_16|corr,2.1295e-07,1.9191e-06
+gunluk,EEM|cc|P0_2010_16|kismi,1.2378e-06,9.9686e-06
+gunluk,EEM|gap|P1_2016_11+|corr,0.0040552,0.012111
+gunluk,EEM|gap|P1_2016_11+|kismi,0.50741,0.65436
+gunluk,EEM|id|P1_2016_11+|corr,0.64377,0.76504
+gunluk,EEM|id|P1_2016_11+|kismi,0.084636,0.16739
+gunluk,EEM|cc|P1_2016_11+|corr,0.049296,0.10424
+gunluk,EEM|cc|P1_2016_11+|kismi,0.28828,0.45089
+gunluk,EEM|Fgap|P1_2016_11+|corr,1.6806e-05,0.00010017
+gunluk,EEM|Fgap|P1_2016_11+|kismi,0.61033,0.74041
+gunluk,EEM|gap|P2_2022+|corr,3.7648e-06,2.6886e-05
+gunluk,EEM|gap|P2_2022+|kismi,0.80456,0.87508
+gunluk,EEM|id|P2_2022+|corr,0.86274,0.91726
+gunluk,EEM|id|P2_2022+|kismi,0.62032,0.74753
+gunluk,EEM|cc|P2_2022+|corr,0.019238,0.047283
+gunluk,EEM|cc|P2_2022+|kismi,0.54042,0.67957
+gunluk,EEM|Fgap|P2_2022+|corr,1.5379e-05,9.3134e-05
+gunluk,EEM|Fgap|P2_2022+|kismi,0.34866,0.5125
+gunluk,^STOXX50E|gap|P0_2010_16|corr,0.0015909,0.0053289
+gunluk,^STOXX50E|gap|P0_2010_16|kismi,0.00035353,0.0014868
+gunluk,^STOXX50E|id|P0_2010_16|corr,0.51609,0.65993
+gunluk,^STOXX50E|id|P0_2010_16|kismi,0.43123,0.58631
+gunluk,^STOXX50E|cc|P0_2010_16|corr,0.026982,0.062316
+gunluk,^STOXX50E|cc|P0_2010_16|kismi,0.4425,0.59393
+gunluk,^STOXX50E|gap|P1_2016_11+|corr,0.73751,0.82888
+gunluk,^STOXX50E|gap|P1_2016_11+|kismi,0.0078298,0.021168
+gunluk,^STOXX50E|id|P1_2016_11+|corr,0.49001,0.63735
+gunluk,^STOXX50E|id|P1_2016_11+|kismi,0.13042,0.23847
+gunluk,^STOXX50E|cc|P1_2016_11+|corr,0.64208,0.76424
+gunluk,^STOXX50E|cc|P1_2016_11+|kismi,0.65017,0.77023
+gunluk,^STOXX50E|Fgap|P1_2016_11+|corr,0.75043,0.83663
+gunluk,^STOXX50E|Fgap|P1_2016_11+|kismi,0.0017494,0.0057577
+gunluk,^STOXX50E|gap|P2_2022+|corr,0.5069,0.65436
+gunluk,^STOXX50E|gap|P2_2022+|kismi,0.090582,0.17673
+gunluk,^STOXX50E|id|P2_2022+|corr,0.86238,0.91726
+gunluk,^STOXX50E|id|P2_2022+|kismi,0.73933,0.82888
+gunluk,^STOXX50E|cc|P2_2022+|corr,0.62212,0.74753
+gunluk,^STOXX50E|cc|P2_2022+|kismi,0.50849,0.65464
+gunluk,^STOXX50E|Fgap|P2_2022+|corr,0.68798,0.79877
+gunluk,^STOXX50E|Fgap|P2_2022+|kismi,0.0046041,0.013463
+gunluk,^GDAXI|gap|P0_2010_16|corr,0.0011421,0.0039591
+gunluk,^GDAXI|gap|P0_2010_16|kismi,0.0009361,0.0034737
+gunluk,^GDAXI|id|P0_2010_16|corr,0.40101,0.56051
+gunluk,^GDAXI|id|P0_2010_16|kismi,0.35343,0.51626
+gunluk,^GDAXI|cc|P0_2010_16|corr,0.014537,0.036198
+gunluk,^GDAXI|cc|P0_2010_16|kismi,0.72413,0.82307
+gunluk,^GDAXI|gap|P1_2016_11+|corr,0.94251,0.96017
+gunluk,^GDAXI|gap|P1_2016_11+|kismi,0.0012355,0.004213
+gunluk,^GDAXI|id|P1_2016_11+|corr,0.4983,0.64591
+gunluk,^GDAXI|id|P1_2016_11+|kismi,0.13561,0.24577
+gunluk,^GDAXI|cc|P1_2016_11+|corr,0.7123,0.81452
+gunluk,^GDAXI|cc|P1_2016_11+|kismi,0.55146,0.69116
+gunluk,^GDAXI|Fgap|P1_2016_11+|corr,0.91387,0.94508
+gunluk,^GDAXI|Fgap|P1_2016_11+|kismi,0.00053591,0.0020912
+gunluk,^GDAXI|gap|P2_2022+|corr,0.86442,0.91736
+gunluk,^GDAXI|gap|P2_2022+|kismi,0.001933,0.0063071
+gunluk,^GDAXI|id|P2_2022+|corr,0.96126,0.96935
+gunluk,^GDAXI|id|P2_2022+|kismi,0.85081,0.9081
+gunluk,^GDAXI|cc|P2_2022+|corr,0.80193,0.87473
+gunluk,^GDAXI|cc|P2_2022+|kismi,0.33521,0.49755
+gunluk,^GDAXI|Fgap|P2_2022+|corr,0.95669,0.96691
+gunluk,^GDAXI|Fgap|P2_2022+|kismi,0.00040226,0.0016324
+gunluk,^N225|gap|P0_2010_16|corr,3.3702e-22,2.5513e-20
+gunluk,^N225|gap|P0_2010_16|kismi,7.1022e-14,2.0678e-12
+gunluk,^N225|id|P0_2010_16|corr,0.2564,0.41133
+gunluk,^N225|id|P0_2010_16|kismi,0.24596,0.39699
+gunluk,^N225|cc|P0_2010_16|corr,1.2018e-07,1.1815e-06
+gunluk,^N225|cc|P0_2010_16|kismi,6.5067e-05,0.00033507
+gunluk,^N225|gap|P1_2016_11+|corr,1.2459e-19,6.7365e-18
+gunluk,^N225|gap|P1_2016_11+|kismi,4.6862e-15,1.6893e-13
+gunluk,^N225|id|P1_2016_11+|corr,0.76286,0.848
+gunluk,^N225|id|P1_2016_11+|kismi,0.88367,0.92779
+gunluk,^N225|cc|P1_2016_11+|corr,4.5209e-10,7.2815e-09
+gunluk,^N225|cc|P1_2016_11+|kismi,7.4755e-10,1.102e-08
+gunluk,^N225|Fgap|P1_2016_11+|corr,5.5957e-09,6.9441e-08
+gunluk,^N225|Fgap|P1_2016_11+|kismi,1.166e-05,7.3556e-05
+gunluk,^N225|gap|P2_2022+|corr,1.5427e-07,1.4645e-06
+gunluk,^N225|gap|P2_2022+|kismi,7.213e-05,0.0003616
+gunluk,^N225|id|P2_2022+|corr,0.43938,0.59289
+gunluk,^N225|id|P2_2022+|kismi,0.47404,0.623
+gunluk,^N225|cc|P2_2022+|corr,5.4864e-05,0.00029044
+gunluk,^N225|cc|P2_2022+|kismi,0.0014248,0.0048151
+gunluk,^N225|Fgap|P2_2022+|corr,0.00016902,0.00076614
+gunluk,^N225|Fgap|P2_2022+|kismi,0.020774,0.050242
+gunluk,^KS11|gap|P0_2010_16|corr,3.4824e-39,1.3181e-36
+gunluk,^KS11|gap|P0_2010_16|kismi,4.0119e-24,4.3386e-22
+gunluk,^KS11|id|P0_2010_16|corr,0.18145,0.31288
+gunluk,^KS11|id|P0_2010_16|kismi,0.16666,0.29204
+gunluk,^KS11|cc|P0_2010_16|corr,1.195e-13,3.2308e-12
+gunluk,^KS11|cc|P0_2010_16|kismi,1.8093e-09,2.3455e-08
+gunluk,^KS11|gap|P1_2016_11+|corr,8.514e-11,1.6113e-09
+gunluk,^KS11|gap|P1_2016_11+|kismi,1.4869e-08,1.7587e-07
+gunluk,^KS11|id|P1_2016_11+|corr,0.33388,0.49754
+gunluk,^KS11|id|P1_2016_11+|kismi,0.17497,0.30448
+gunluk,^KS11|cc|P1_2016_11+|corr,1.1746e-09,1.5599e-08
+gunluk,^KS11|cc|P1_2016_11+|kismi,1.7292e-08,1.9833e-07
+gunluk,^KS11|Fgap|P1_2016_11+|corr,8.5308e-21,5.3815e-19
+gunluk,^KS11|Fgap|P1_2016_11+|kismi,7.4679e-14,2.0938e-12
+gunluk,^KS11|gap|P2_2022+|corr,3.6776e-06,2.6768e-05
+gunluk,^KS11|gap|P2_2022+|kismi,0.00010265,0.00049179
+gunluk,^KS11|id|P2_2022+|corr,0.58702,0.72021
+gunluk,^KS11|id|P2_2022+|kismi,0.50555,0.65419
+gunluk,^KS11|cc|P2_2022+|corr,3.7344e-05,0.00020787
+gunluk,^KS11|cc|P2_2022+|kismi,0.00041843,0.0016671
+gunluk,^KS11|Fgap|P2_2022+|corr,0.0039128,0.011848
+gunluk,^KS11|Fgap|P2_2022+|kismi,0.010658,0.027631
+gunluk,^HSI|gap|P0_2010_16|corr,0.062596,0.12876
+gunluk,^HSI|gap|P0_2010_16|kismi,0.0038208,0.011616
+gunluk,^HSI|id|P0_2010_16|corr,0.04378,0.094689
+gunluk,^HSI|id|P0_2010_16|kismi,0.047848,0.10174
+gunluk,^HSI|cc|P0_2010_16|corr,0.28357,0.44443
+gunluk,^HSI|cc|P0_2010_16|kismi,0.67319,0.78522
+gunluk,^HSI|gap|P1_2016_11+|corr,0.0048634,0.014106
+gunluk,^HSI|gap|P1_2016_11+|kismi,0.00031831,0.0013769
+gunluk,^HSI|id|P1_2016_11+|corr,0.014106,0.03546
+gunluk,^HSI|id|P1_2016_11+|kismi,0.0093555,0.024676
+gunluk,^HSI|cc|P1_2016_11+|corr,0.3915,0.55189
+gunluk,^HSI|cc|P1_2016_11+|kismi,0.53871,0.67854
+gunluk,^HSI|Fgap|P1_2016_11+|corr,0.12354,0.22784
+gunluk,^HSI|Fgap|P1_2016_11+|kismi,0.0077748,0.021095
+gunluk,^HSI|gap|P2_2022+|corr,0.223,0.36871
+gunluk,^HSI|gap|P2_2022+|kismi,0.066999,0.13634
+gunluk,^HSI|id|P2_2022+|corr,0.092044,0.1782
+gunluk,^HSI|id|P2_2022+|kismi,0.089138,0.17527
+gunluk,^HSI|cc|P2_2022+|corr,0.3126,0.47528
+gunluk,^HSI|cc|P2_2022+|kismi,0.42561,0.58157
+gunluk,^HSI|Fgap|P2_2022+|corr,0.42002,0.57602
+gunluk,^HSI|Fgap|P2_2022+|kismi,0.11787,0.21978
+gunluk,000001.SS|gap|P0_2010_16|corr,0.13104,0.23903
+gunluk,000001.SS|gap|P0_2010_16|kismi,0.0083745,0.022401
+gunluk,000001.SS|id|P0_2010_16|corr,0.53043,0.66973
+gunluk,000001.SS|id|P0_2010_16|kismi,0.52629,0.66734
+gunluk,000001.SS|cc|P0_2010_16|corr,0.92355,0.94964
+gunluk,000001.SS|cc|P0_2010_16|kismi,0.52304,0.66545
+gunluk,000001.SS|gap|P1_2016_11+|corr,0.0092768,0.024554
+gunluk,000001.SS|gap|P1_2016_11+|kismi,0.0010905,0.0038577
+gunluk,000001.SS|id|P1_2016_11+|corr,0.11197,0.21086
+gunluk,000001.SS|id|P1_2016_11+|kismi,0.090101,0.17624
+gunluk,000001.SS|cc|P1_2016_11+|corr,0.56999,0.70851
+gunluk,000001.SS|cc|P1_2016_11+|kismi,0.70415,0.81256
+gunluk,000001.SS|Fgap|P1_2016_11+|corr,0.17017,0.2975
+gunluk,000001.SS|Fgap|P1_2016_11+|kismi,0.014146,0.03546
+gunluk,000001.SS|gap|P2_2022+|corr,0.22065,0.36791
+gunluk,000001.SS|gap|P2_2022+|kismi,0.056999,0.11887
+gunluk,000001.SS|id|P2_2022+|corr,0.19569,0.33364
+gunluk,000001.SS|id|P2_2022+|kismi,0.18975,0.32498
+gunluk,000001.SS|cc|P2_2022+|corr,0.37074,0.53458
+gunluk,000001.SS|cc|P2_2022+|kismi,0.46001,0.61092
+gunluk,000001.SS|Fgap|P2_2022+|corr,0.47211,0.62263
+gunluk,000001.SS|Fgap|P2_2022+|kismi,0.15792,0.27866
+gunluk,^VIX|gap|P0_2010_16|corr,3.0714e-12,7.0457e-11
+gunluk,^VIX|gap|P0_2010_16|kismi,0.90078,0.93924
+gunluk,^VIX|id|P0_2010_16|corr,0.90986,0.9441
+gunluk,^VIX|id|P0_2010_16|kismi,0.69836,0.80711
+gunluk,^VIX|cc|P0_2010_16|corr,8.2785e-05,0.00040431
+gunluk,^VIX|cc|P0_2010_16|kismi,0.66526,0.77957
+gunluk,^VIX|gap|P1_2016_11+|corr,1.6978e-08,1.9772e-07
+gunluk,^VIX|gap|P1_2016_11+|kismi,4.3602e-07,3.7507e-06
+gunluk,^VIX|id|P1_2016_11+|corr,0.79999,0.87387
+gunluk,^VIX|id|P1_2016_11+|kismi,0.48801,0.63694
+gunluk,^VIX|cc|P1_2016_11+|corr,0.00045938,0.0018207
+gunluk,^VIX|cc|P1_2016_11+|kismi,0.0016367,0.0054188
+gunluk,^VIX|Fgap|P1_2016_11+|corr,1.5477e-07,1.4645e-06
+gunluk,^VIX|Fgap|P1_2016_11+|kismi,0.00088348,0.0033273
+gunluk,^VIX|gap|P2_2022+|corr,2.3843e-11,5.0137e-10
+gunluk,^VIX|gap|P2_2022+|kismi,0.00092017,0.0034314
+gunluk,^VIX|id|P2_2022+|corr,0.52108,0.66451
+gunluk,^VIX|id|P2_2022+|kismi,0.19486,0.33298
+gunluk,^VIX|cc|P2_2022+|corr,3.5658e-05,0.00019995
+gunluk,^VIX|cc|P2_2022+|kismi,0.004885,0.014114
+gunluk,^VIX|Fgap|P2_2022+|corr,1.341e-07,1.3014e-06
+gunluk,^VIX|Fgap|P2_2022+|kismi,0.0045918,0.013463
+gunluk,BZ=F|gap|P0_2010_16|corr,0.0051174,0.014618
+gunluk,BZ=F|gap|P0_2010_16|kismi,0.4753,0.62358
+gunluk,BZ=F|id|P0_2010_16|corr,0.6218,0.74753
+gunluk,BZ=F|id|P0_2010_16|kismi,0.63695,0.75933
+gunluk,BZ=F|cc|P0_2010_16|corr,0.43689,0.59224
+gunluk,BZ=F|cc|P0_2010_16|kismi,0.32742,0.48992
+gunluk,BZ=F|gap|P1_2016_11+|corr,0.043345,0.094017
+gunluk,BZ=F|gap|P1_2016_11+|kismi,0.22431,0.36914
+gunluk,BZ=F|id|P1_2016_11+|corr,0.63191,0.75569
+gunluk,BZ=F|id|P1_2016_11+|kismi,0.81872,0.88412
+gunluk,BZ=F|cc|P1_2016_11+|corr,0.72995,0.82698
+gunluk,BZ=F|cc|P1_2016_11+|kismi,0.86951,0.92035
+gunluk,BZ=F|Fgap|P1_2016_11+|corr,0.27187,0.43055
+gunluk,BZ=F|Fgap|P1_2016_11+|kismi,0.88314,0.92779
+gunluk,BZ=F|gap|P2_2022+|corr,0.11088,0.20957
+gunluk,BZ=F|gap|P2_2022+|kismi,0.11451,0.21496
+gunluk,BZ=F|id|P2_2022+|corr,0.77473,0.85741
+gunluk,BZ=F|id|P2_2022+|kismi,0.76674,0.85105
+gunluk,BZ=F|cc|P2_2022+|corr,0.40784,0.56441
+gunluk,BZ=F|cc|P2_2022+|kismi,0.4521,0.60365
+gunluk,BZ=F|Fgap|P2_2022+|corr,0.34639,0.51114
+gunluk,BZ=F|Fgap|P2_2022+|kismi,0.39112,0.55189
+gunluk,GC=F|gap|P0_2010_16|corr,0.39484,0.55454
+gunluk,GC=F|gap|P0_2010_16|kismi,0.21815,0.36454
+gunluk,GC=F|id|P0_2010_16|corr,0.73715,0.82888
+gunluk,GC=F|id|P0_2010_16|kismi,0.74099,0.82888
+gunluk,GC=F|cc|P0_2010_16|corr,0.6305,0.7552
+gunluk,GC=F|cc|P0_2010_16|kismi,0.51023,0.65576
+gunluk,GC=F|gap|P1_2016_11+|corr,0.24016,0.39097
+gunluk,GC=F|gap|P1_2016_11+|kismi,0.909,0.9441
+gunluk,GC=F|id|P1_2016_11+|corr,0.13625,0.24577
+gunluk,GC=F|id|P1_2016_11+|kismi,0.13947,0.25079
+gunluk,GC=F|cc|P1_2016_11+|corr,0.31672,0.47901
+gunluk,GC=F|cc|P1_2016_11+|kismi,0.17192,0.29988
+gunluk,GC=F|Fgap|P1_2016_11+|corr,0.10399,0.19829
+gunluk,GC=F|Fgap|P1_2016_11+|kismi,0.4314,0.58631
+gunluk,GC=F|gap|P2_2022+|corr,0.36779,0.53235
+gunluk,GC=F|gap|P2_2022+|kismi,0.94605,0.96017
+gunluk,GC=F|id|P2_2022+|corr,0.30926,0.47295
+gunluk,GC=F|id|P2_2022+|kismi,0.31078,0.47431
+gunluk,GC=F|cc|P2_2022+|corr,0.59284,0.72501
+gunluk,GC=F|cc|P2_2022+|kismi,0.37622,0.53837
+gunluk,GC=F|Fgap|P2_2022+|corr,0.26381,0.42132
+gunluk,GC=F|Fgap|P2_2022+|kismi,0.93732,0.95756
+gunluk,DX-Y.NYB|gap|P0_2010_16|corr,9.761e-09,1.1918e-07
+gunluk,DX-Y.NYB|gap|P0_2010_16|kismi,3.2918e-05,0.00018736
+gunluk,DX-Y.NYB|id|P0_2010_16|corr,0.26952,0.42862
+gunluk,DX-Y.NYB|id|P0_2010_16|kismi,0.22131,0.3682
+gunluk,DX-Y.NYB|cc|P0_2010_16|corr,0.0011301,0.0039591
+gunluk,DX-Y.NYB|cc|P0_2010_16|kismi,0.0073817,0.02032
+gunluk,DX-Y.NYB|gap|P1_2016_11+|corr,0.18926,0.32488
+gunluk,DX-Y.NYB|gap|P1_2016_11+|kismi,0.60522,0.7354
+gunluk,DX-Y.NYB|id|P1_2016_11+|corr,0.2946,0.45689
+gunluk,DX-Y.NYB|id|P1_2016_11+|kismi,0.35739,0.52028
+gunluk,DX-Y.NYB|cc|P1_2016_11+|corr,0.40489,0.56333
+gunluk,DX-Y.NYB|cc|P1_2016_11+|kismi,0.32751,0.48992
+gunluk,DX-Y.NYB|Fgap|P1_2016_11+|corr,0.0086515,0.02306
+gunluk,DX-Y.NYB|Fgap|P1_2016_11+|kismi,0.16607,0.29168
+gunluk,DX-Y.NYB|gap|P2_2022+|corr,0.66307,0.77829
+gunluk,DX-Y.NYB|gap|P2_2022+|kismi,0.32474,0.48776
+gunluk,DX-Y.NYB|id|P2_2022+|corr,0.42481,0.58152
+gunluk,DX-Y.NYB|id|P2_2022+|kismi,0.43854,0.59282
+gunluk,DX-Y.NYB|cc|P2_2022+|corr,0.37353,0.53758
+gunluk,DX-Y.NYB|cc|P2_2022+|kismi,0.13636,0.24577
+gunluk,DX-Y.NYB|Fgap|P2_2022+|corr,0.099478,0.19113
+gunluk,DX-Y.NYB|Fgap|P2_2022+|kismi,0.66266,0.77829
+gunluk,^TNX|gap|P0_2010_16|corr,0.62927,0.75493
+gunluk,^TNX|gap|P0_2010_16|kismi,0.0001753,0.00078989
+gunluk,^TNX|id|P0_2010_16|corr,0.20776,0.35185
+gunluk,^TNX|id|P0_2010_16|kismi,0.24159,0.39245
+gunluk,^TNX|cc|P0_2010_16|corr,0.65491,0.77463
+gunluk,^TNX|cc|P0_2010_16|kismi,0.020124,0.049142
+gunluk,^TNX|gap|P1_2016_11+|corr,0.027635,0.063586
+gunluk,^TNX|gap|P1_2016_11+|kismi,0.00052845,0.0020727
+gunluk,^TNX|id|P1_2016_11+|corr,0.02089,0.050361
+gunluk,^TNX|id|P1_2016_11+|kismi,0.0066487,0.018572
+gunluk,^TNX|cc|P1_2016_11+|corr,0.85172,0.9081
+gunluk,^TNX|cc|P1_2016_11+|kismi,0.89266,0.93464
+gunluk,^TNX|Fgap|P1_2016_11+|corr,0.066155,0.13498
+gunluk,^TNX|Fgap|P1_2016_11+|kismi,4.23e-05,0.00023037
+gunluk,^TNX|gap|P2_2022+|corr,0.94705,0.96017
+gunluk,^TNX|gap|P2_2022+|kismi,0.71974,0.82054
+gunluk,^TNX|id|P2_2022+|corr,0.0065626,0.018468
+gunluk,^TNX|id|P2_2022+|kismi,0.0068016,0.018929
+gunluk,^TNX|cc|P2_2022+|corr,0.024902,0.058361
+gunluk,^TNX|cc|P2_2022+|kismi,0.01733,0.043012
+gunluk,^TNX|Fgap|P2_2022+|corr,0.60522,0.7354
+gunluk,^TNX|Fgap|P2_2022+|kismi,0.92235,0.94964
+gunluk,EWZ|gap|P0_2010_16|corr,1.6335e-14,5.6208e-13
+gunluk,EWZ|gap|P0_2010_16|kismi,0.00047786,0.001884
+gunluk,EWZ|id|P0_2010_16|corr,7.5591e-05,0.00037646
+gunluk,EWZ|id|P0_2010_16|kismi,1.8298e-07,1.7101e-06
+gunluk,EWZ|cc|P0_2010_16|corr,1.5711e-10,2.8316e-09
+gunluk,EWZ|cc|P0_2010_16|kismi,3.688e-08,3.9883e-07
+gunluk,EWZ|gap|P1_2016_11+|corr,0.10852,0.20588
+gunluk,EWZ|gap|P1_2016_11+|kismi,0.35395,0.51626
+gunluk,EWZ|id|P1_2016_11+|corr,0.46608,0.61575
+gunluk,EWZ|id|P1_2016_11+|kismi,0.12837,0.23529
+gunluk,EWZ|cc|P1_2016_11+|corr,0.22328,0.36871
+gunluk,EWZ|cc|P1_2016_11+|kismi,0.576,0.71363
+gunluk,EWZ|Fgap|P1_2016_11+|corr,0.00024546,0.0010803
+gunluk,EWZ|Fgap|P1_2016_11+|kismi,0.86525,0.91736
+gunluk,EWZ|gap|P2_2022+|corr,0.00086496,0.0032739
+gunluk,EWZ|gap|P2_2022+|kismi,0.32813,0.48992
+gunluk,EWZ|id|P2_2022+|corr,0.37942,0.5405
+gunluk,EWZ|id|P2_2022+|kismi,0.27876,0.43872
+gunluk,EWZ|cc|P2_2022+|corr,0.014407,0.035995
+gunluk,EWZ|cc|P2_2022+|kismi,0.17851,0.30851
+gunluk,EWZ|Fgap|P2_2022+|corr,0.00068123,0.0026311
+gunluk,EWZ|Fgap|P2_2022+|kismi,0.11472,0.21496
+gunluk,EZA|gap|P0_2010_16|corr,3.508e-14,1.0768e-12
+gunluk,EZA|gap|P0_2010_16|kismi,0.0034148,0.010594
+gunluk,EZA|id|P0_2010_16|corr,0.091294,0.1772
+gunluk,EZA|id|P0_2010_16|kismi,0.0040637,0.012111
+gunluk,EZA|cc|P0_2010_16|corr,3.0109e-07,2.6503e-06
+gunluk,EZA|cc|P0_2010_16|kismi,6.0395e-05,0.0003175
+gunluk,EZA|gap|P1_2016_11+|corr,0.0010212,0.0036919
+gunluk,EZA|gap|P1_2016_11+|kismi,0.24266,0.39335
+gunluk,EZA|id|P1_2016_11+|corr,0.78388,0.86289
+gunluk,EZA|id|P1_2016_11+|kismi,0.69044,0.79918
+gunluk,EZA|cc|P1_2016_11+|corr,0.17644,0.30565
+gunluk,EZA|cc|P1_2016_11+|kismi,0.68928,0.79905
+gunluk,EZA|Fgap|P1_2016_11+|corr,0.00011417,0.00053349
+gunluk,EZA|Fgap|P1_2016_11+|kismi,0.49611,0.64417
+gunluk,EZA|gap|P2_2022+|corr,7.1838e-05,0.0003616
+gunluk,EZA|gap|P2_2022+|kismi,0.31609,0.47901
+gunluk,EZA|id|P2_2022+|corr,0.56462,0.70299
+gunluk,EZA|id|P2_2022+|kismi,0.59396,0.72521
+gunluk,EZA|cc|P2_2022+|corr,0.23604,0.38625
+gunluk,EZA|cc|P2_2022+|kismi,0.84551,0.90531
+gunluk,EZA|Fgap|P2_2022+|corr,0.0010235,0.0036919
+gunluk,EZA|Fgap|P2_2022+|kismi,0.36583,0.53052
+gunluk,EPOL|gap|P0_2010_16|corr,1.0555e-05,6.7145e-05
+gunluk,EPOL|gap|P0_2010_16|kismi,0.3754,0.53821
+gunluk,EPOL|id|P0_2010_16|corr,0.30183,0.4644
+gunluk,EPOL|id|P0_2010_16|kismi,0.14643,0.26143
+gunluk,EPOL|cc|P0_2010_16|corr,0.0011726,0.0040349
+gunluk,EPOL|cc|P0_2010_16|kismi,0.075282,0.15116
+gunluk,EPOL|gap|P1_2016_11+|corr,0.0034852,0.010769
+gunluk,EPOL|gap|P1_2016_11+|kismi,0.72757,0.82574
+gunluk,EPOL|id|P1_2016_11+|corr,0.82619,0.88965
+gunluk,EPOL|id|P1_2016_11+|kismi,0.31732,0.47901
+gunluk,EPOL|cc|P1_2016_11+|corr,0.20874,0.35272
+gunluk,EPOL|cc|P1_2016_11+|kismi,0.73084,0.82698
+gunluk,EPOL|Fgap|P1_2016_11+|corr,0.00033281,0.0014315
+gunluk,EPOL|Fgap|P1_2016_11+|kismi,0.40131,0.56051
+gunluk,EPOL|gap|P2_2022+|corr,0.0037191,0.011445
+gunluk,EPOL|gap|P2_2022+|kismi,0.48544,0.63578
+gunluk,EPOL|id|P2_2022+|corr,0.74125,0.82888
+gunluk,EPOL|id|P2_2022+|kismi,0.80916,0.87743
+gunluk,EPOL|cc|P2_2022+|corr,0.2746,0.43397
+gunluk,EPOL|cc|P2_2022+|kismi,0.58077,0.71603
+gunluk,EPOL|Fgap|P2_2022+|corr,0.0043175,0.012767
+gunluk,EPOL|Fgap|P2_2022+|kismi,0.70751,0.81452
+gunluk,GREK|gap|P0_2010_16|corr,0.0011063,0.0038953
+gunluk,GREK|gap|P0_2010_16|kismi,0.93485,0.9564
+gunluk,GREK|id|P0_2010_16|corr,0.030538,0.069629
+gunluk,GREK|id|P0_2010_16|kismi,0.034772,0.078107
+gunluk,GREK|cc|P0_2010_16|corr,0.0040482,0.012111
+gunluk,GREK|cc|P0_2010_16|kismi,0.14983,0.26687
+gunluk,GREK|gap|P1_2016_11+|corr,0.030751,0.069906
+gunluk,GREK|gap|P1_2016_11+|kismi,0.40711,0.56441
+gunluk,GREK|id|P1_2016_11+|corr,0.53083,0.66973
+gunluk,GREK|id|P1_2016_11+|kismi,0.11101,0.20957
+gunluk,GREK|cc|P1_2016_11+|corr,0.20534,0.34853
+gunluk,GREK|cc|P1_2016_11+|kismi,0.6594,0.77784
+gunluk,GREK|Fgap|P1_2016_11+|corr,0.0005682,0.0022058
+gunluk,GREK|Fgap|P1_2016_11+|kismi,0.12207,0.22593
+gunluk,GREK|gap|P2_2022+|corr,0.00037584,0.0015379
+gunluk,GREK|gap|P2_2022+|kismi,0.87809,0.92578
+gunluk,GREK|id|P2_2022+|corr,0.72283,0.82283
+gunluk,GREK|id|P2_2022+|kismi,0.52143,0.66451
+gunluk,GREK|cc|P2_2022+|corr,0.1237,0.22784
+gunluk,GREK|cc|P2_2022+|kismi,0.9904,0.99302
+gunluk,GREK|Fgap|P2_2022+|corr,0.0023355,0.0074598
+gunluk,GREK|Fgap|P2_2022+|kismi,0.25647,0.41133
+saatlik,ES=F|gap|corr,9.4947e-13,2.3185e-11
+saatlik,ES=F|Fgap|corr,1.0438e-30,2.6338e-28
+saatlik,ES=F|id|corr,0.61983,0.74753
+saatlik,ES=F|cc|corr,0.00022438,0.00099913
+saatlik,^GSPC|gap|corr,3.5925e-08,3.9413e-07
+saatlik,^GSPC|Fgap|corr,5.1741e-07,4.4009e-06
+saatlik,^GSPC|id|corr,0.74629,0.83325
+saatlik,^GSPC|cc|corr,0.00034375,0.0014648
+saatlik,NQ=F|gap|corr,8.1812e-11,1.588e-09
+saatlik,NQ=F|Fgap|corr,1.7533e-22,1.4747e-20
+saatlik,NQ=F|id|corr,0.43734,0.59224
+saatlik,NQ=F|cc|corr,7.8439e-06,5.0751e-05
+saatlik,YM=F|gap|corr,1.0863e-22,1.0279e-20
+saatlik,YM=F|Fgap|corr,1.1535e-26,1.7464e-24
+saatlik,YM=F|id|corr,0.8102,0.87743
+saatlik,YM=F|cc|corr,0.00021114,0.00094576
+saatlik,RTY=F|gap|corr,8.3853e-10,1.1977e-08
+saatlik,RTY=F|Fgap|corr,1.1463e-15,4.3386e-14
+saatlik,RTY=F|id|corr,0.34638,0.51114
+saatlik,RTY=F|cc|corr,8.4335e-08,8.7454e-07
+saatlik,TUR|gap|corr,7.6597e-06,4.9986e-05
+saatlik,TUR|gap|kismi,0.010894,0.02805
+saatlik,TUR|Fgap|corr,1.9715e-06,1.5075e-05
+saatlik,TUR|Fgap|kismi,0.0014323,0.0048189
+saatlik,TUR|id|corr,0.87687,0.92578
+saatlik,TUR|id|kismi,0.9691,0.97554
+saatlik,TUR|cc|corr,0.032937,0.074428
+saatlik,TUR|cc|kismi,0.23324,0.38301
+saatlik,TUR_TL|gap|corr,4.9523e-05,0.00026401
+saatlik,TUR_TL|gap|kismi,0.027765,0.063692
+saatlik,TUR_TL|Fgap|corr,6.3706e-06,4.3058e-05
+saatlik,TUR_TL|Fgap|kismi,0.0024058,0.007652
+saatlik,TUR_TL|id|corr,0.94763,0.96017
+saatlik,TUR_TL|id|kismi,0.96167,0.96935
+saatlik,TUR_TL|cc|corr,0.05013,0.10512
+saatlik,TUR_TL|cc|kismi,0.30537,0.4689
+saatlik,EEM|gap|corr,9.9667e-05,0.00048056
+saatlik,EEM|gap|kismi,0.58419,0.71908
+saatlik,EEM|Fgap|corr,6.8977e-05,0.00035044
+saatlik,EEM|Fgap|kismi,0.24784,0.39918
+saatlik,EEM|id|corr,0.47295,0.62265
+saatlik,EEM|id|kismi,0.64753,0.76831
+saatlik,EEM|cc|corr,0.0016393,0.0054188
+saatlik,EEM|cc|kismi,0.83727,0.9003
+saatlik,^STOXX50E|gap|corr,0.51481,0.65941
+saatlik,^STOXX50E|gap|kismi,0.024238,0.056981
+saatlik,^STOXX50E|Fgap|corr,0.074291,0.14957
+saatlik,^STOXX50E|Fgap|kismi,0.14186,0.25447
+saatlik,^STOXX50E|id|corr,0.31765,0.47901
+saatlik,^STOXX50E|id|kismi,0.40557,0.56333
+saatlik,^STOXX50E|cc|corr,0.012368,0.031738
+saatlik,^STOXX50E|cc|kismi,0.36241,0.52657
+saatlik,^GDAXI|gap|corr,0.27166,0.43055
+saatlik,^GDAXI|gap|kismi,0.02692,0.062316
+saatlik,^GDAXI|Fgap|corr,0.021168,0.050872
+saatlik,^GDAXI|Fgap|kismi,0.22205,0.36862
+saatlik,^GDAXI|id|corr,0.75194,0.83708
+saatlik,^GDAXI|id|kismi,0.8705,0.92035
+saatlik,^GDAXI|cc|corr,0.02058,0.049933
+saatlik,^GDAXI|cc|kismi,0.62009,0.74753
+saatlik,^N225|gap|corr,5.2485e-07,4.4146e-06
+saatlik,^N225|gap|kismi,0.0080483,0.021682
+saatlik,^N225|Fgap|corr,4.8783e-10,7.6935e-09
+saatlik,^N225|Fgap|kismi,3.8708e-05,0.00021388
+saatlik,^N225|id|corr,0.37787,0.53972
+saatlik,^N225|id|kismi,0.060972,0.12576
+saatlik,^N225|cc|corr,7.1768e-06,4.7657e-05
+saatlik,^N225|cc|kismi,0.15041,0.26729
+saatlik,^KS11|gap|corr,0.00041782,0.0016671
+saatlik,^KS11|gap|kismi,0.023568,0.055752
+saatlik,^KS11|Fgap|corr,3.6772e-06,2.6768e-05
+saatlik,^KS11|Fgap|kismi,0.0012891,0.004376
+saatlik,^KS11|id|corr,0.73847,0.82888
+saatlik,^KS11|id|kismi,0.93492,0.9564
+saatlik,^KS11|cc|corr,0.0010242,0.0036919
+saatlik,^KS11|cc|kismi,0.15452,0.27329
+saatlik,^HSI|gap|corr,4.4736e-06,3.1357e-05
+saatlik,^HSI|gap|kismi,0.0028914,0.0090445
+saatlik,^HSI|Fgap|corr,6.1838e-05,0.00032063
+saatlik,^HSI|Fgap|kismi,0.046184,0.098762
+saatlik,^HSI|id|corr,0.48958,0.63735
+saatlik,^HSI|id|kismi,0.29514,0.45689
+saatlik,^HSI|cc|corr,0.039391,0.086683
+saatlik,^HSI|cc|kismi,0.71046,0.81452
+saatlik,000001.SS|gap|corr,4.7521e-05,0.00025696
+saatlik,000001.SS|gap|kismi,0.00035563,0.0014874
+saatlik,000001.SS|Fgap|corr,0.00040324,0.0016324
+saatlik,000001.SS|Fgap|kismi,0.0025525,0.0080847
+saatlik,000001.SS|id|corr,0.73671,0.82888
+saatlik,000001.SS|id|kismi,0.58801,0.72026
+saatlik,000001.SS|cc|corr,0.050555,0.10572
+saatlik,000001.SS|cc|kismi,0.37074,0.53458
+saatlik,^VIX|gap|corr,0.0074194,0.020349
+saatlik,^VIX|gap|kismi,0.058098,0.12082
+saatlik,^VIX|Fgap|corr,6.8253e-05,0.0003491
+saatlik,^VIX|Fgap|kismi,0.046064,0.098762
+saatlik,^VIX|id|corr,0.68694,0.79877
+saatlik,^VIX|id|kismi,0.92455,0.94964
+saatlik,^VIX|cc|corr,0.0091799,0.024383
+saatlik,^VIX|cc|kismi,0.084692,0.16739
+saatlik,BZ=F|gap|corr,0.01411,0.03546
+saatlik,BZ=F|gap|kismi,0.00036127,0.0015026
+saatlik,BZ=F|Fgap|corr,0.012967,0.033051
+saatlik,BZ=F|Fgap|kismi,2.0576e-07,1.8767e-06
+saatlik,BZ=F|id|corr,0.40975,0.56493
+saatlik,BZ=F|id|kismi,0.45072,0.60365
+saatlik,BZ=F|cc|corr,0.0055523,0.015742
+saatlik,BZ=F|cc|kismi,0.0017789,0.0058296
+saatlik,GC=F|gap|corr,0.013394,0.034024
+saatlik,GC=F|gap|kismi,0.29459,0.45689
+saatlik,GC=F|Fgap|corr,0.010035,0.026285
+saatlik,GC=F|Fgap|kismi,0.17605,0.30565
+saatlik,GC=F|id|corr,0.38468,0.54532
+saatlik,GC=F|id|kismi,0.45924,0.61092
+saatlik,GC=F|cc|corr,0.0048046,0.013989
+saatlik,GC=F|cc|kismi,0.082832,0.16458
+saatlik,DX-Y.NYB|gap|corr,0.090816,0.17673
+saatlik,DX-Y.NYB|gap|kismi,0.15157,0.26871
+saatlik,DX-Y.NYB|Fgap|corr,0.12701,0.23336
+saatlik,DX-Y.NYB|Fgap|kismi,0.063989,0.13092
+saatlik,DX-Y.NYB|id|corr,0.88307,0.92779
+saatlik,DX-Y.NYB|id|kismi,0.84227,0.90311
+saatlik,DX-Y.NYB|cc|corr,0.28199,0.44288
+saatlik,DX-Y.NYB|cc|kismi,0.40936,0.56493
+saatlik,^TNX|gap|corr,0.11701,0.2187
+saatlik,^TNX|gap|kismi,0.022782,0.054063
+saatlik,^TNX|Fgap|corr,0.44125,0.59386
+saatlik,^TNX|Fgap|kismi,0.049859,0.10485
+saatlik,^TNX|id|corr,0.54338,0.68215
+saatlik,^TNX|id|kismi,0.51255,0.65763
+saatlik,^TNX|cc|corr,0.41045,0.56493
+saatlik,^TNX|cc|kismi,0.24564,0.39699
+saatlik,TRY=X|gap|corr,0.00011398,0.00053349
+saatlik,TRY=X|gap|kismi,0.00081039,0.0030828
+saatlik,TRY=X|Fgap|corr,7.8913e-05,0.0003879
+saatlik,TRY=X|Fgap|kismi,0.003306,0.010299
+saatlik,TRY=X|id|corr,0.23624,0.38625
+saatlik,TRY=X|id|kismi,0.25819,0.41322
+saatlik,TRY=X|cc|corr,0.0027159,0.0085309
+saatlik,TRY=X|cc|kismi,0.019209,0.047283
+saatlik,^BVSP|gap|corr,0.012484,0.031926
+saatlik,^BVSP|gap|kismi,0.44167,0.59386
+saatlik,^BVSP|Fgap|corr,0.0052704,0.014999
+saatlik,^BVSP|Fgap|kismi,0.76803,0.85124
+saatlik,^BVSP|id|corr,0.52855,0.66908
+saatlik,^BVSP|id|kismi,0.67229,0.78522
+saatlik,^BVSP|cc|corr,0.025404,0.059354
+saatlik,^BVSP|cc|kismi,0.79448,0.8691
+ortak,gunluk gap P1_2016_11+|^GSPC,0.03687,0.08209
+ortak,gunluk gap P1_2016_11+|TUR,0.0066296,0.018572
+ortak,gunluk gap P1_2016_11+|EEM,0.014063,0.03546
+ortak,gunluk gap P1_2016_11+|^STOXX50E,0.00095831,0.0035387
+ortak,gunluk gap P1_2016_11+|^KS11,1.3291e-08,1.597e-07
+ortak,gunluk gap P1_2016_11+|^HSI,0.65967,0.77784
+ortak,gunluk gap P1_2016_11+|^VIX,1.3594e-05,8.2991e-05
+ortak,gunluk gap P1_2016_11+|^TNX,0.023853,0.056251
+ortak,gunluk gap P1_2016_11+|EZA,0.13258,0.24126
+ortak,gunluk gap P2_2022+|^GSPC,0.14459,0.25877
+ortak,gunluk gap P2_2022+|TUR,0.0001054,0.00050181
+ortak,gunluk gap P2_2022+|EEM,0.1605,0.28256
+ortak,gunluk gap P2_2022+|^STOXX50E,0.088245,0.17396
+ortak,gunluk gap P2_2022+|^KS11,0.00034443,0.0014648
+ortak,gunluk gap P2_2022+|^HSI,0.94875,0.96017
+ortak,gunluk gap P2_2022+|^VIX,0.003801,0.011602
+ortak,gunluk gap P2_2022+|^TNX,0.46284,0.61253
+ortak,gunluk gap P2_2022+|EZA,0.31267,0.47528
+ortak,gunluk gap P0_2010_16|^GSPC,0.036451,0.081397
+ortak,gunluk gap P0_2010_16|TUR,0.9465,0.96017
+ortak,gunluk gap P0_2010_16|EEM,0.12184,0.22593
+ortak,gunluk gap P0_2010_16|^STOXX50E,1.2028e-05,7.5088e-05
+ortak,gunluk gap P0_2010_16|^KS11,8.4334e-26,1.064e-23
+ortak,gunluk gap P0_2010_16|^HSI,0.020436,0.049743
+ortak,gunluk gap P0_2010_16|^VIX,0.71052,0.81452
+ortak,gunluk gap P0_2010_16|^TNX,0.0046061,0.013463
+ortak,gunluk gap P0_2010_16|EZA,0.77824,0.85879
+ortak,saatlik gap 2024-07+|ES=F,7.4063e-08,7.8966e-07
+ortak,saatlik gap 2024-07+|TUR,0.002599,0.0081978
+ortak,saatlik gap 2024-07+|EEM,0.02239,0.053468
+ortak,saatlik gap 2024-07+|^STOXX50E,0.57711,0.71385
+ortak,saatlik gap 2024-07+|^N225,0.02915,0.066667
+ortak,saatlik gap 2024-07+|^HSI,0.037039,0.082224
+ortak,saatlik gap 2024-07+|^VIX,0.05985,0.12413
+ortak,saatlik gap 2024-07+|BZ=F,0.036296,0.081291
+ortak,saatlik gap 2024-07+|GC=F,0.9217,0.94964
+ortak,saatlik gap 2024-07+|DX-Y.NYB,0.099464,0.19113
+ortak,saatlik gap 2024-07+|^TNX,0.00076899,0.00294
+ortak,saatlik gap 2024-07+|TRY=X,0.00024114,0.0010675
+ortak,saatlik Fgap 2024-07+|ES=F,1.5152e-13,3.9553e-12
+ortak,saatlik Fgap 2024-07+|TUR,0.0069135,0.0191
+ortak,saatlik Fgap 2024-07+|EEM,0.30899,0.47295
+ortak,saatlik Fgap 2024-07+|^STOXX50E,0.18773,0.32299
+ortak,saatlik Fgap 2024-07+|^N225,0.010704,0.027655
+ortak,saatlik Fgap 2024-07+|^HSI,0.45294,0.60365
+ortak,saatlik Fgap 2024-07+|^VIX,0.025748,0.059973
+ortak,saatlik Fgap 2024-07+|BZ=F,3.1165e-05,0.00017873
+ortak,saatlik Fgap 2024-07+|GC=F,0.39433,0.55454
+ortak,saatlik Fgap 2024-07+|DX-Y.NYB,0.63611,0.75933
+ortak,saatlik Fgap 2024-07+|^TNX,0.0023214,0.0074463
+ortak,saatlik Fgap 2024-07+|TRY=X,0.0068837,0.019088
+yillik,gap~ES_res|2010,5.2333e-11,1.0707e-09
+yillik,id~ES_res|2010,0.90395,0.94125
+yillik,gap~TUR_res|2010,5.9137e-11,1.1781e-09
+yillik,gap~ES_res|2011,0.0001636,0.00074608
+yillik,id~ES_res|2011,0.38567,0.5457
+yillik,gap~TUR_res|2011,0.021714,0.052018
+yillik,gap~ES_res|2012,7.9915e-06,5.1267e-05
+yillik,id~ES_res|2012,0.06066,0.12546
+yillik,gap~TUR_res|2012,0.040898,0.089478
+yillik,gap~ES_res|2013,0.00099975,0.0036561
+yillik,id~ES_res|2013,0.078732,0.15726
+yillik,gap~TUR_res|2013,0.019908,0.048772
+yillik,gap~ES_res|2014,2.3946e-06,1.7948e-05
+yillik,id~ES_res|2014,0.56302,0.70241
+yillik,gap~TUR_res|2014,0.0762,0.1526
+yillik,gap~ES_res|2015,0.0021248,0.0068737
+yillik,id~ES_res|2015,0.74129,0.82888
+yillik,gap~TUR_res|2015,0.40021,0.56051
+yillik,gap~ES_res|2016,0.22356,0.36871
+yillik,id~ES_res|2016,0.10139,0.1943
+yillik,gap~TUR_res|2016,0.80958,0.87743
+yillik,gap~ES_res|2017,5.9511e-06,4.0585e-05
+yillik,id~ES_res|2017,0.78424,0.86289
+yillik,gap~TUR_res|2017,0.6183,0.74753
+yillik,Fgap~ES_res|2017,0.040185,0.088173
+yillik,gap~ES_res|2018,1.828e-09,2.3455e-08
+yillik,id~ES_res|2018,0.34587,0.51114
+yillik,gap~TUR_res|2018,0.52552,0.66734
+yillik,Fgap~ES_res|2018,1.0253e-07,1.0349e-06
+yillik,gap~ES_res|2019,0.044961,0.096967
+yillik,id~ES_res|2019,0.4522,0.60365
+yillik,gap~TUR_res|2019,0.3011,0.46423
+yillik,Fgap~ES_res|2019,0.1053,0.20028
+yillik,gap~ES_res|2020,0.58024,0.71603
+yillik,id~ES_res|2020,0.2671,0.42568
+yillik,gap~TUR_res|2020,0.049862,0.10485
+yillik,Fgap~ES_res|2020,0.042813,0.093129
+yillik,gap~ES_res|2021,0.68119,0.79332
+yillik,id~ES_res|2021,0.40223,0.56075
+yillik,gap~TUR_res|2021,0.29131,0.45375
+yillik,Fgap~ES_res|2021,0.8998,0.93924
+yillik,gap~ES_res|2022,9.9449e-08,1.0173e-06
+yillik,id~ES_res|2022,0.67312,0.78522
+yillik,gap~TUR_res|2022,1.8512e-06,1.43e-05
+yillik,Fgap~ES_res|2022,4.9073e-05,0.00026346
+yillik,gap~ES_res|2023,0.11832,0.22006
+yillik,id~ES_res|2023,0.82313,0.88762
+yillik,gap~TUR_res|2023,0.063205,0.12966
+yillik,Fgap~ES_res|2023,0.21535,0.36067
+yillik,gap~ES_res|2024,0.022772,0.054063
+yillik,id~ES_res|2024,0.13634,0.24577
+yillik,gap~TUR_res|2024,0.34822,0.5125
+yillik,Fgap~ES_res|2024,0.00035353,0.0014868
+yillik,gap~ES_res|2025,1.7019e-05,0.00010065
+yillik,id~ES_res|2025,0.56273,0.70241
+yillik,gap~TUR_res|2025,2.6795e-05,0.00015484
+yillik,Fgap~ES_res|2025,0.0009925,0.0036472
+yillik,gap~ES_res|2026,0.0016002,0.0053365
+yillik,id~ES_res|2026,0.57457,0.71303
+yillik,gap~TUR_res|2026,2.9864e-09,3.7679e-08
+yillik,Fgap~ES_res|2026,3.5269e-05,0.00019924
+kirilim,Chow|2016-11-14,0.01029,0.02686
+kirilim,Chow|2018-08-10,0.0081242,0.021808
+kirilim,Chow|2020-03-01,0.00090723,0.0033999
+kirilim,Chow|2021-12-01,0.92436,0.94964
+kirilim,Chow|2023-06-01,0.29852,0.46118

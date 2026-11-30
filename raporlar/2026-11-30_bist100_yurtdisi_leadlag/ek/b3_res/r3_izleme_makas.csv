@@ -1,0 +1,7 @@
+grup,olcu,beta,t,corr,n
+rank1,saatlik akşam Δp ~ ES aynı saat,0.42429307916965964,10.356968676079674,0.6575224070530475,85
+rank2,saatlik akşam Δp ~ ES aynı saat,0.526868520883668,7.408939311539747,0.6008832524780341,235
+rank3+,saatlik akşam Δp ~ ES aynı saat,0.41217639398662326,2.6666315959781595,0.20057700790750807,185
+gunduz,"Roll makas (bps, m5, ön vade)",2.7306544802548816,,,2144
+aksam,"Roll makas (bps, m5, ön vade)",2.0667761404552825,,,1057
+aksam_rank2,"Roll makas (bps, m5, ön vade)",9.920446774565336,,,1275

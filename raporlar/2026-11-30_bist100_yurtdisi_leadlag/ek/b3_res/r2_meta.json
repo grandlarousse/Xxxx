@@ -1,0 +1,31 @@
+{
+ "n_test": 96,
+ "yas": {
+  "ES": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 30.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  },
+  "NQ": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 30.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  },
+  "STOXX": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 30.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  },
+  "DAX": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 30.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  },
+  "TUR": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 1050.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  },
+  "EEM": {
+   "V1_yurtdisi_yas_dk_medyan_kis": 1050.0,
+   "V0_yurtdisi_yas_dk_medyan": null
+  }
+ },
+ "n_gun": 739,
+ "n_yas30": 274
+}
