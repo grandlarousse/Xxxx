@@ -1,7 +1,7 @@
 {
  "aciklama": "Kalici durum (gunluk_oneri.py her calismada okur ve yazar). 'ayarlar' ve 'acik_pozisyonlar' elle duzenlenir; 'abd' blogu PLAN_ABD s2.2-2.6 sayaclaridir (elle duzeltme: OTOMASYON.md).",
  "surum": 1,
- "son_calisma": "2026-11-27 21:22 TSI",
+ "son_calisma": "2026-12-04 21:21 TSI",
  "ayarlar": {
   "hesap_tl": 1000000,
   "not": "koza: 'kagit' (NET_LISTE_BIST: IZLE, sonmus) ya da 'canli' (Kural 0 teyidi ve eski lead-lag butcesiyle). SAHOL/AKBNK 1-3G PRATIK emekli (K1'e devredildi): 'pratik_sahol_akbnk' alani yok sayilir",
@@ -18,31 +18,37 @@
   "not": "kol: K1 | K4 | KOZA | TUPRS | XU030_BAZ | ALTIN | PRATIK_SAHOL (emekli, yalniz cikis). Istege bagli: 'kagit': true (kagit kaydi), 'risk': 0.0025 (eski lead-lag acik riski, hesap orani)"
  },
  "abd": {
-  "son_tarih": "2026-11-25",
+  "son_tarih": "2026-12-03",
   "kaynak_notu": "Baslangic: tarama/abd_rejim_20261106.md (06.11 S&P kapanisi haber kaynagindan; FRED gelince teyit edilir)",
   "teyitsiz": {},
   "son_kapanis": {
-   "SPX": 7182.78,
-   "NDX": 26046.9
+   "SPX": 7405.98,
+   "NDX": 27610.99
   },
   "ralli": {
    "SPX": {
     "dip": 6910.39,
     "dip_tarihi": "2026-11-20",
     "gun1": "2026-11-23",
-    "gun": 3
+    "gun": 8
    },
    "NDX": {
     "dip": 25028.98,
     "dip_tarihi": "2026-11-20",
     "gun1": "2026-11-23",
-    "gun": 3
+    "gun": 8
    }
   },
-  "ftd": null,
+  "ftd": {
+   "tarih": "2026-11-27",
+   "endeks": "SPX",
+   "degisim": 0.016,
+   "dip": 6910.39,
+   "seans": 4
+  },
   "ftd_hacim_teyit": null,
-  "sari_sayac": 0,
-  "durum": "KIRMIZI",
+  "sari_sayac": 3,
+  "durum": "SARI",
   "pilot_freni": false,
   "manuel": {
    "s5fi": 62.5,
@@ -151,27 +157,62 @@
     "neden": "a: VIX/VIX3M 1,08 / önceki 1,03; b: S&P 2 kapanış 200 GHO altında",
     "sari_sayac": 0,
     "spx": 7182.78
+   },
+   {
+    "tarih": "2026-11-27",
+    "durum": "KIRMIZI",
+    "neden": "a: VIX/VIX3M 1,00 / önceki 1,08; b: S&P 2 kapanış 200 GHO altında",
+    "sari_sayac": 0,
+    "spx": 7297.49
+   },
+   {
+    "tarih": "2026-11-30",
+    "durum": "KIRMIZI",
+    "neden": "b: S&P 2 kapanış 200 GHO altında",
+    "sari_sayac": 0,
+    "spx": 7344.73
+   },
+   {
+    "tarih": "2026-12-01",
+    "durum": "TURUNCU",
+    "neden": "—",
+    "sari_sayac": 1,
+    "spx": 7404.2
+   },
+   {
+    "tarih": "2026-12-02",
+    "durum": "TURUNCU",
+    "neden": "—",
+    "sari_sayac": 2,
+    "spx": 7401.26
+   },
+   {
+    "tarih": "2026-12-03",
+    "durum": "SARI",
+    "neden": "—",
+    "sari_sayac": 3,
+    "spx": 7405.98
    }
   ]
  },
  "bist": {
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-12-04",
   "rejim": "KAPALI",
   "kriz": "yok",
   "tetikler": [
    {
     "kol": "K4",
-    "en": "ENERY",
+    "en": "THYAO",
     "kosul": "kapanış >",
-    "seviye": 14.86,
-    "islem": "K4 sinyali → Sal 01.12.2026 18:01–18:05 AL (limit kapanış×1,06 / P_son×1,03)",
+    "seviye": 348.25,
+    "islem": "K4 sinyali → Sal 08.12.2026 18:01–18:05 AL (limit kapanış×1,06 / P_son×1,03)",
     "kagit": false
    },
    {
     "kol": "K1",
     "en": "SAHOL",
     "kosul": "kapanış ≥ (AKBNK sabit)",
-    "seviye": 81.644846,
+    "seviye": 78.86566,
     "islem": "z=+2 → ertesi gün F_SAHOL SAT + F_AKBNK AL — **KÂĞIT**",
     "kagit": true
    },
@@ -179,31 +220,15 @@
     "kol": "K1",
     "en": "AKBNK",
     "kosul": "kapanış ≤ (SAHOL sabit)",
-    "seviye": 55.511403,
+    "seviye": 56.138248,
     "islem": "z=+2 → ertesi gün F_SAHOL SAT + F_AKBNK AL — **KÂĞIT**",
-    "kagit": true
-   },
-   {
-    "kol": "K1",
-    "en": "SAHOL",
-    "kosul": "kapanış ≤ (AKBNK sabit)",
-    "seviye": 70.673639,
-    "islem": "z=−2 → ertesi gün F_SAHOL AL + F_AKBNK SAT — **KÂĞIT**",
-    "kagit": true
-   },
-   {
-    "kol": "K1",
-    "en": "AKBNK",
-    "kosul": "kapanış ≥ (SAHOL sabit)",
-    "seviye": 64.128862,
-    "islem": "z=−2 → ertesi gün F_SAHOL AL + F_AKBNK SAT — **KÂĞIT**",
     "kagit": true
    },
    {
     "kol": "KOZA",
     "en": "TRMET",
     "kosul": "kapanış ≥ (TRALT, TRENJ yatay)",
-    "seviye": 109.97991,
+    "seviye": 113.449583,
     "islem": "aynı gün uzlaşmada TRMET1! AL + TRALT1! SAT — **KÂĞIT**",
     "kagit": true
    },
@@ -211,7 +236,7 @@
     "kol": "KOZA",
     "en": "TRMET",
     "kosul": "kapanış ≤ (TRALT, TRENJ yatay)",
-    "seviye": 99.112787,
+    "seviye": 102.299505,
     "islem": "aynı gün uzlaşmada TRMET1! SAT + TRALT1! AL — **KÂĞIT**",
     "kagit": true
    }
