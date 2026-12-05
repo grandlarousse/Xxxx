@@ -35,11 +35,11 @@
 | Belirsiz, kesinti %40 ve üstü, hisseli, süre bilinmiyor | Girme |
 | Yanıt alamadın | Girme; 2. artırmayı bekle |
 
-**5. Parayı hazırla.** Teminat 1.000.000 TL, en geç 15 Aralık Salı 23:30'da portaldan yatmış olmalı. Kazanırsan kalan bedel, KDV, damga vergisi ve tapu harcı **7 gün içinde** ödenir; ek süre yok. Ödeyemezsen teminat yanar, üstüne teklifin %5'i kadar para cezası gelir. Kredi ya da başka bir satıştan gelecek paraya güvenme.
+**5. Parayı hazırla.** Teminat 1.000.000 TL, en geç 15 Aralık Salı 23:30'da portaldan yatmış olmalı. Kazanırsan kalan bedel, KDV, damga vergisi ve tapu harcı **7 gün içinde** ödenir; ek süre yok. Ödeyemezsen teminat yanar, üstüne teklifin %5'i kadar para cezası gelir. Kredi ya da başka bir satıştan gelecek paraya güvenme. Şartnameye göre satıcı payına düşen binde 20 tapu harcını da önce sen yatırırsın, sonra satış bedelinden sana iade edilir; yani ödeme günü bedelin %2'si kadar fazladan nakit gerekir.
 
 **6. Yetişmezse acele etme.** Birinci artırmada kimse teklif vermezse 8–15 Ocak 2027'de aynı asgari bedelle ikinci artırma var. Risk: o arada başkası alabilir.
 
-**7. Teklif verirken** tavanını önceden yaz, artırma heyecanıyla aşma. Paydaş şirketlerin fiyatı yükseltmesi olağan; tavanın üstünde bırak.
+**7. Teklif verirken** tavanını önceden yaz, artırma heyecanıyla aşma. Paydaş şirketlerin fiyatı yükseltmesi olağan; tavanın üstünde bırak. Son saniye teklifiyle kapatamazsın: son 10 dakikada gelen her teklif süreyi 3 dakika uzatır (toplam uzama en çok 1 saat). 16 Aralık 10:27'de ekran başında ol.
 
 ## Gerekçe ve kanıt
 
@@ -49,10 +49,10 @@ Ortaklığın giderilmesi satışı: ortaklar anlaşamayınca mahkeme taşınmaz
 
 ### 2. Asıl risk: imar
 
-- Belediye yazısı: parsel "3194 sayılı İmar Kanununun 18. maddesi hükmüne tabi". 18. madde uygulaması, belediyenin mevcut parselleri imar planına uygun yeni parsellere dönüştürmesidir (parselasyon). Bu iş bitmeden bu tür parsele yapı ruhsatı verilmez (hukuk doğrulaması: bkz. doğrulama kapsamı).
+- Belediye yazısı: parsel "3194 sayılı İmar Kanununun 18. maddesi hükmüne tabi". 18. madde uygulaması, belediyenin mevcut parselleri imar planına uygun yeni parsellere dönüştürmesidir (parselasyon). Kural: bir imar adasının parselasyon planı tapuya tescil edilmeden o adadaki parsele yapı ruhsatı verilemez (Planlı Alanlar İmar Yönetmeliği m.5/12).
 - Tapuda iki ayrı "imar düzenlemesine alınmıştır" kaydı var: **5 Mart 2012** ve 14 Ekim 2024. Yani düzenleme en az 14 yıldır gündemde ve bitmemiş. Bekleme süresi için en önemli uyarı bu (yorum bana ait).
 - Bilirkişi raporundaki plan paftasını büyütüp okudum: parsel, "E=1.50, Hmax=21.80" yazan yapı adalarının içinde durmuyor. Kuzeydoğu ucu cadde kenarındaki "… düzenleme sahası" bandına dayanıyor; güneybatı yarısından oklu, taralı bir şerit geçiyor (yaya yolu, dere ya da enerji hattı koridoru olabilir). Bu okuma doğruysa bugünkü 16 × 31,5 m'lik parsel yerinde kalmayacak, payın yakındaki bir yapı adasından verilecek. Pafta küçük ve bulanık; güvenim orta-düşük.
-- Paftadaki "D.E: 03.10.2007" notu planın 2007'de değiştiğini gösteriyor. Düzenli küçük parseller eski bir uygulamadan kalma görünüyor. Öyleyse ve o zaman kesinti yapıldıysa ikinci kesinti sınırlı olur; yapılmadıysa kesinti %45'e kadar çıkabilir. Hangisi olduğu belgelenmedi.
+- Paftadaki "D.E: 03.10.2007" notu planın 2007'de değiştiğini gösteriyor. Düzenli küçük parseller eski bir uygulamadan kalma görünüyor. Kanuna göre kesinti en çok %45'tir ve bir parselden ikinci kez kesinti yapılmaması esastır; ancak plan değişikliği yapılaşma hakkını artırdıysa ilk kesinti %45'e tamamlanabilir (İmar Kanunu m.18). Bu parselden daha önce ne kadar kesildiği belgelenmedi.
 - Bu parsele ait askı ilanı ya da encümen kararı internette bulunamadı. Belediyenin 2025 programında "Balatçık parselasyon planı" kalemi var; Ağustos 2026'da Balatçık'ta bir parselasyon planının askıya çıktığına dair doğrulanmamış bir haber izi var. Bu parseli kapsadığı bilinmiyor.
 
 Sonuç: net alan 275 m² (kesinti %45) ile 500 m² (kesinti yok) arasında; süre 1–2 yıl da olabilir, 5 yıldan uzun da.
@@ -79,7 +79,7 @@ Kendi hesabım (artık değer: dairelerin satış geliri − inşaat maliyeti �
 
 Arsanın %76,68'i bir anonim şirketin, %11,66'sı bir limited şirketin, %11,66'sı bir gerçek kişinin. İki şirketin vekili aynı avukat.
 
-Paydaş ihaleye girebilir ve kazanırsa kendi payına düşen bedeli ödemez, mahsup eder (düşer). İki şirket birlikte hareket ederse:
+Paydaş ihaleye girebilir. Kazanırsa, talep ederek kendi payına düşen bedeli ödemeyip mahsup edebildiği (düşebildiği) belirtiliyor; bu bilgi tek bir avukat yazısındaki Yargıtay atfına dayanıyor, karar metni görülmedi. Mahsup olmasa da sonuç değişmez: ödediği paranın kendi payı kadarı paylaştırmada ona geri döner. İki şirket birlikte hareket ederse:
 
 | Teklif | Başkalarına ödeyecekleri |
 |---|---|
@@ -97,12 +97,12 @@ Sonuçları:
 
 ### 5. İhale kuralları ve cepten çıkacak para
 
-Kurallar Temmuz 2026'da değişti (7589 sayılı Kanun); eski bilgilerle hareket etme.
+Kurallar Aralık 2025 ve Temmuz 2026'da değişti (7571 ve 7589 sayılı Kanunlar); eski bilgilerle hareket etme. Aşağıdakiler kanunun güncel metninden kontrol edildi.
 
-- Teklifin, bilirkişi değerinin %50'sini ve satış masraflarını **geçmesi** gerekir; 5,3 milyon büyük olasılıkla 5 milyon + masraf.
-- Ödeme: sonuç ilanından itibaren 7 gün. Ödenmezse teminat yanar + %5 para cezası.
-- Cebri artırmada önalım (şufa) hakkı kullanılamaz; paydaşlar "aynı fiyata ben alırım" diyemez.
-- İhalenin feshi (iptali) davasını paydaşlar ve teklif verenler 7 gün içinde açabilir. Dava sürerken paran bankada faizde bekler, tapu adına geçmez.
+- İhale herkese açık (şartname m.5). Teklifin, bilirkişi değerinin %50'sini ve ayrıca satış masraflarını **geçmesi** gerekir (m.115); 5,3 milyon büyük olasılıkla 5 milyon + masraf.
+- Ödeme: sonuç tutanağının ilanından itibaren 7 gün, fesih istenmiş olsa bile (m.130). Ödenmezse teminat iade edilmez + teklifin %5'i idari para cezası (m.114, m.115).
+- Cebri artırmada önalım (şufa) hakkı kullanılamaz (Medeni Kanun m.733); paydaşlar "aynı fiyata ben alırım" diyemez.
+- İhalenin feshini (iptalini) paydaşlar ve teklif verenler ihale tarihinden itibaren 7 gün içinde isteyebilir (m.134). Dava sürerken yatırdığın para bankada nemalandırılır; tapu, ihale kesinleşmeden adına geçmez. Davanın ne kadar süreceği doğrulanamadı.
 - Arsa, "imar düzenlemesine alınmıştır" kayıtlarıyla birlikte satılıyor; uygulamanın sonucuna katlanmayı kabul etmiş olursun.
 
 Alıcı bedelin üstüne %10 KDV, binde 5,69 damga vergisi ve binde 20 tapu harcı öder (toplam %12,57):
@@ -162,7 +162,7 @@ Varsayımlar: satılabilir alan emsal alanının 1,1 katı; yeni daire 70.000 / 
 Dikkat edilecekler:
 
 - Süre: parselleme (belirsiz) + ruhsat + yaklaşık 2 yıl inşaat. Gerçekçi ufuk 3–8 yıl.
-- Payın büyük bir parselde hisse olarak verilirse tek başına müteahhit seçemezsin; bütün paydaşların anlaşması gerekir.
+- Payın büyük bir parselde hisse olarak verilirse tek başına müteahhit seçemezsin; bütün paydaşların kabulü gerekir (Medeni Kanun m.692).
 - Kat karşılığı oranı için Çiğli'ye özgü veri bulunamadı; İzmir için %35–50 aralığı zayıf kaynaklara dayanıyor. Maliyet fiyattan hızlı arttığı için oranlar arsa sahibi aleyhine kayıyor.
 - İnşaatı kendi paranla yaptırırsan: orta senaryoda ~900 m² inşaat × 32.000 TL ≈ 29 milyon TL (KDV hariç) ek sermaye, satış geliri ~56 milyon. Kâr daha yüksek ama risk ve sermaye de sende. Resmî 2026 birim maliyeti 21.050–26.450 TL/m²; piyasa için 27.000–38.000 tahmin (zayıf kaynak; üç müteahhitten yazılı teklif al).
 
@@ -192,7 +192,7 @@ Sonuç: dükkân bu dosyada kârı büyüten bir seçenek görünmüyor.
 5. Tapudaki güncel yükler: şartname "dosyasındadır" diyor, görülmedi.
 6. Paydaş şirketlerin niyeti.
 
-**Doğrulama:** HUKUK_DOGRULAMA_YER_TUTUCU
+**Doğrulama:** Hukuk defterinden 19 satır mevzuatın güncel metninden kontrol edildi: 9'u doğru, 9'u kısmen doğru, 1'i yanlış çıktı ve düzeltildi. Yanlış olan: "son 10 dakikada süre uzamaz" bilgisi; doğrusu yönetmelikte 3 dakikalık uzama var. Kısmen doğru olanlardan rapora yansıyanlar: fesih süresi ihale tarihinden başlar; tapu harcının satıcı payını şartname alıcıya ön ödetebilir; paydaşın mahsup hakkı yalnızca tek ikincil kaynağa dayanıyor. Damga vergisi, KDV ve harç oranları resmî metinden değil ikincil kaynaklardan ve ihale ilanının kendisinden teyit edildi.
 
 Piyasa ve maliyet defterinden 20 satır kaynağından yeniden kontrol edildi: 14'ü doğru, 6'sı kısmen doğru, yanlış yok. Düzeltilenler: Çiğli "dükkân ortalaması" rakamı aslında genel piyasa bölümündenmiş, rapordan çıkarıldı; bir arsa ilanının mahallesi yanlıştı; yüzde değişimlerin "yıllık" olduğu bazı sayfalarda teyit edilemedi. Parsel ölçülerini tapu kadastro servisinden kendim yeniden çektim.
 
@@ -204,7 +204,7 @@ Bu rapor yatırım ya da hukuk danışmanlığı değildir; teklif vermeden önc
 
 1. Tapu kadastro parsel servisi (alan, geometri): https://cbsapi.tkgm.gov.tr/megsiswebapi.v3/api/parsel/150926/22562/3
 2. İcra ve İflas Kanunu güncel metni (m.114, 115, 125, 127, 128/a, 130, 134): https://www.mevzuat.gov.tr/mevzuatmetin/1.3.2004.pdf
-3. 2026 icra satışı değişiklikleri özeti: https://www.hukukihaber.net/icra-satislarinda-yeni-donem-2026-yilinda-neler-degisti
+3. 2026 icra satışı değişiklikleri özeti: https://www.hukukihaber.net/icra-satislarinda-yeni-donem-2026-yilinda-neler-degisti ; elektronik satış yönetmeliği değişikliği (son 10 dakika kuralı): https://www.alomaliye.com/2025/04/24/icra-ve-iflas-kanunu-elektronik-ortamda-yapilacak-satislar-24-04-2025/
 4. Paydaşın mahsup hakkı (Yargıtay 12. HD 2024/6889 E., 2024/10326 K. atfı): https://aysedenizoral.av.tr/ortakligin-giderilmesi-paydas-satis-odeme/
 5. Çiğli Belediyesi taşınmaz satış ilanı (26.06.2026): https://www.ntv.com.tr/resmi-ilanlar/tc-izmir-cigli-belediyesi-1730138
 6. İhaleye teklif gelmemesi haberi: https://www.yeniasir.com.tr/izmir/2026/07/08/izmirde-chpli-cigli-belediyesi-tasinmazlari-elden-cikarmak-istedi-umdugunu-bulamadi
@@ -217,7 +217,7 @@ Bu rapor yatırım ya da hukuk danışmanlığı değildir; teklif vermeden önc
 13. Endeksa Ekim 2026 raporu (reel fiyat): https://www.foreks.com/haber/detay/6afeb718daf9147eb9104b94/FRKS/tr/endeksa-ekim-2026-konut-deger-raporu-na-gore-reel-fiyatlar-geriledi-satislarda-dusus-devam-etti-19-11-26/
 14. 2026 yapı yaklaşık birim maliyetleri: https://www.hukukihaber.net/mimarlik-ve-muhendislik-hizmet-bedellerinin-hesabinda-kullanilacak-2026-yili-yapi-yaklasik-birim-maliyetleri-hakkinda-teblig
 15. İnşaat maliyet endeksi Eylül 2026: https://www.alomaliye.com/2026/11/10/insaat-maliyetlerinde-yillik-artis-yuzde-30-80/
-16. Planlı Alanlar İmar Yönetmeliği: https://www.alomaliye.com/wp-content/uploads/2017/07/planli-alanlar-01-07-2026.pdf
+16. Planlı Alanlar İmar Yönetmeliği: https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf ; İmar Kanunu: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.3194.pdf ; Medeni Kanun: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4721.pdf
 17. Çiğli nazım imar planları askı haberi (2024): https://www.egepostasi.com/haber/Ciglinin-kaderi-degisecek-Imar-planlari-askida/322781
 18. Kullanıcının paylaştığı ihale ekran görüntüleri: ilan, şartname, belediye yazısı, bilirkişi raporu.
 
