@@ -58,3 +58,35 @@ Geçemeyen test raporda "kullanılamaz" diye yazılır. Geçen test ikinci, bağ
 - Son 12 ayda medyan günlük dolar hacmi: TUR, TKC, HEPS, MRT.
 - Corwin–Schultz (yüksek-düşük) spread tahmini, son 12 ay: TUR, TKC.
 - TUR–BIST_USD eşzamanlı korelasyon (5 dk, son 60 gün) ve TUR'un BIST kapanışından sonraki saatlerde ne kadar oynadığı (BIST kapanışı → ABD kapanışı getirisinin standart sapması / günlük toplam).
+
+---
+
+# Ek ön kayıt (2026-12-05, kullanıcı "ABD'deki Türk şirketlerine de bak" dedikten sonra; yeni testlerin hiçbiri hesaplanmadan yazıldı)
+
+## Yeni veri
+
+- Saatlik ve 5 dk: HEPS, MRT, BBVA, XBANK.IS, GARAN.IS; saatlik AKBTY. Günlük: OTC ADR'ler (AKBTY, TKGBY, KHOLY, TKHVY, TRKNY, AEBZY) ve yerel karşılıkları (AKBNK.IS, GARAN.IS, KCHOL.IS, THYAO.IS, TTKOM.IS, AEFES.IS), KSPI, BBVA. ARCAY Arçelik DEĞİL (Arcadis); kullanma. KSPI saatlik indirilemedi (HTTP 422).
+
+## Yeni birincil testler
+
+| Kod | Soru | Veri | Sinyal (15:30 UTC) | Sonuç | Beklenen işaret |
+|---|---|---|---|---|---|
+| P6a | HEPS, BIST ve TL'nin gün içi hareketini ABD seansında geç mi yansıtıyor? | saatlik | S = β·r(BIST_USD: BIST kapanışı t−1 → t) − r(HEPS: 15:30 UTC t−1 → 15:30 UTC t). β: IS döneminde aynı pencerelerin OLS eğimi (OOS'ta sabit). | r(HEPS: 15:30 UTC → ABD kapanışı t) | + |
+| P6b | Aynı, ertesi gün | saatlik | aynı S | r(HEPS: 15:30 UTC t → ABD kapanışı t+1) | + |
+| P7a | MRT, aynı tasarım | saatlik | aynı yapı | r(MRT: 15:30 UTC → ABD kapanışı t) | + |
+| P7b | MRT, ertesi gün | saatlik | aynı | r(MRT: 15:30 UTC t → ABD kapanışı t+1) | + |
+| P9 | BBVA ADR, BIST bankalarının gün içi hareketini geç mi yansıtıyor? | saatlik | S = β·r(XBANK_USD: BIST kapanışı t−1 → t) − r(BBVA: 15:30 UTC t−1 → 15:30 UTC t), β IS'ten | r(BBVA: 15:30 UTC → ABD kapanışı t) | + |
+
+- Holm düzeltmesi artık 12 birincil testin (P1a, P1b, P3, P4a, P4b, P5a, P5b, P6a, P6b, P7a, P7b, P9) tamamı üzerinde uygulanır. İlk 7 testin kendi içindeki Holm sonucu ayrıca raporlanır.
+- Dönem, eşik, işlem kuralı ve başarı ölçütleri ilk ön kayıttakiyle aynı. Gerçekçi gidiş-dönüş maliyet: HEPS 80 bps (senaryolar 50/80/150), MRT 150 bps (100/150/300), BBVA 10 bps (5/10/25). Plasebo: aynı sinyalin SPY getirisini tahmini.
+- Kapasite: her test için "gerçekçi işlem büyüklüğü" = medyan günlük dolar hacminin %1'i; raporda yazılır.
+
+## Betimleyici (aileye girmez)
+
+- OTC ADR'ler: medyan günlük dolar hacmi, hacmi 0 olan gün oranı, ADR paritesine göre sapmanın dağılımı (araştırma ajanının doğruladığı oranlarla). Medyan dolar hacmi 50 bin $'ın altındaysa "işlem yapılamaz" etiketi; sapma tablosu yine verilir.
+- HEPS ve MRT'nin günlük verisinde (2021/2023'ten) P3 türü ertesi gün tersine dönme testi.
+- KSPI ile HEPS günlük getiri korelasyonu.
+
+## Sapma (düzeltme)
+
+- P5b TÜFE günleri: ilk ön kayıttaki "ayın 3'ü" kuralı olgusal olarak yanlış (TÜİK 2026'da 4 Mayıs, 5 Haziran gibi günlerde yayımladı). Asıl tanım "TÜİK'in TÜFE'yi yayımladığı gün"dür; gerçek yayın tarihleri kullanılır ve sonuç iki tanımla da raporlanır. PPK günleri de resmi TCMB takviminden doğrulanır.
