@@ -2,17 +2,43 @@
 
 İzmir 15. Sulh Hukuk Mahkemesi Satış Memurluğu, 2026/22 Satış · rapor tarihi 5 Aralık 2026
 
-## Kısa yanıt
+## Özet
 
-- **Yatırım amacıyla girme.** Satılan şey üzerine ev yapılamayan 185 m²'lik bir bahçe. "Yarı fiyatına alıyorum" izlenimi yanlış: 5,6 milyon TL'lik bilirkişi değeri hiçbir emsale dayanmıyor.
-- En düşük teklifle (2.950.000 TL) alsan bile cebinden yaklaşık **3,33 milyon TL** çıkar. Tapudaki hacizler de sana geçebilir; bu tutar belli değil.
-- **Beklenen kâr: yok.** Makul senaryoda bir yıl sonra sonuç −0,7 ile +0,2 milyon TL arası. Aynı para mevduatta yaklaşık +0,9 milyon TL getirir.
-- Mantıklı olduğu iki durum var: bahçeyi kendin kullanacaksan (örneğin komşuysan) ya da komşuyla önceden yazılı bir satış anlaşması yapabilirsen.
-- Yine de gireceksen: yalnızca başlangıç bedelini ver, rakip çıkarsa bırak.
+**Karar:** Yatırım amacıyla bu ihaleye girme. Kâr beklenmiyor.
+
+**Ne satılıyor:** Narlıdere Sahilevleri'nde 184,89 m²'lik boş bir parsel. Tapuda "arsa" yazıyor ama üzerine ev yapılamıyor: imar planı 1.500 m²'den küçük parsellere yapı izni vermiyor. Fiilen bir bahçe; bugün bitişikteki evin bahçesi olarak kullanılıyor.
+
+**Gerçek değeri ne, biz kaça alıyoruz:**
+
+| | Toplam | TL/m² |
+|---|---|---|
+| Bilirkişi değeri (kâğıt üstünde) | 5.600.000 TL | 30.288 |
+| Bizim alışımız (en düşük teklif + vergiler) | 3.327.486 TL | yaklaşık 18.000 |
+| Tahmini gerçek değer (makul) | 2,2–3,0 milyon TL | 12.000–16.000 |
+
+Kâğıt üstünde %41 indirimli alıyor görünüyoruz. Gerçekte büyük olasılıkla değerinin %12–50 üstünde alıyoruz. Bilirkişi değeri hiçbir emsale dayanmıyor; gerçek değer ise kesin bir ölçüm değil, ilanlardan çıkardığımız bir tahmin.
+
+**Kâr beklentisi:** Makul senaryoda bir yıl sonra −0,7 ile +0,2 milyon TL. Aynı para mevduatta yaklaşık +0,9 milyon TL getirir. Enflasyondan arındırınca (reel) makul senaryoda kayıp %19–40.
+
+**En büyük riskler:**
+- Tapudaki hacizler alıcıya geçebilir; güncel borç tutarı bilinmiyor.
+- Teklif geri alınmıyor. Kazanıp 7 günde ödeyemezsen en az 707.500 TL kaybedersin.
+- Parsel altı yılda üçüncü kez satışa çıkıyor; ilk ikisinde satılamadı. Sen de satmakta zorlanabilirsin.
+- İhalenin iptali istenirse paran aylarca bağlı kalır.
+
+**Mantıklı olduğu durumlar:** Bahçeyi kendin kullanacaksan (örneğin komşuysan) ya da bitişikteki ev sahibiyle önceden yazılı bir satış anlaşması yapabilirsen.
+
+**Yine de gireceksen:** Pazartesi ve Salı günü parseli gör, komşuyla konuş, Satış Memurluğu'ndan hacizsiz tescil teyidini yazılı al. Yalnızca başlangıç bedelini (2.950.000 TL) ver, rakip çıkarsa bırak. Teminat için son an 8 Aralık Salı 23:30.
+
+**Emin olmadıklarımız:** Parselin gerçek değeri (doğrudan emsal yok), hacizlerin akıbeti ve güncel tutarı, parselin güncel sit kategorisi.
+
+---
+
+# Ana rapor
 
 ## Ne yapmalıyım
 
-**Önerim: bu ihaleye girme.** Aşağıdaki adımlar "yine de düşünüyorum" dersen geçerli. Teminat için son an 8 Aralık Salı 23:30; yani elinde yalnızca Pazartesi ve Salı var.
+**Önerim: bu ihaleye girme.** Aşağıdaki adımlar "yine de düşünüyorum" dersen geçerli. Elinde yalnızca Pazartesi ve Salı var.
 
 1. **Pazartesi sabah parsele git.** 2022'deki satış ilanına göre parsel, bitişikteki 60 numaralı parselde duran evin bahçesi olarak kullanılıyor. O evin sahibiyle konuş: ihaleye girecek mi, senden alır mı, kaça alır? Mirasçılardan biri mi? Bu parselin gerçek alıcısı büyük olasılıkla o kişi.
 2. **Satış Memurluğu'ndan yazılı yanıt iste** (dosya 2026/22). Soru: hacizli mirasçının payı icra ve vergi dosyalarına gönderilip tapu bana hacizsiz mi tescil edilecek? Mahkeme kararının tam hüküm kısmını da gör.
@@ -52,25 +78,39 @@ Komşularla birleştirme de çözüm değil. Tapu Kadastro kayıtlarından bakt�
 
 Çevredeki küçük parsellerde evler var; bu seni yanıltmasın. Onlar eski ya da ruhsatsız yapılar. Boş parsele bugün yeni yapı hakkı doğmuyor.
 
-### 3. "Yarı fiyat" değil
+### 3. Gerçek değeri ne, biz hangi değerden alıyoruz
 
-Bilirkişi raporunda tek bir emsal satış yok. Bulabildiğimiz ilanlar şöyle (hepsi ilan fiyatı, gerçekleşen satış değil):
+Ortada üç ayrı değer var.
 
-| Emsal (ilan) | TL/m² |
-|---|---|
-| Sahilevleri, 3.650 m², konut imarlı | 27.397 |
-| Sahilevleri, 4.070 m², tarla | 23.096 |
-| Sahilevleri, 1.392 m², bağ-bahçe (üzerinde yapı var) | 22.989 |
-| Komşu mahalleler, küçük villa imarlı arsa (221–286 m²) | 58.824 – 86.538 |
-| İzmir geneli, küçük sit alanı arsaları | 2.850 – 34.409 |
-| **Bu parsel, bilirkişi değeri** | **30.288** |
-| **Bu parsel, en düşük teklif + vergiler** | **yaklaşık 18.000** |
+**a) Kâğıt üstündeki değer: 5,6 milyon TL (30.288 TL/m²).** Bilirkişinin biçtiği değer. Raporunda tek bir emsal satış yok. İhalenin "yarı fiyat" görünmesi bu sayıya göre.
 
-Bilirkişi, ev yapılamayan bu parsele, aynı mahallede ev yapılabilen büyük arsaların ilan fiyatından daha yüksek birim değer biçmiş. Bu gerçekçi görünmüyor.
+**b) Gerçek piyasa değeri: tahminen 2,2–3,0 milyon TL (12.000–16.000 TL/m²).** Kesin bir sayı veremiyoruz, çünkü Sahilevleri'nde ev yapılamayan küçük parselin ne ilanı ne gerçekleşmiş satışı var. Üç ayrı yoldan baktık. Hepsi 5 Aralık 2026'da çekilen ilan fiyatı; satış fiyatı değil, pazarlık payı içerir.
 
-Bu parsele doğrudan emsal bulamadık. Bugünkü değer için tahminimiz: kötümser 1,5 milyon, makul 2,2–3,0 milyon, iyimser 3,7 milyon TL. Bu bir ölçüm değil, belirsizlik bandı; küçük parsellerde birim fiyat daha yüksek olabileceği için üst uca da açık.
+| Yol | İlan verisi | Bu parsel için anlamı |
+|---|---|---|
+| Aynı mahalle, büyük parseller | 3 ilan: 22.989 – 27.397 TL/m² | Üst sınır. Bu parsellerde yapı ya da yapı hakkı var; ev yapılamayan bir parsel bunlardan pahalı olamaz. |
+| İzmir'de küçük sit alanı parselleri | 11 ilan (186–374 m²): 2.850 – 34.409, ortanca yaklaşık 8.000 TL/m² | Alt sınır. Bunlar Foça, Seferihisar, Dikili gibi ilçelerde; Narlıdere daha değerli. |
+| Narlıdere'de küçük imarlı arsalar | 5 ilan (121–286 m²): 50.403 – 86.538 TL/m² | Kıyas için. Aradaki fark yapı hakkının fiyatı; bu parselde o hak yok. |
 
-Parselin geçmişi de değer hakkında bilgi veriyor:
+Bu üç yol parseli 8.000 ile 20.000 TL/m² arasına yerleştiriyor: toplam 1,5–3,7 milyon TL. Ortası olan 12.000–16.000 TL/m² bizim "makul" dediğimiz aralık. Aralığın içinde nereye düşeceği bizim yargımız; küçük parsellerde birim fiyat daha yüksek olabildiği için üst uca da açık.
+
+**c) Bizim alış değerimiz: 3,33 milyon TL (yaklaşık 18.000 TL/m²).** En düşük teklif 2.950.000 TL; KDV, damga vergisi ve harçla 3.327.486 TL. Hacizler bize geçerse faizsiz hâliyle 3,45–3,50 milyon TL (18.600–18.900 TL/m²).
+
+**Karşılaştırma:**
+
+| Değer | Toplam | TL/m² | Alışımız buna göre |
+|---|---|---|---|
+| Bilirkişi | 5,6 milyon | 30.288 | %41 ucuz |
+| Gerçek değer, iyimser | 3,7 milyon | 20.000 | %10 ucuz |
+| **Alışımız** | **3,33 milyon** | **18.000** | |
+| Gerçek değer, makul üst | 3,0 milyon | 16.000 | %12 pahalı |
+| Gerçek değer, makul orta | 2,6 milyon | 14.000 | %29 pahalı |
+| Gerçek değer, makul alt | 2,2 milyon | 12.000 | %50 pahalı |
+| Gerçek değer, kötümser | 1,5 milyon | 8.000 | %125 pahalı |
+
+İndirimli almış olman için parselin en az 18.000 TL/m² etmesi gerekir. Bu yalnızca iyimser senaryoda oluyor.
+
+Parselin geçmişi de aynı yönü gösteriyor:
 
 - Kasım 2026'daki artırma yalnızca mirasçılara açıktı ve en düşük teklif bilirkişi değerinin tamamıydı. **Mirasçıların hiçbiri 5,6 milyon TL vermedi.** Bu, bilirkişi değerine onların da inanmadığını gösterir; 2,95 milyon için bir şey söylemez.
 - Tapuda 2020 tarihli başka bir satış şerhi duruyor (İzmir 8. Sulh Hukuk, 2020/8). 3 Mayıs 2022'de de aynı parsel için satış ilanı çıkmış. **Altı yılda üçüncü satış denemesi**; ilk ikisinde satılamamış.
@@ -101,9 +141,11 @@ Başlangıç bedelinden aldığını ve bir yıl sonra sattığını varsayalım
 | İyimser (bugün 3,7 milyon; komşu alır) | 4,4 milyon | +1,0 milyon | +0,1 milyon |
 | Plan değişir (olasılık düşük) | 10 milyon üstü | çok yüksek | çok yüksek |
 
+**Enflasyondan arındırınca (reel):** Yıllık enflasyon Kasım 2026'da %30,08. Parsel yılda %18 değer kazanırsa alım gücü olarak yılda yaklaşık %9 erir. Mevduat net %27 ile enflasyonun biraz altında kalır (reel yaklaşık −%2). Makul senaryodaki bir yıl sonraki değer bugünün parasıyla 2,0–2,7 milyon TL eder; ödediğin 3,33 milyona göre reel kayıp %19–40.
+
 Tabloda satış masrafları yok. Beş yıl içinde satarsan kârın 150.000 TL'yi aşan kısmı için gelir vergisi de doğar. İkisi de sonucu daha kötü yapar.
 
-Özet: paranı geri almak için parseli en az 18.000 TL/m²'ye, mevduatı yakalamak için bir yıl sonra yaklaşık 22.900 TL/m²'ye satman gerekir. İkincisi, mahalledeki büyük tarla ve bağ-bahçe ilanlarında bugün istenen fiyattır. Değer tahminimiz fazla kötümser çıksa bile bu eşik değişmiyor.
+Özet: paranı geri almak için parseli en az 18.000 TL/m²'ye, mevduatı yakalamak için bir yıl sonra yaklaşık 22.900 TL/m²'ye satman gerekir. İkincisi, mahalledeki büyük parsel ilanlarının alt ucudur (22.989–27.397 TL/m²). Değer tahminimiz fazla kötümser çıksa bile bu eşik değişmiyor.
 
 ### 6. Hukuki riskler
 
@@ -117,11 +159,11 @@ Tabloda satış masrafları yok. Beş yıl içinde satarsan kârın 150.000 TL'y
 
 ## Emin olunmayanlar ve doğrulama kapsamı
 
-**Doğrulama:** Araştırmacıların 47 iddiası kaynağından kontrol edildi: 31'i doğru, 13'ü kısmen doğru, 3'ü doğrulanamadı. Ardından bir eleştirmen taslağı ve dört hukuki-mali başlığı ikinci kez inceledi; 7 düzeltme rapora işlendi. En önemlileri: hacizlerin alıcıya geçebileceği, KDV'nin kesin olduğu ve "mirasçı üçte bir ucuza alır" çıkarımının yanlış olduğu. Dosyadaki bilgiler (imar durumu, tapu kaydı, şartname) doğrudan ihale evrakından okundu. Komşu parsel alanları Tapu Kadastro parsel sorgu servisinden çekildi.
+**Doğrulama:** Araştırmacıların 47 iddiası kaynağından kontrol edildi: 31'i doğru, 13'ü kısmen doğru, 3'ü doğrulanamadı. Ardından bir eleştirmen taslağı ve dört hukuki-mali başlığı ikinci kez inceledi; 7 düzeltme rapora işlendi. En önemlileri: hacizlerin alıcıya geçebileceği, KDV'nin kesin olduğu ve "mirasçı üçte bir ucuza alır" çıkarımının yanlış olduğu. Dosyadaki bilgiler (imar durumu, tapu kaydı, şartname) doğrudan ihale evrakından okundu. Komşu parsel alanları Tapu Kadastro parsel sorgu servisinden, 3. bölümdeki 19 ilan da 5 Aralık'ta doğrudan ilan sayfalarından çekildi.
 
 **Açık kalanlar:**
 
-- **Piyasa değeri.** Sahilevleri'nde yapılaşamayan küçük parsel için ne ilan ne satış emsali bulundu. Değer bandı yargıya dayanıyor. Sahibinden, Hepsiemlak ve Endeksa'ya erişilemedi.
+- **Gerçek değer.** Sahilevleri'nde yapılaşamayan küçük parsel için ne ilan ne satış emsali bulundu. 2,2–3,0 milyon TL aralığı ilanlardan çıkarılmış bir yargı. Gerçekleşen satış fiyatı hiç yok. Sahibinden, Hepsiemlak ve Endeksa'ya erişilemedi; bölgeyi bilen bir emlakçıya sormak bu belirsizliği en hızlı daraltır.
 - **Hacizlerin akıbeti ve güncel tutarı.** 14. Hukuk Dairesi kararlarını bir forum kopyasından okuduk; bu davalara bugün bakan dairenin güncel tutumunu göremedik. Yazılı teyit şart.
 - **Güncel sit kategorisi.** Doğal sitler yeni kategorilere çevriliyor. Narlıdere'yi de içeren bir grubun 2022'de yeniden tescil edildiğine dair iz var ama Bakanlık sitesine erişilemedi. Belediyenin Eylül 2026 belgesi hâlâ "3. derece" diyor.
 - **Mevduat oranı.** Bir yıllık güncel oran doğrulanamadı; 32 günlük oranlar kullanıldı. Merkez Bankası'nın 10 Aralık toplantısı oranı değiştirebilir (şu an %36).
@@ -156,14 +198,15 @@ Tabloda satış masrafları yok. Beş yıl içinde satarsan kârın 150.000 TL'y
 - Değer artışı istisnası 2026: https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/bultenler/2026/2026-yili-bazi-gelir-vergisi-rakamlari.html
 - Mevduat oranları (Kasım 2026): https://www.takvim.com.tr/ekonomi/2026/11/04/kasim-2026-mevduat-faiz-oranlari-belli-oldu
 - Politika faizi: https://www.milligazete.com.tr/merkez-bankasi-faiz-karari-ne-zaman-aralik-faiz-beklentisi-yuzde-kac-piyasalarda-100-baz-puanlik-indirim-hesabi
+- Enflasyon (Kasım 2026): https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu
 - Konut fiyat endeksi (Ekim 2026): https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983
 
-Ham araştırma defterleri, doğrulama tabloları ve eleştirmen notu `ek/` klasöründe.
+Ham araştırma defterleri, doğrulama tabloları, eleştirmen notu ve ilan listesi `ek/` klasöründe.
 
 ## Devam notu
 
-1. Sonuç: 8/59 parsel yapılaşmaya kapalı (plan notu 7, 1.500 m² altı); yatırım olarak önerilmedi; başlangıç bedelinde toplam maliyet yaklaşık 3,33 milyon TL artı olası haciz borcu.
-2. Açık kritik sorular: hacizlerin alıcıya geçip geçmediği ve güncel tutarı; parselin güncel sit kategorisi; 60 numaralı parselin sahibi. Üçü de kullanıcının Pazartesi–Salı yerinde teyidine bırakıldı.
+1. Sonuç: 8/59 parsel yapılaşmaya kapalı (plan notu 7, 1.500 m² altı); yatırım olarak önerilmedi. Alış maliyeti 3,33 milyon TL (yaklaşık 18.000 TL/m²); tahmini gerçek değer 2,2–3,0 milyon TL (12.000–16.000 TL/m²); bilirkişi 5,6 milyon TL.
+2. Açık kritik sorular: gerçek değer (emsal yok), hacizlerin alıcıya geçip geçmediği ve güncel tutarı, güncel sit kategorisi, 60 numaralı parselin sahibi. Kullanıcının Pazartesi–Salı yerinde teyidine bırakıldı.
 3. İhale 09.12.2026 14:16'da bitiyor; teminat son an 08.12.2026 23:30.
-4. Dosyalar: `raporlar/2026-12-05_narlidere-sahilevleri-ihale/RAPOR.md`; `ek/P1–P5` araştırma defterleri, `ek/V1–V3` doğrulama, `ek/E1_elestirmen.md`, `ek/tkgm_8-59.json`.
+4. Dosyalar: `raporlar/2026-12-05_narlidere-sahilevleri-ihale/RAPOR.md`; `ek/P1–P5` araştırma defterleri, `ek/V1–V3` doğrulama, `ek/E1_elestirmen.md`, `ek/ilanlar_2026-12-05.md`, `ek/tkgm_8-59.json`.
 5. Yeni oturumda yapılabilecek: ihale sonucu belli olunca (satış düşerse) mirasçılarla doğrudan alım için fiyat ve süreç analizi.
