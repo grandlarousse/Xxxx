@@ -57,3 +57,15 @@ Klasör: `2026-11-10_arastirma_verimliligi/`
 
 - `RAPOR.md`: 23 oturumun kullanım analizi (maliyet, alt ajan sayısı, kota payı), ajan sayısı eşikleri, yapılacaklar ve depo dışı kullanım için kısa prompt.
 - Depo kökündeki `CLAUDE.md`: araştırma protokolü. Varsayılan dalda durduğunda her oturuma ve alt ajana kendiliğinden yüklenir.
+
+---
+
+# Çiğli Balatçık 22562 ada 3 parsel ihale analizi (05.12.2026)
+
+Klasör: `2026-12-05_cigli-22562-3-ihale/`
+
+- `RAPOR.md`: Girmeli miyim, tavan teklif, kâr senaryoları, kat karşılığı ve dükkân hesabı, ihale kuralları, doğrulama kapsamı.
+- `ek/hesap.py`, `ek/hesap_cikti.txt`: Senaryo hesabı (bağımsız çalışır).
+- `ek/1…9_*.md`: Araştırma defterleri, doğrulama notları ve eleştirmen itirazları.
+
+Yatırım ya da hukuk danışmanlığı değildir.

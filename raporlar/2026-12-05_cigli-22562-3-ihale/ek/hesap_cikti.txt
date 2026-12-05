@@ -3,61 +3,68 @@
 İhale bedeli   TL/m2  KDV+damga+harç       Toplam  Toplam TL/m2
    5.300.000  10.600         666.157    5.966.157        11.932
    6.000.000  12.000         754.140    6.754.140        13.508
-   7.000.000  14.000         879.830    7.879.830        15.760
-   8.000.000  16.000       1.005.520    9.005.520        18.011
+   6.500.000  13.000         816.985    7.316.985        14.634
+   7.500.000  15.000         942.675    8.442.675        16.885
    9.000.000  18.000       1.131.210   10.131.210        20.262
   10.000.000  20.000       1.256.900   11.256.900        22.514
   12.500.000  25.000       1.571.125   14.071.125        28.142
-  15.000.000  30.000       1.885.350   16.885.350        33.771
 
-== 2) Paydaşın kendi payı düşüldükten sonra diğer paydaşlara düşen tutar ==
+== 2) Paydaş kazanırsa diğer paydaşlara düşen tutar ==
 Emay (4601/6000 = %76,68)
    teklif   5.300.000 -> diğer paydaşların payı  1.235.783
-   teklif   8.000.000 -> diğer paydaşların payı  1.865.333
+   teklif   6.500.000 -> diğer paydaşların payı  1.515.583
    teklif  10.000.000 -> diğer paydaşların payı  2.331.667
-   teklif  12.500.000 -> diğer paydaşların payı  2.914.583
    teklif  15.000.000 -> diğer paydaşların payı  3.497.500
 Emay + Famu (%88,34)
    teklif   5.300.000 -> diğer paydaşların payı    617.892
-   teklif   8.000.000 -> diğer paydaşların payı    932.667
+   teklif   6.500.000 -> diğer paydaşların payı    757.792
    teklif  10.000.000 -> diğer paydaşların payı  1.165.833
-   teklif  12.500.000 -> diğer paydaşların payı  1.457.292
    teklif  15.000.000 -> diğer paydaşların payı  1.748.750
 
-== 3) Kat karşılığı: kaç daire çıkar, sahibine kaçı düşer ==
-Senaryo  DOP Net m2 Emsal m2 Satılabilir Daire  Pay Sahibe Sahibe m2 Değeri (bugünkü fiyat)
-Kötü    45%    275      412         454   5.3  38%    2.0       172             12.069.750
-Orta    20%    400      600         660   7.8  42%    3.3       277             23.562.000
-İyi      0%    500      750         825   9.7  47%    4.6       388             38.775.000
+== 3) Arsayı alıp parselleme bitince satma (vergi ve satış masrafı sonrası, bugünkü parayla) ==
+Senaryo Net m2   TL/m2  Brüt değer Yıl  Tavan teklif (%20 pay)  Başa baş teklif
+Kötü      275  22.000   6.050.000   5               2.926.225        3.511.470
+Orta      400  35.000  14.000.000   3               6.771.431        8.530.803
+İyi       500  40.000  20.000.000   2              10.561.822       13.579.781
 
-== 4) Kendi paranla yaptırma (inşaatı sen finanse edersen) ==
-Senaryo İnşaat m2  Maliyet (KDV hariç)  Satış geliri  Fark (arsa hariç)
-Kötü         619           22.275.000    31.762.500          9.487.500
-Orta         900           28.800.000    56.100.000         27.300.000
-İyi         1125           31.500.000    82.500.000         51.000.000
+== 4) Teklife göre net kâr/zarar, milyon TL (parantez: toplam alım maliyetine oranı) ==
+Senaryo            5.3M           6.0M           6.5M           7.5M           9.0M          10.0M
+Kötü        -2.0 (-34%)     -2.8 (-41%)     -3.4 (-46%)     -4.5 (-53%)     -6.2 (-61%)     -7.3 (-65%) 
+Orta        +3.2 (+53%)     +2.4 (+35%)     +1.8 (+25%)     +0.8 (+10%)     -0.4 ( -4%)     -1.2 (-11%) 
+İyi         +7.1 (+119%)     +6.3 (+93%)     +5.8 (+79%)     +4.8 (+57%)     +3.6 (+36%)     +2.8 (+25%) 
 
-== 5) Artık değer yöntemiyle imarlı (net) arsanın m2 değeri ==
-   (satış geliri - inşaat maliyeti - müteahhit kârı) / net parsel m2
-Kötü   gelir  115.500  maliyet  81.000  artık değer  11.400 TL/m2 (senaryoda kullanılan arsa değeri 22.000)
-Orta   gelir  140.250  maliyet  72.000  artık değer  40.200 TL/m2 (senaryoda kullanılan arsa değeri 35.000)
-İyi    gelir  165.000  maliyet  63.000  artık değer  69.000 TL/m2 (senaryoda kullanılan arsa değeri 50.000)
+== 5) Duyarlılık: orta senaryoda net arsa m2 değerine göre tavan teklif ==
+   25.000 TL/m2 -> tavan 4.836.736
+   30.000 TL/m2 -> tavan 5.804.083
+   35.000 TL/m2 -> tavan 6.771.431
+   40.000 TL/m2 -> tavan 7.738.778
+   45.000 TL/m2 -> tavan 8.706.125
+   Orta senaryoda net alana göre tavan (35.000 TL/m2):
+   net 300 m2 -> tavan 5.078.573
+   net 350 m2 -> tavan 5.925.002
+   net 400 m2 -> tavan 6.771.431
+   net 450 m2 -> tavan 7.617.860
+   net 500 m2 -> tavan 8.464.288
 
-== 6) Arsayı elde tutup imar bitince satma: değer ve başa baş teklif ==
-Senaryo Net m2   TL/m2       Değer Yıl Bugünkü değer Başa baş teklif %30 kâr için teklif
-Kötü      275  22.000   6.050.000   5     4.117.528       3.657.782           2.813.678
-Orta      400  35.000  14.000.000   3    11.113.651       9.872.746           7.594.420
-İyi       500  50.000  25.000.000   2    21.433.471      19.040.296          14.646.381
+== 6) Kat karşılığı: kaç daire çıkar, sahibine kaçı düşer ==
+   pay = 1 - müteahhit kârı - (inşaat maliyeti / satış geliri)
+Senaryo Net m2 Emsal m2 Satılabilir Daire  Pay Sahibe Sahibe m2 Teslimde değeri  Yıl Bugünkü değeri
+Kötü      275      412         454   5.3  18%    1.0        83       6.187.500  7.5      3.474.058
+       artık değer yöntemiyle net arsa: 22.500 TL/m2 (senaryoda kullanılan: 22.000)
+Orta      400      600         660   7.8  29%    2.2       189      16.080.000  5.5     10.530.655
+       artık değer yöntemiyle net arsa: 40.200 TL/m2 (senaryoda kullanılan: 35.000)
+İyi       500      750         825   9.7  35%    3.4       285      25.650.000  4.5     18.141.804
+       artık değer yöntemiyle net arsa: 51.300 TL/m2 (senaryoda kullanılan: 40.000)
 
-== 7) Teklife göre reel kâr/zarar (bugünkü değer - toplam alım maliyeti), milyon TL ==
-Senaryo      5.3M     7.0M     8.0M    10.0M    12.5M
-Kötü        -1.8     -3.8     -4.9     -7.1    -10.0 
-Orta        +5.1     +3.2     +2.1     -0.1     -3.0 
-İyi        +15.5    +13.6    +12.4    +10.2     +7.4 
+== 7) İnşaatı kendi paranla yaptırırsan (KDV, finansman ve satış vergileri hariç) ==
+Senaryo İnşaat m2  İnşaat maliyeti  Satış geliri  Fark (arsa hariç)
+Kötü         619       21.037.500    34.031.250         12.993.750
+Orta         900       28.800.000    56.100.000         27.300.000
+İyi         1125       33.750.000    74.250.000         40.500.000
 
 == 8) Zemin kat dükkân (plan izin verirse) ==
-Kötü   net  275 m2, taban oranı 30% -> zemin kat   82 m2 (60 m2'lik 1.4 dükkân)
-Kötü   net  275 m2, taban oranı 40% -> zemin kat  110 m2 (60 m2'lik 1.8 dükkân)
-Orta   net  400 m2, taban oranı 30% -> zemin kat  120 m2 (60 m2'lik 2.0 dükkân)
-Orta   net  400 m2, taban oranı 40% -> zemin kat  160 m2 (60 m2'lik 2.7 dükkân)
-İyi    net  500 m2, taban oranı 30% -> zemin kat  150 m2 (60 m2'lik 2.5 dükkân)
-İyi    net  500 m2, taban oranı 40% -> zemin kat  200 m2 (60 m2'lik 3.3 dükkân)
+Kötü   net  275 m2 -> zemin kat (taban oranı %30-40)   82- 110 m2 = 60 m2'lik 1.4-1.8 dükkân
+Orta   net  400 m2 -> zemin kat (taban oranı %30-40)  120- 160 m2 = 60 m2'lik 2.0-2.7 dükkân
+İyi    net  500 m2 -> zemin kat (taban oranı %30-40)  150- 200 m2 = 60 m2'lik 2.5-3.3 dükkân
+   60 m2 dükkân, 250 TL/m2 kira -> ayda 15.000 TL; %6,5 getiriyle değeri 2.769.231 TL
+   60 m2 dükkân, 457 TL/m2 kira -> ayda 27.420 TL; %6,5 getiriyle değeri 5.062.154 TL
