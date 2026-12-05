@@ -203,7 +203,7 @@ Sonuç: A ve B grubu, zaten büyük ve düzenli döviz müşterisi olan biri iç
 
 Bu düzeltmeler küçük dükkânın başa baş noktasını ayda 641 gramdan 1.037 grama çıkardı.
 
-**Bağlantılar.** Rapordaki 29 bağlantı tek betikle denendi: 23'ü açılıyor. 5'i otomatik isteği reddediyor (Alomaliye ve bir hukuk bürosu sitesi); bunlar araştırma sırasında okundu ya da arama özetinden teyit edildi. 1 ilan sayfası kaldırılmış.
+**Bağlantılar.** Rapordaki 27 bağlantı tek betikle denendi: 21'i açılıyor. 5'i otomatik isteği reddediyor (Alomaliye ve bir hukuk bürosu sitesi); bunlar araştırma sırasında okundu ya da arama özetinden teyit edildi. 1 ilan sayfası kaldırılmış.
 
 **En büyük belirsizlikler:**
 
