@@ -1,0 +1,34 @@
+araç: 40/40
+
+a | DOĞRU | 2023 = 318,98 ton, 2024 = 125,69 ton (Borsa İstanbul; Kitco "tons" yazıyor, kısa ton değil metrik kabul edilebilir; makale 18 Ağu 2025) | kitco 2025-08-18 | "125.69 tons (4.04 million oz) in 2024" / "318.98 tons (10.26 million oz) in 2023"
+b | DOĞRU | 2025 = 126.272,29 kg; 2026 Oca–Eki 53.954,21 kg (2025 aynı dönem 101.490,13; −%46,8 hesapla tutuyor); Ekim 2.871,06 kg (Ekim 2025: 13.433,02; −%78,6 tutuyor); en yüksek Şubat 10.066,99; en düşük Ağustos 1.079,66 kg (yuvarlama farkı) | foreks 02.11.2026 | "53 bin 954,21 kilograma geriledi"
+c | DOĞRU (ikincil) | OEC sayfası WebFetch'te açılmadı; arama özeti 2023 ülke dağılımını veriyor. OEC ülke toplamı ~27 milyar $; "~30 milyar $" toplam TrendEconomy (HS 7108) kaynaklı, OEC'den değil. Tek rakam olarak kullanılacaksa kaynağı ayrı yaz | oec.world (arama özeti) | "Switzerland ($16.8B), United Arab Emirates ($9.61B), Hong Kong ($566M), Ghana ($492M), United Kingdom ($325M)"
+d | DOĞRU | Mart–Mayıs 2023: 100–150 $/ons; Temmuz başı: 2–3 $/ons; Ağustos (kota geri gelince) 8–10'dan 50–70 $/ons | gold.org 2023/08 | "rising from US$8-10/oz to US$50-70/oz, almost overnight"
+e | DOĞRU | Mart 2024: spotun %7 üstü, ~5.000 $/kg (sayfada kesin gün yok, makale 21 Mar 2024) | kitco 2024-03-21 | "7% above international spot prices, or $5,000 per kilogram"
+f | DOĞRU | Aralık 2025: fark %5'in üstüne çıkmıştı, ~%1,5 tarihsel ortalamaya geriledi (8 Ara 2025, Reuters) | kitco 2025-12-08 | "peaked at more than 5%... narrowed back to its historical average of around 1.5%"
+g | DÜZELTİLDİ | Zirve ~12.000 $/kg (~522 bin TL), Şubat 2026 başı; 30 Ocak 2026'da ~9.800 $/kg ve "en geniş" idi | cnnturk 05.02.2026 | "yaklaşık 12 bin dolar daha pahalı"; "yaklaşık 522 bin liralık ek maliyet"
+h | DOĞRU | 27 Şub 2026: fark 3.000 $/kg'a indi (9.000 $ = 395.000 TL azalarak); 12 Mar 2026: 1.800–2.000 $/kg. Ek: 12 Mar haberi "2 Mart'ta 10 bin dolar" diyor (şubat başı zirvesiyle tutarsız, tarih hatası olabilir) | uzmanpara 7545480 ve 7552985 | "3.000 dolar seviyesine kadar geriledi"; "1800-2000 dolar seviyelerinde"
+i | DOĞRU | 12 Ağu 2026: Türkiye iç fiyatı yurt dışının altında, kg'da −300 $; gram 6.708 TL (yurt dışı) vs 6.680 TL (Türkiye), fark 28 TL | getmidas, endeks24 | "yurt dışında 6.708 TL olan gram altın Türkiye'de 6.680 TL'den satıldı"
+j | DOĞRU (kaynak için); güncel veri BULUNAMADI | 17 Kasım 2026: Türk altını uluslararası düzeyin $20–50/kg üstünde (Yıldırımtürk, İstanbul Kuyumcular Odası). Kasım sonu–Aralık için prim rakamı yok | turkiyetoday 17.11.2026 | "Turkish gold trading $20-50 per kilogram above international levels"
+k | DÜZELTİLDİ | Kasım 2024: prim 3.000–4.000 $/kg (Mustafa Atayık, İstanbul Kuyumcular Odası); Yıldırımtürk 3.500 $; haber metni "5.000 $'a kadar" diyor. 50 ton/yıl kaçak tahmini: Ekonomim aktarımıyla İstanbul Kuyumcular Odası'na atfedilmiş | turkishminute 26.11.2024 | "estimated at 50 tons annually"; "$3,000–$4,000 higher per kilogram"
+l | DOĞRU | 2023: 117 olay, 557 kg; 2024: 386 olay, 1 ton 300 kg, 3 milyar TL üstü (başka rapor 2,781 milyar TL; çelişki var); 2025: değerli maden yakalamaları 5,1 tondan 18,9 tona. Not: 18,9 ton "değerli maden", yalnız altın değil. Dünya sayfası 403; arama özeti teyit etti | ticaret.gov.tr 2025 bülteni; dunya (arama özeti) | "DEĞERLİ MADEN YAKALAMALARI 5,1 TONDAN 18,9 TONA YÜKSELEREK"
+m | DÜZELTİLDİ | Operasyon 9 Ekim 2025 haberi: 24 şüpheli gözaltı; ihracat 543.634.253 $; kamu zararı 12.537.560 $ (DOLAR, TL değil; TL karşılığı 518,8 milyon TL). İddianame haberi 14 Mayıs 2026: 44 şüpheli, 31 şirket; 121–839 yıl yalnız Özcan Halaç için, diğerlerine değişen cezalar. Kesinleşmiş hüküm bulunmadı | cnnturk 2345367; haberturk 3884638 | "12 milyon 537 bin 560 dolar"; "121 yıldan 839 yıla kadar hapsi talep edilirken"
+n | DÜZELTİLDİ | 21 gözaltı + 2 şüpheli aranıyor (toplam 23 hedef, 23 gözaltı değil); karar 18 Kas 2025; dönem 9 Oca 2023–10 Ara 2024; Dahilde İşleme Rejimi doğru. "100 milyar lira" metinde yok, yalnız ara başlık "100 MİLYARLIK ZARAR" (para birimi yok) | ntv 1697480 | "21 şüpheli gözaltına alındığını, 2 şüpheli hakkında arama ve yakalama işlemlerinin devam ettiğini"
+o | DOĞRU (gerekçe yok) | TMSF kayyum 17 Kasım 2026; kaynakta gerekçe yok. Arama: İstanbul Başsavcılığı fon soruşturması; SPK 21 Ekim'de Alnus faaliyetini "mali durumunun bozulması" ile durdurdu; İnan Altınbaş tutuklandı. Kuyumculuk ile ihracat dolandırıcılığı bağı doğrulanmadı | bloomberght 3794883; diken.com.tr | "Alnus Yatırım ve Altınbaş Holding'e kayyım olarak atandı"
+p | DÜZELTİLDİ | 6 Oca 2026: 80 şüpheli hakkında karar, 70 gözaltı, 44 tutuklama, 26 adli kontrol (kayıt 70/44 doğru) | ntv 1706271 | "80 şüpheliden 70'ini gözaltına aldı"
+q | DOĞRU (iki rakam iki ayrı kaynak) | 2025: 7,9 milyar $ TİM "mücevher sektörü"; 13,4 milyar $ MİB Başkanı Özcan'ın "sektör" rakamı, kapsamı belirtilmiyor. 2026 ilk 6 ay ihracat −%33, işlenmiş altın mücevher −%62 DOĞRU; Oca–Eki 2026 "8 milyara yaklaştı" (TİM 7,63 milyar $ civarı, külçe dahil) | cnnturk 2382616; foreks 18.11.26; cnbce h33701 | "7,9 milyar dolara"; "13,4 milyar dolara yükseldi"; "yüzde 33"; "yüzde 62'ye ulaştı"
+r | DOĞRU | Mali: piyasadan %12 ucuz, 10.000 ton; Tanzanya: 100.000 $ avans (değerin 2/3'ü), Dubai rafinerisinde bakır-çinko çıktı, geri alınamadı | iccwbo.org | "the seller offered up to 10,000 tonnes of gold"
+s | DOĞRU | %99 saflıkta yatırım altını %0 KDV (yalnız B2B, KDV mükellefleri arası, perakende/mücevher imalatı hariç); mücevher %5 | cleartax.com/ae | "99% pure gold of investment grade is zero rated and charged at 0%"
+t | DÜZELTİLDİ | Genel ticaret lisansı AED 50.265/yıl; standart lisans AED 20.285 (kurulum) / 20.265 (yenileme); kayıt AED 9.020 tek sefer (ayrıca 9.000 geçiyor); +AED 20 KIA ücreti; ücretler değişebilir | dmcc.ae | "AED 50,265" "Per annum"
+
+## Kritik ve çelişkili satırların yanıtı
+g: Zirve ~12.000 $/kg (~522 bin TL) 5 Şubat 2026 civarı; 30 Ocak 2026'da 9.800 $ ve "en geniş" denmişti, 27 Şubat haberi "şubat başındaki tarihi zirve 12.000 $" diyor. "Eylül 2025" iddiası bulunamadı; Ekim 2025'teki 500 TL/gram, alış-satış makasıdır, ayrı ölçüdür. Turkiye Today (Kas 2026) "geçen yıl" demesi tutarsız. (cnnturk 05.02.2026; uzmanpara 7545480)
+j: Bulunabilen en güncel veri 17 Kasım 2026: $20–50/kg (turkiyetoday). Ağustos 2026'da ise −300 $/kg idi. Kasım sonu–Aralık 2026 için prim kaynağı bulunamadı; günlük fiyat sayfaları birbiriyle çelişkili, kullanılmadı.
+q: 7,9 (TİM, mücevher sektörü) ile 13,4 milyar $ (MİB, kapsam belirsiz) birbirinin yerine kullanılmamalı; TİM'in Oca–Eki 2026 toplamı külçe (2,95 milyar $) dahil. Rapora TİM rakamı kaynakla, 13,4 "MİB beyanı, kapsamı doğrulanmadı" diye yazılsın.
+
+## Açık kalanlar
+1. OEC sayfası doğrudan açılamadı; c ikincil özetten.
+2. Kasım sonu–Aralık 2026 prim verisi yok.
+3. 13,4 milyar $ kapsamı belirsiz.
+4. l: Dünya sayfası 403; 2024 değeri 2,781 vs ">3" milyar TL çelişkisi.
+5. TMSF kayyum gerekçesi resmî açıklanmamış.
