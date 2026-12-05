@@ -68,3 +68,23 @@ Orta   net  400 m2 -> zemin kat (taban oranı %30-40)  120- 160 m2 = 60 m2'lik 2
 İyi    net  500 m2 -> zemin kat (taban oranı %30-40)  150- 200 m2 = 60 m2'lik 2.5-3.3 dükkân
    60 m2 dükkân, 250 TL/m2 kira -> ayda 15.000 TL; %6,5 getiriyle değeri 2.769.231 TL
    60 m2 dükkân, 457 TL/m2 kira -> ayda 27.420 TL; %6,5 getiriyle değeri 5.062.154 TL
+
+== 9) Gerçek değer ve alış fiyatı (ihale bedeli cinsinden, bugünkü parayla) ==
+   'Bugünkü hâliyle gerçek değer' = başa baş teklif: bekleme, kesinti, vergi ve masraf
+   düşüldükten sonra yılda %8 reel getiriyi tam karşılayan en yüksek ihale bedeli.
+   İmarı bitmiş 500 m2 olsaydı: 11.000.000 - 20.000.000 TL (22.000-40.000 TL/m2)
+   Bilirkişi: 10.000.000 TL (20.000 TL/m2); metindeki 25.000 ile 12.500.000 TL
+   Kötü  gerçek değer   3.511.470 TL =  7.023 TL/m2 (brüt 500 m2 üzerinden)
+   Orta  gerçek değer   8.530.803 TL = 17.062 TL/m2 (brüt 500 m2 üzerinden)
+   İyi   gerçek değer  13.579.781 TL = 27.160 TL/m2 (brüt 500 m2 üzerinden)
+
+Alış (ihale bedeli)       Kötü      Orta       İyi
+5.300.000                151%       62%       39% 
+6.500.000                185%       76%       48% 
+9.000.000                256%      106%       66% 
+10.000.000               285%      117%       74% 
+   (yüzde = alış fiyatı / gerçek değer; %100'ün altı ucuz, üstü pahalı)
+
+   Net m2 başına cepten çıkan ve o arsanın parselleme sonrası m2 değeri:
+   teklif 5.300.000 (cepten 5.966.157): Kötü 21.695 / 22.000; Orta 14.915 / 35.000; İyi 11.932 / 40.000
+   teklif 6.500.000 (cepten 7.316.985): Kötü 26.607 / 22.000; Orta 18.292 / 35.000; İyi 14.634 / 40.000

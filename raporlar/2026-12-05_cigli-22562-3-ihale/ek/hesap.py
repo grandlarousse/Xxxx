@@ -162,6 +162,31 @@ def bolum8():
         print(f"   60 m2 dükkân, {kira_m2} TL/m2 kira -> ayda {tl(kira)} TL; %6,5 getiriyle değeri {tl(kira*12/0.065)} TL")
 
 
+def bolum9():
+    print("\n== 9) Gerçek değer ve alış fiyatı (ihale bedeli cinsinden, bugünkü parayla) ==")
+    print("   'Bugünkü hâliyle gerçek değer' = başa baş teklif: bekleme, kesinti, vergi ve masraf")
+    print("   düşüldükten sonra yılda %8 reel getiriyi tam karşılayan en yüksek ihale bedeli.")
+    global HEDEF_KAR
+    eski, HEDEF_KAR = HEDEF_KAR, 0.0
+    degerler = {}
+    for ad, dop, daire_f, ins_f, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        degerler[ad] = (tavan(net, arsa_f, yil), net, arsa_f)
+    HEDEF_KAR = eski
+    print(f"   İmarı bitmiş 500 m2 olsaydı: {tl(ALAN*22_000)} - {tl(ALAN*40_000)} TL (22.000-40.000 TL/m2)")
+    print(f"   Bilirkişi: 10.000.000 TL (20.000 TL/m2); metindeki 25.000 ile 12.500.000 TL")
+    for ad, (d, net, arsa_f) in degerler.items():
+        print(f"   {ad:<5} gerçek değer {tl(d):>11} TL = {tl(d/ALAN):>6} TL/m2 (brüt 500 m2 üzerinden)")
+    print(f"\n{'Alış (ihale bedeli)':<20}" + "".join(f"{ad:>10}" for ad in degerler))
+    for b in (5_300_000, 6_500_000, 9_000_000, 10_000_000):
+        print(f"{tl(b):<20}" + "".join(f"{b/d:>9.0%} " for d, _, _ in degerler.values()))
+    print("   (yüzde = alış fiyatı / gerçek değer; %100'ün altı ucuz, üstü pahalı)")
+    print("\n   Net m2 başına cepten çıkan ve o arsanın parselleme sonrası m2 değeri:")
+    for b in (5_300_000, 6_500_000):
+        print(f"   teklif {tl(b)} (cepten {tl(tum(b))}): " + "; ".join(
+            f"{ad} {tl(tum(b)/net)} / {tl(arsa_f)}" for ad, (d, net, arsa_f) in degerler.items()))
+
+
 if __name__ == "__main__":
     bolum1()
     bolum2()
@@ -171,3 +196,4 @@ if __name__ == "__main__":
     bolum6()
     bolum7()
     bolum8()
+    bolum9()

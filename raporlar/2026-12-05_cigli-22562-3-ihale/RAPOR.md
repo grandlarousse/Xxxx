@@ -2,16 +2,37 @@
 
 5 Aralık 2026 · Karşıyaka 5. Sulh Hukuk Mah. Satış Memurluğu 2026/17 · 500 m² arsa · bilirkişi değeri (muhammen bedel) 10.000.000 TL · açılış 5.300.000 TL · 1. artırma 9–16 Aralık 2026, 10:27
 
-## Kısa yanıt
+## Özet
 
-1. **Belediyeden parselin akıbetini öğrenmeden teklif verme.** Satılan şey üzerine hemen inşaat yapılabilen bir arsa değil; belediyenin yeniden parselleme yapmasını bekleyen bir arsa. Yeri, alanı ve süresi belli değil.
-2. Belediye net ve olumlu yanıt verirse mantıklı tavan yaklaşık **6,5 milyon TL** (vergilerle cepten ~7,3 milyon). "Kesinti yok, müstakil parsel, 1–2 yılda biter" yanıtı alırsan ~9 milyon. 10 milyon ve üstü yalnızca en iyi senaryoda kâr bırakır.
-3. **Açılış fiyatı olan 5,3 milyonda kalması beklenmez.** Arsanın %88'i aynı avukatla temsil edilen iki şirketin; fiyatı yükseltmek onlara çok ucuz.
-4. **Kâr** (6,5 milyona alırsan; vergi ve masraflardan sonra, bugünkü parayla): kötü senaryoda ~3,4 milyon zarar, orta senaryoda ~1,8 milyon kâr, iyi senaryoda ~5,8 milyon kâr. Hangisinin geçerli olduğunu belediye yanıtı belirler.
-5. **Müteahhit:** bugün verilemez. Parselleme bitince toplam 5–10 daire çıkar; sana 1–3'ü düşer (orta beklenti 2), 4–8 yıl sonra.
-6. **Dükkân:** bu kesimde dükkân daireden değerli görünmüyor; cadde cephesinin sende kalacağı da belli değil.
+**Karar.** Belediyeden parselin akıbetini öğrenmeden teklif verme. Yanıt olumluysa tavan ~6,5 milyon TL (vergilerle cepten ~7,3 milyon). "Kesinti yok, müstakil parsel, 1–2 yıl" yanıtında ~9 milyon. Belirsizse girme.
 
-## Ne yapmalıyım
+**Gerçek değeri ne, kaça alıyoruz** (ihale bedeli cinsinden, bugünkü parayla):
+
+| | Tutar |
+|---|---|
+| İmarı bitmiş olsaydı | 11–20 milyon |
+| Bilirkişi değeri | 10 milyon |
+| Bugünkü hâliyle gerçek değeri: kötü / orta / iyi senaryo | 3,5 / 8,5 / 13,6 milyon |
+| Açılış fiyatı / önerdiğim tavan | 5,3 / 6,5 milyon |
+
+Orta senaryoda arsayı gerçek değerinin %62–76'sına alırsın. Kötü senaryoda değerinin 1,5–1,9 katını ödersin; iyi senaryoda yarısından azını. "Bilirkişi değerinin yarısına alıyorum" düşüncesi yanıltıcı; hangi senaryoda olduğunu belediye yanıtı belirler.
+
+**Bölümlerin özeti:**
+
+- **Ne satılıyor:** 500 m², 16 × 31,5 m boş arsa; ortaklar anlaşamadığı için mahkeme satıyor.
+- **İmar riski:** parsel yeniden parselleme (18. madde) bekliyor; bitmeden ruhsat yok. Net alan 275–500 m², süre 1 yıl da olabilir 5 yıldan uzun da. Paftada parsel yapı adalarının dışında görünüyor.
+- **Rakipler:** arsanın %88'i iki şirketin; kazanırlarsa bedelin yalnızca %12'sini öderler. Fiyatın 5,3 milyonda kalması beklenmez.
+- **Kurallar ve para:** bedelin üstüne %12,57 vergi ve harç. Ödeme 7 gün, ek süre yok; ödemezsen 1 milyon teminat yanar, üstüne %5 ceza gelir.
+- **Kâr** (6,5 milyona alırsan; vergi ve masraf sonrası): kötü senaryoda ~3,4 milyon zarar, ortada ~1,8 milyon kâr, iyide ~5,8 milyon kâr.
+- **Müteahhit:** bugün verilemez. Parselleme bitince toplam 5–10 daire çıkar; sana 1–3'ü düşer (orta beklenti 2), 4–8 yıl sonra.
+- **Dükkân:** kârı büyütmüyor. Bu kesimde m² değeri daireyi geçmiyor; cadde cephesi de sende kalmayabilir.
+- **Dosyadaki sorunlar:** bilirkişi 25.000 TL/m² yazıp 20.000 ile hesaplamış; evraktaki kadastro yazısı başka dosyaya ait.
+- **Bu hafta:** 7–8 Aralık'ta belediye ve satış memurluğu. Teminatı 14 Aralık'ta yatır. Yetişmezsen 8–15 Ocak'ta ikinci artırma var.
+- **Emin olunmayanlar:** parsellemenin sonucu, gerçekleşen satış fiyatları, kat karşılığı oranı. Senaryo rakamları varsayımdır.
+
+## Ana rapor
+
+### Ne yapmalıyım
 
 **1. Pazartesi–Salı (7–8 Aralık): Çiğli Belediyesi İmar ve Şehircilik Müdürlüğü** (belediye yazısındaki adres: Ataşehir Mah. 8001/1 Sok. No:1, tel. 0232 270 74 60). Ada/parsel numarasıyla git, şunları sor ve mümkünse yazılı iste:
 
@@ -51,13 +72,13 @@ Tek istisna: yanıt belirsiz kalır ama fiyat açılışa yakın (6 milyonun alt
 
 **7. Teklif verirken** tavanını önceden yaz ve aşma. Son saniye teklifiyle kapatamazsın: son 10 dakikada gelen her teklif süreyi 3 dakika uzatır (toplam uzama en çok 1 saat). 16 Aralık 10:27'de ekran başında ol.
 
-## Gerekçe ve kanıt
+### Gerekçe ve kanıt
 
-### 1. Ne satılıyor
+#### 1. Ne satılıyor
 
 Ortaklığın giderilmesi satışı: ortaklar anlaşamayınca mahkeme taşınmazı açık artırmayla satıp parayı paylaştırır. Taşınmaz Balatçık 22562 ada 3 parsel, 500 m², boş arsa. Tapu kadastro kaydındaki köşe koordinatlarından hesapladım: 16,0 m × 31,5 m dikdörtgen, dar kenarı Çanakkale Asfaltı'na bakıyor (kaynak 1). Aynı adada yan yana dört küçük parsel var (560, 844, 500, 491 m²).
 
-### 2. Asıl risk: imar
+#### 2. Asıl risk: imar
 
 - Belediye yazısı: parsel "3194 sayılı İmar Kanununun 18. maddesi hükmüne tabi". 18. madde uygulaması, belediyenin mevcut parselleri imar planına uygun yeni parsellere dönüştürmesidir (parselasyon). Kural: bir imar adasının parselasyon planı tapuya tescil edilmeden o adadaki parsele yapı ruhsatı verilemez (Planlı Alanlar İmar Yönetmeliği m.5/12).
 - Tapuda iki ayrı "imar düzenlemesine alınmıştır" kaydı var: 5 Mart 2012 ve 14 Ekim 2024. İki okuma mümkün. Ya 2012'de başlayan düzenleme hâlâ bitmedi (14 yıl; kötü işaret). Ya da 2012 uygulaması tamamlandı ve 2024'te ikincisi başladı; o durumda ek kesinti sınırlı kalır (iyi işaret). Hangisi olduğunu belediye söyler.
@@ -67,9 +88,38 @@ Ortaklığın giderilmesi satışı: ortaklar anlaşamayınca mahkeme taşınmaz
 
 Sonuç: net alan 275 m² (kesinti %45) ile 500 m² (kesinti yok) arasında; süre 1–2 yıl da olabilir, 5 yıldan uzun da.
 
-### 3. Arsa kaç para eder
+#### 3. Gerçek değeri ne, biz kaça alıyoruz
 
-Doğrudan emsal yok; hepsi ilan (istenen) fiyatı ya da belediyenin tahmini bedeli:
+Üç ayrı "değer" var. Hepsi ihale bedeli cinsinden ve bugünkü parayla (enflasyondan arındırılmış):
+
+| Değer | Toplam | TL/m² |
+|---|---|---|
+| İmarı bitmiş, hemen inşaat yapılabilir olsaydı | 11–20 mn | 22.000–40.000 |
+| Bilirkişi (bugünkü hâliyle) | 10 mn | 20.000 |
+| Bugünkü hâliyle gerçek değeri, kötü senaryo | 3,5 mn | 7.000 |
+| Bugünkü hâliyle gerçek değeri, orta senaryo | 8,5 mn | 17.100 |
+| Bugünkü hâliyle gerçek değeri, iyi senaryo | 13,6 mn | 27.200 |
+| Açılış fiyatı | 5,3 mn | 10.600 |
+| Önerdiğim tavan | 6,5 mn | 13.000 |
+
+"Bugünkü hâliyle gerçek değer" benim hesabım: kesinti, bekleme, satış masrafı ve vergi düşüldükten sonra paranın yılda %8 reel getirisini tam karşılayan en yüksek ihale bedeli. Üstünde ödediğin her lira zarar, altı kârdır. Senaryo varsayımları 6. başlıkta.
+
+Alış fiyatının gerçek değere oranı (%100'ün altı ucuz, üstü pahalı):
+
+| Alış | Kötü | Orta | İyi |
+|---|---|---|---|
+| 5,3 mn | %151 | %62 | %39 |
+| 6,5 mn | %185 | %76 | %48 |
+| 9 mn | %256 | %106 | %66 |
+| 10 mn | %285 | %117 | %74 |
+
+Okuması:
+
+- Bilirkişinin 10 milyonu, orta senaryodaki gerçek değerin (8,5 milyon) üstünde. Bilirkişi değeri bekleme riskini tam yansıtmıyor; "yarı fiyatına alıyorum" hesabı bu yüzden yanıltıcı.
+- Orta senaryoda 6,5 milyon, gerçek değerin %76'sı: %24 iskonto. Bu pay belirsizliğin karşılığıdır.
+- Net m² üzerinden: 6,5 milyon teklifle cepten 7,3 milyon çıkar. Elinde kalacak net m² başına 26.600 / 18.300 / 14.600 TL ödemiş olursun (kötü / orta / iyi). O arsanın parselleme sonrası değeri 22.000 / 35.000 / 40.000 TL/m².
+
+Emsaller (hepsi ilan fiyatı ya da belediyenin tahmini bedeli; gerçekleşen satış bulunamadı):
 
 | Emsal | TL/m² | Not |
 |---|---|---|
@@ -81,13 +131,9 @@ Doğrudan emsal yok; hepsi ilan (istenen) fiyatı ya da belediyenin tahmini bede
 | Belediye satışı, Balatçık ticaret-turizm, 641 m² | 48.000 | Tahmini bedel |
 | Balatçık imarlı 120 m² ilanlar | 85.000–104.000 | Çok küçük parsel primi |
 
-Belediyenin 7 Temmuz 2026'daki 28 taşınmazlık satışına hiç teklif gelmedi; bu tahmini bedeller alıcı bulmayabiliyor.
+Belediyenin 7 Temmuz 2026'daki 28 taşınmazlık satışına hiç teklif gelmedi; bu tahmini bedeller alıcı bulmayabiliyor. Kendi hesabım (artık değer: dairelerin satış geliri − inşaat maliyeti − müteahhit kârı) orta varsayımla ruhsat alınabilir net arsa için ~40.000 TL/m² veriyor.
 
-Kendi hesabım (artık değer: dairelerin satış geliri − inşaat maliyeti − müteahhit kârı) orta varsayımla ruhsat alınabilir net arsa için ~40.000 TL/m² veriyor. Senaryolarda net arsa için 22.000 / 35.000 / 40.000 TL/m² kullandım.
-
-Önemli: 10 milyon TL'ye alırsan cepten 11,26 milyon çıkar. Net 400 m² kalırsa bu 28.000 TL/m² eder; hazır imarlı arsa fiyatına yaklaşırsın ama yıllarca beklersin.
-
-### 4. Rakiplerin: paydaşlar
+#### 4. Rakiplerin: paydaşlar
 
 Arsanın %76,68'i bir anonim şirketin, %11,66'sı bir limited şirketin, %11,66'sı bir gerçek kişinin. İki şirketin vekili aynı avukat. Adlarında turizm ve taşımacılık geçiyor; inşaatçı olduklarına dair kayıt bulunamadı.
 
@@ -106,7 +152,7 @@ Sonuçları:
 - Parselin gerçek imar durumunu senden iyi biliyorlar. Onların bıraktığı fiyata alıyorsan "neden bıraktılar" diye sor.
 - Davayı kimin açtığı niyeti gösterir; satış memurluğundan öğren. Hangisi olursa olsun artırma yarışına girme, tavanında dur.
 
-### 5. İhale kuralları ve cepten çıkacak para
+#### 5. İhale kuralları ve cepten çıkacak para
 
 Kurallar Aralık 2025 ve Temmuz 2026'da değişti (7571 ve 7589 sayılı Kanunlar); eski bilgilerle hareket etme. Aşağıdakiler kanunun güncel metninden kontrol edildi.
 
@@ -127,7 +173,7 @@ Alıcı bedelin üstüne %10 KDV, binde 5,69 damga vergisi ve binde 20 tapu harc
 | 9.000.000 | 1.131.210 | 10.131.210 | 20.262 |
 | 10.000.000 | 1.256.900 | 11.256.900 | 22.514 |
 
-### 6. Ne kadar kâr
+#### 6. Ne kadar kâr
 
 Arsayı alıp parselleme bitince satmak üzerine üç senaryo. Tutarlar bugünkü parayla; hesaba şunlar dahil (hepsi varsayım):
 
@@ -159,7 +205,7 @@ Okuması: kötü senaryoda açılış fiyatı bile zarar. Orta senaryoda 6,5 mil
 
 Piyasa rüzgârı arkada değil: Ekim 2026'da İzmir'de konut satışı yıllık %24,3 düştü; Türkiye genelinde konut fiyatı reel olarak %6,4 geriledi; İzmir'de fiyat yıllık %17,9 artarken inşaat maliyeti %30,8 arttı.
 
-### 7. Müteahhide verirsem kaç daire düşer
+#### 7. Müteahhide verirsem kaç daire düşer
 
 Bugün: sıfır. Ruhsat alınamadığı için kat karşılığı sözleşmesi (arsayı verip karşılığında daire almak) yapılamaz. Parselleme bittikten sonra:
 
@@ -182,7 +228,7 @@ Dikkat edilecekler:
 - Payın büyük bir parselde hisse olarak verilirse tek başına müteahhit seçemezsin; bütün paydaşların kabulü gerekir (Medeni Kanun m.692). Ortaklardan biri yeniden ortaklığın giderilmesi davası açıp taşınmazı satışa da götürebilir.
 - İnşaatı kendi paranla yaptırırsan: orta senaryoda ~900 m² inşaat × 32.000 TL ≈ 29 milyon TL (KDV hariç) ek sermaye, satış geliri ~56 milyon. Kâr daha yüksek, risk ve sermaye sende.
 
-### 8. Dükkân yaptırsam
+#### 8. Dükkân yaptırsam
 
 - Plan izin verirse zemin katta 120–200 m² dükkân alanı çıkar: 60 m²'lik 2–3 dükkân (taban oranı %30–40 varsayımı). Tamamı dükkân olan alçak bir bina, inşaat hakkının yarısından fazlasını kullanmaz.
 - Çanakkale Asfaltı cepheli dükkân emsali bulunamadı. Ahmet Efendi tarafında kiralar 250–457 TL/m²: 60 m² dükkân için ayda 15.000–27.000 TL. %6,5 getiri varsayımıyla bu, dükkân başına kabaca 2,8–5 milyon TL eder; m² değeri daireyi geçmiyor.
@@ -191,13 +237,13 @@ Dikkat edilecekler:
 
 Sonuç: dükkân bu dosyada kârı büyüten bir seçenek görünmüyor.
 
-### 9. Dosyadaki tutarsızlıklar
+#### 9. Dosyadaki tutarsızlıklar
 
 - Bilirkişi raporu metinde "m² birim fiyatı 25.000 TL" diyor, hesabı 20.000 TL ile yapıyor (25.000 olsaydı değer 12,5 milyon çıkardı). Bunun ihalenin feshi gerekçesi olup olamayacağı doğrulanamadı.
 - Evrak listesindeki kadastro yazısı bu dosyaya ait değil: Bornova Kavaklıdere'deki başka parsellerle ve bir iflas dosyasıyla ilgili. Bu parselin kadastro krokisi dosyada görünmüyor.
 - Rapor "sınırları belirsiz" diyor; zeminde sınır işareti yok.
 
-## Emin olunmayanlar ve doğrulama kapsamı
+### Emin olunmayanlar ve doğrulama kapsamı
 
 **Bilinmeyenler (karara etkisi büyükten küçüğe):**
 
@@ -220,7 +266,7 @@ Senaryo tablolarındaki kesinti oranları, süreler, iskonto, vergi oranı ve m�
 
 Bu rapor yatırım ya da hukuk danışmanlığı değildir; teklif vermeden önce dosyayı bir avukata ve mali müşavire göstermen yerinde olur.
 
-## Kaynaklar
+### Kaynaklar
 
 1. Tapu kadastro parsel servisi (alan, geometri): https://cbsapi.tkgm.gov.tr/megsiswebapi.v3/api/parsel/150926/22562/3
 2. İcra ve İflas Kanunu güncel metni (m.114, 115, 128/a, 130, 134): https://www.mevzuat.gov.tr/mevzuatmetin/1.3.2004.pdf
@@ -244,12 +290,12 @@ Bu rapor yatırım ya da hukuk danışmanlığı değildir; teklif vermeden önc
 
 Ham araştırma çıktıları, iddia defterleri ve eleştirmen notu: `ek/1_imar.md` – `ek/9_elestirmen.md`.
 
-## Devam notu
+### Devam notu
 
 - Bulgu: parsel 18. madde uygulaması bekliyor; yeri, net alanı ve süresi internetten doğrulanamadı. Karar Çiğli Belediyesi İmar Müdürlüğü'nün yanıtına bağlı.
 - Öneri: yanıt olumluysa tavan ~6,5 milyon TL (kesintisiz ve hızlıysa ~9 milyon); belirsizse girme. Teminat yasal son an 15.12.2026 23:30; 2. artırma 8–15.01.2027.
 - Paydaş şirketler (%88) güçlü rakip; ödeme 7 gün, ek süre yok; son 10 dakikada teklif süreyi 3 dakika uzatır.
 - Dosyalar: `RAPOR.md` (bu dosya), `ek/hesap.py` ve `ek/hesap_cikti.txt` (senaryo hesabı), `ek/1…9_*.md` (araştırma, doğrulama ve eleştirmen defterleri).
-- Sonraki adım: belediye ve satış memurluğu yanıtlarını `ek/hesap.py` içindeki SENARYOLAR satırlarına girip tavanı yeniden hesaplamak.
+- Gerçek değer (ihale bedeli cinsinden): kötü 3,5 / orta 8,5 / iyi 13,6 milyon; bilirkişi 10 milyon. Sonraki adım: belediye ve satış memurluğu yanıtlarını `ek/hesap.py` içindeki SENARYOLAR satırlarına girip değeri ve tavanı yeniden hesaplamak.
 
-Maliyet özeti: Seviye M · 9 alt ajan: 6 üretici (sonnet; 5 geniş + 1 dar takip), 2 doğrulayıcı (sonnet), 1 eleştirmen (opus) · 2 üretim dalgası + doğrulama + eleştirmen · alt ajan toplamı yaklaşık 1,0 milyon token · kontrol noktasını geçen: hukuk doğrulayıcısı (38 yerine 44 çağrı; büyük mevzuat dosyalarını parça parça okudu), diğerleri sınırın altında · aşılan sınır yok · dar takip görevi bir kez izin denetimine takıldı, daraltılarak yeniden başlatıldı.
+Maliyet özeti: Seviye M · 9 alt ajan: 6 üretici (sonnet; 5 geniş + 1 dar takip), 2 doğrulayıcı (sonnet), 1 eleştirmen (opus) · 2 üretim dalgası + doğrulama + eleştirmen · alt ajan toplamı yaklaşık 1,0 milyon token · kontrol noktasını geçen: hukuk doğrulayıcısı (38 yerine 44 çağrı; büyük mevzuat dosyalarını parça parça okudu), diğerleri sınırın altında · aşılan sınır yok · dar takip görevi bir kez izin denetimine takıldı, daraltılarak yeniden başlatıldı · ek tur (özet ve gerçek değer bölümü): Seviye S, alt ajan yok.
