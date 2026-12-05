@@ -52,9 +52,13 @@ def max_teklif(V, g, ay, hedef_fazla_oran, tadilat=None):
 
 if __name__ == '__main__':
     if len(sys.argv) > 1: P.update(json.loads(sys.argv[1]))
-    tekl = [3_250_000, 3_500_000, 3_750_000, 4_000_000, 4_250_000, 4_500_000, 4_750_000, 5_000_000]
-    SEN = {'kötü': (4_800_000, 0.00, 15, 500_000), 'orta': (5_300_000, 0.10, 9, None),
-           'iyi': (5_800_000, 0.15, 7, None)}
+    hesap.__defaults__ = (None, P)
+    tekl = [3_250_000, 3_500_000, 3_750_000, 4_000_000, 4_250_000, 4_500_000, 5_000_000]
+    # orta: doğalgaz bağlanmış değer 5,4 M, yıllık %12 nominal artış, 9 ay
+    # stres: 4,8 M, artış yok, 15 ay, tadilat 500 bin + hukuk gideri 75 bin
+    # fesih: orta varsayımlar, ama fesih davası istinaf/temyizle 12 ay uzar (toplam 21 ay)
+    SEN = {'stres': (4_800_000, 0.00, 15, 575_000), 'orta': (5_400_000, 0.12, 9, None),
+           'fesih': (5_400_000, 0.12, 21, None), 'iyi': (5_800_000, 0.15, 7, None)}
     print('Parametreler:', P)
     print('\n| Teklif | Senaryo | Satış | Toplam nakit | Vergi | Net kâr | Getiri | Mevduat getirisi | Mevduatın üstü |')
     print('|---|---|---|---|---|---|---|---|---|')
@@ -63,14 +67,17 @@ if __name__ == '__main__':
             r = hesap(B, V, g, ay, td)
             print(f"| {B/1e6:.2f} M | {ad} ({ay} ay) | {r['S']/1e6:.2f} M | {r['nakit']/1e6:.2f} M | {r['vergi']/1e3:.0f} b | "
                   f"{r['net_kar']/1e6:.2f} M | %{r['getiri']*100:.0f} | {r['mevduat']/1e6:.2f} M | {r['fazla']/1e6:+.2f} M |")
-    print('\nTavan teklifler (orta senaryo):')
-    for h in (0.0, 0.10, 0.15):
-        print(f"  mevduat + nakdin %{h*100:.0f}'i: {max_teklif(5_300_000, 0.10, 9, h)/1e6:.2f} M")
-    print('Kötü senaryoda nominal zarar etmeyen tavan:')
-    lo, hi = 3_000_000, 7_000_000
-    for _ in range(60):
-        mid = (lo + hi) / 2
-        if hesap(mid, 4_800_000, 0.0, 15, 500_000)['net_kar'] >= 0: lo = mid
-        else: hi = mid
-    print(f"  {round(lo,-4)/1e6:.2f} M")
-    print('İyi senaryoda mevduatla başa baş tavan:', max_teklif(5_800_000, 0.15, 7, 0.0)/1e6, 'M')
+    def tavan(f):
+        lo, hi = 3_000_000, 7_000_000
+        for _ in range(60):
+            mid = (lo + hi) / 2
+            if f(mid) >= 0: lo = mid
+            else: hi = mid
+        return round(lo, -4) / 1e6
+    o, fe, st, iy = SEN['orta'], SEN['fesih'], SEN['stres'], SEN['iyi']
+    print('\nTavanlar:')
+    print('  orta, mevduatla başa baş          :', tavan(lambda b: hesap(b, *o)['fazla']))
+    print('  orta, mevduat + nakdin %10u       :', tavan(lambda b: hesap(b, *o)['fazla'] - .10 * hesap(b, *o)['nakit']))
+    print('  beklenen (%75 orta + %25 fesih)   :', tavan(lambda b: .75 * hesap(b, *o)['fazla'] + .25 * hesap(b, *fe)['fazla']))
+    print('  stres, nominal zarar yok          :', tavan(lambda b: hesap(b, *st)['net_kar']))
+    print('  iyi, mevduatla başa baş           :', tavan(lambda b: hesap(b, *iy)['fazla']))

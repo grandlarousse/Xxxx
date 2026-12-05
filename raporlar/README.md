@@ -57,3 +57,15 @@ Klasör: `2026-11-10_arastirma_verimliligi/`
 
 - `RAPOR.md`: 23 oturumun kullanım analizi (maliyet, alt ajan sayısı, kota payı), ajan sayısı eşikleri, yapılacaklar ve depo dışı kullanım için kısa prompt.
 - Depo kökündeki `CLAUDE.md`: araştırma protokolü. Varsayılan dalda durduğunda her oturuma ve alt ajana kendiliğinden yüklenir.
+
+---
+
+# Karşıyaka Goncalar 3+1, ortaklığın giderilmesi 2. ihalesi (05.12.2026)
+
+Klasör: `2026-12-05_karsiyaka_ihale/`
+
+- `RAPOR.md`: Önce kısa yanıt ve adımlar, ardından ayrıntılar. İçerik: reel değer ve emsaller, kâr senaryoları, tavan teklif, riskler, masraf ve vergiler, hukuki süreç.
+- `hesap/senaryo.py`: Teklif × senaryo kâr tablosu ve tavan teklif hesabı. `sonuc_temel.txt` çıktısıdır.
+- `ek/`: Belgelerden çıkarılan başlangıç verisi, 6 üretici ajanın çıktısı (`r1_*`), 2 doğrulama dosyası (`v_*`).
+
+Yatırım tavsiyesi değildir.
