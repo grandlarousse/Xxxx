@@ -1,0 +1,38 @@
+araç: 40/40
+
+A1 | DOĞRU | 7/2-b'ye göre standart/standart dışı işlenmemiş maden ithalatı yalnızca aracı kuruluşlarca (TCMB hükümleri saklı). Not: 7/2-c DİR'de de standart işlenmemişi yalnızca aracı kuruluşa bağlıyor; B1 ile çelişiyor | ms.hmb.gov.tr 32 sayılı Karar PDF | "ithali yalnızca, Merkez Bankası ile kendi mevzuatlarındaki hükümler saklı kalmak kaydıyla kıymetli madenler aracı kuruluşları tarafından yapılır"
+A2 | DOĞRU | Teslim: 7/2-b (üç iş günü Borsa'ya); aracı kuruluşun DİR ithalatında teslim yok, 3 iş günü içinde yazılı bilgi (7/2-d) | aynı | "Borsa İstanbul A.Ş'ye teslim şartı bulunmayıp, üç iş günü içinde ... Borsaya yazılı olarak bilgi verilmesi zorunludur"
+A3 | DOĞRU | Ziynet eşyası, 15.000 USD, ticari amaç yok (7/5); külçe değil, eşya | aynı | "değeri 15.000 ABD dolarını aşmayan ve ticari amaç taşımayan ziynet eşyası"
+A4 | DOĞRU | İşlenmiş maden, taş, eşya ithali Dış Ticaret Rejimi esaslarında serbest (7/3) | aynı | "Dış Ticaret Rejimi esasları dâhilinde Türkiye'ye ithali serbesttir"
+A5 | DOĞRU | 7/7-c yalnızca yetki; kullanıldığına dair düzenleme bulunamadı. 5 kg hakkı 3.3.2020'de geldi, Şubat 2021'de kalktı | resmi: ms.hmb.gov.tr 32 sayılı Karar; haber: haberturk.com/ithal-altin-icin-ayar-raporu-ibraz-zorunlulugu-getirildi-2980882-ekonomi | "yolcu beraberinde yurda getirilmesi uygulamasına da son verildi" (21.02.2021); Karar: "İhtiyaç duyulması halinde ... düzenleme yapmaya"
+B1 | DÜZELTİLDİ | Üye olmayan Türkiye'de yerleşik kişi yalnızca DİR'de, işlem başına en çok 40 kg altın ithal edebilir; DİR toplam tavanı 11.000 kg/ay (13.10.2025–01.01.2027). Karar 7/2-c ile çelişki çözülmedi | borsaistanbul.com/files/KiymetliMadenIthalatTablosu.pdf | "her bir ithalat işleminde 40 kilogramı aşmamak üzere standart işlenmemiş altın"
+C1 | DOĞRU | 07.08.2023'ten beri aylık kota | borsaistanbul.com/files/duyuru-42589-TR.pdf | "07.08.2023 tarihinden itibaren ... aylık kota uygulanmaya başlanmıştır"
+C2 | DOĞRU | Aracı kuruluş kotaları değişti (rakam açıklanmadı, Borsa'ya sorulacak); DİR, sermayeye ekleme, bankaların yurt dışı altını kota dışı | aynı | "kota uygulamasından istisna tutulacaktır"
+C3 | DOĞRU | Yalnızca 7113.19.00.00.11/.12 ihracatına karşılık, standart işlenmemiş altın; 71. fasıl diğer ihracat hariç | aynı | "azami 25 kilogram ... 50 kilogram ile sınırlı"
+C4 | DÜZELTİLDİ | 295 kg rezerv, üyeliği 31.12.2025 sonrası olan aracı kuruluşlar için, üye başına en çok 25 kg (2024'teki rezerv 500 kg'dı) | aynı + islenmemis-altin-ithalat-kotasi-hakkinda.pdf (28.03.2024) | "295 kilogram altın, üye başına 25 kilogram"
+D1 | DOĞRU | 12 ton; %25/%38/%33/%4 doğru. Ziraat-Vakıf Katılım adı bu sayfada görülmedi; 2024 dağılımı Ocak 2026'da değişmiş olabilir | sozcu.com.tr/...p44408 (6.5.2024) | "aylık sınırı 12 ton"; "%38 kuyum işletmeleri"
+E1 | DOĞRU | Kota 16.11.2026'da hâlâ sürüyor; kaldırıldığına dair haber bulunmadı. Aralık 2026 doğrulanamadı | ekonomigazetesi.com/.../altin-kotasi-taki-pazarini-kuruttu-92246 | "kota uygulaması, 7 Ağustos 2023'te başlatıldı"; Ekim ithalatı -%78,6, 2,87 ton
+F1 | DOĞRU | A 10 milyon, B 5 milyon, şube 3 milyon TL | ms.hmb.gov.tr Ek-1 Rehber PDF (s.15) | "A Grubu 10 milyon TL; B Grubu 5 milyon TL"
+F2 | DOĞRU | Rakamlar doğru (A 16.255.598,13–32.511.196,26; B 13.546.331,78–29.801.929,91; şube 7,2–18,1 milyon). Başvuru/kuruluş izni ücreti, yıllık yenilenen değil; her takvim yılı yeniden değerleme oranıyla artırılır. "Tek seferlik" sözcüğü rehberde geçmiyor | aynı | "kuruluş izni ücretleri ... yeniden değerleme oranında artırılmak suretiyle uygulanmaktadır"
+F3 | DÜZELTİLDİ | B: 1 kg altı 24 ayar bar/gram + yalnızca Darphane basılı ziynet/sikke; A: ayrıca 1 kg ve üstü külçe alım satımı; ithalat için aracı kuruluş izni + Borsa üyeliği şart | aynı | "1 kilogramın altındaki bar şeklinde standart işlenmemiş altınların"; "Borsaya üye olmak kaydıyla"
+G1 | DOĞRU | Aracı kurum kuruluşu (m.4/1): AŞ, ödenmiş sermaye en az 8 milyon TL, %50 sermayeli kurucuların ya da genel müdürün 5 yıl tecrübesi. Borsa üyeliği (ayrı fıkra, 3. fıkra): 8 milyon TL, başvuruda 5 yıl faaliyet + aynı tecrübe | borsaistanbul.com ... yonetmelik.pdf | "ödenmiş sermayelerinin 8 milyon TL'den az olmaması"; "en az beş yıl süreyle kıymetli maden üretimi veya ticareti konusunda faaliyet"
+H1 | DOĞRU | 520.000 giriş (ilk üyelikte), KMP faaliyet 2.100.000 (piyasaya ilk girişte), yıllık 75.000 (2026). Altın payı 1 bps yalnızca farklı üyeler arası; aynı üye alıcı-satıcı 4 bps; saklama 1 bps. 1 bps = 10 binde 1 | borsaistanbul.com/files/borsa-istanbul-ucretlendirme-tablosu.pdf | "Giriş Aidatı 520.000 TL"; "Altın 1 bps"
+I1 | DOĞRU | m.5/1 yetki belgesi; asgari sermaye hükmü yok; m.6/1-ç ustalık/mesleki yeterlilik belgeli tam zamanlı çalışan. 2021 metni; sonraki değişiklikler kontrol edilmedi | alomaliye.com/2021/04/14/kuyum-ticareti-hakkinda-yonetmelik | "Kuyum ticareti, yalnızca yetki belgesine sahip kuyum işletmeleri tarafından yapılır"
+J1 | DÜZELTİLDİ | 1 yıl şartı doğru. Aylık sınır: son 12 ay ihracat ağırlığının %10'u ve bir aylık kapasite üretimini aşamaz. %5: ilk başvuru/ihracatsız firma için (ilk 1+5 ay %5, sonra 6 ay %10). Sayfa kısmi | lexpera.com.tr 2023/16 | "Asgari bir yıldır kuyumculuk ve/veya mücevherat sektöründe faaliyet"
+K1 | DOĞRU | Tebliğ 2025-32/76, RG 32951 (9.7.2025), yürürlük 10.7.2025, 31.12.2026'ya kadar | resmigazete.gov.tr/eskiler/2025/07/20250709-13.htm | "işlenmiş altının ithalatı yalnızca mal mukabili, vadeli akreditifli ve kabul kredili"
+L1 | DÜZELTİLDİ | Karar 7480 ekinde yalnızca 7113.19.00.00.11/.12, 7113.20, 7114.19.00.00.11, 7114.20, 7115.90.00.00.21 var; 7108 yok. 10804 ekini görmedim, Bakanlık "aynen devam" diyor | alomaliye.com/2023/08/08/...7480; cnbce.com (Bakanlık GTİP saymıyor) | "AB ve Serbest Ticaret Anlaşması imzalanan ülkeler harici menşeli"
+L2 | DOĞRULANAMADI | BAE muafiyeti, 7113 genel GV oranı, BAE ithalat artışı: kaynak yok. Temmuz 2025 gerekçesi BAE değil, KKDF/gelir | ekonomigazetesi.com/ekonomi/islenmis-altin-ithalatinda-pesin-odeme-yontemi-kaldirildi-53768 | "peşin ithalatta KKDF kesintisi var"
+M1 | DÜZELTİLDİ | m.3/1: 1–5 yıl + 10.000 güne kadar (doğru); m.3/2: 2–5 yıl (1 değil) + 10.000 güne kadar; m.3/5: 1–3 yıl + 5.000 güne kadar, metinde "ticari amaç" ibaresi yok. Güncelliği mevzuat.gov.tr'den teyit edilmedi | alomaliye.com/2007/03/31/...5607 | "bir yıldan beş yıla kadar hapis ve on bin güne kadar"; "iki yıldan beş yıla kadar"
+
+## Kritik satırların yanıtı
+A5: Yolcu beraberi külçe için bugün geçerli bir düzenleme bulunamadı; 7/7-c yalnızca Bakanlığa yetki veriyor. 5 kg hakkı 3.3.2020'de başladı, 21.02.2021'de sona erdi (Habertürk). Hukukçular Evi "yetki kullanılmamıştır" diyor (ikincil kaynak).
+E1: Kota 16.11.2026 tarihli haberde sürüyor (12 ton/ay, Ekim ithalatı 2,87 ton). Kaldırma ya da gevşetme haberi bulunamadı; 5 Aralık itibarıyla resmî teyit yok. Güncel kota Borsa'dan öğrenilir.
+L1: %20 yük AB/STA dışı menşeli 7113.19, 7113.20, 7114.19/.20, 7115.90 için. 7108 (standart külçe dahil) 7480 ekinde yok; CNBC-e'deki 7108 listesi sosyal medya iddiası. 10804 eki görülmedi.
+L2: Doğrulanamadı. BAE'ye özel tarife Karar 7543 (RG 31.08.2023, yürürlük 01.09.2023) ile geldi ama 7113 tablosu okunamadı. Muafiyet ve temel GV oranı için gümrük müşaviri ya da Ticaret Bakanlığı tarife cetveli gerekir.
+
+## Açık kalanlar
+1. Karar 7/2-c (DİR'de yalnızca aracı kuruluş) ile Borsa tablosu (üye olmayan 40 kg) çelişiyor.
+2. 10804 sayılı Karar eki ve BAE CEPA tarifesi okunmadı.
+3. Aralık 2026 kota durumu ve aracı kuruluş kota rakamları.
+4. 5607 güncel metni, Kuyum Ticareti Yönetmeliği değişiklikleri, 2023/16 Genelge'nin tamamı.
+5. K1 tebliğin 31.12.2026 sonrası uzatılıp uzatılmayacağı.
