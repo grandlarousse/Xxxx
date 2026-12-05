@@ -187,6 +187,32 @@ def bolum9():
             f"{ad} {tl(tum(b)/net)} / {tl(arsa_f)}" for ad, (d, net, arsa_f) in degerler.items()))
 
 
+def bolum10():
+    print("\n== 10) Uzun ufuk (20 yıl): daha düşük reel iskonto, 5 yıl sonrası satışta vergi yok ==")
+    print("   Arsa en erken 5. yılda (vergisiz) satılır varsayımı; tutarlar milyon TL, ihale bedeli cinsinden.")
+    print(f"{'Senaryo':<6} {'iskonto':>7} {'başa baş':>9} {'tavan(%20)':>10} {'5,3 mn kâr':>11} {'6,5 mn kâr':>11} {'8,0 mn kâr':>11}")
+    for ad, dop, daire_f, ins_f, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        for r in (0.08, 0.05, 0.03, 0.0):
+            T = max(yil, 5)
+            pv = net * arsa_f * (1 - CIKIS_MASRAF) / (1 + r) ** T
+            print(f"{ad:<6} {r:>7.0%} {pv/CARPAN/1e6:>9.1f} {pv/1.2/CARPAN/1e6:>10.1f} "
+                  f"{(pv-tum(5_300_000))/1e6:>+11.1f} {(pv-tum(6_500_000))/1e6:>+11.1f} {(pv-tum(8_000_000))/1e6:>+11.1f}")
+    print("\n   Kat karşılığıyla daireye çevirip tutma: teslimdeki daire değerinin bugünkü karşılığı (milyon TL)")
+    for ad, dop, daire_f, ins_f, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        ems = net * EMSAL
+        sat = ems * SATILABILIR
+        pay = 1 - MUT_KAR - (ems * INSAAT * ins_f) / (sat * daire_f)
+        deger = sat * pay * daire_f
+        t = yil + INSAAT_SURE
+        print(f"   {ad:<5} {sat*pay:>4.0f} m2 daire, {t:.1f} yıl sonra, değeri {deger/1e6:.1f}; "
+              + "; ".join(f"%{int(r*100)} ile {deger/(1+r)**t/1e6:.1f} (başa baş teklif {deger/(1+r)**t/CARPAN/1e6:.1f})" for r in (0.05, 0.03)))
+    print("\n   Aynı parayla bugün hazır daire almak (karşılaştırma): cepten 7,3 mn ile 70-85 bin TL/m2'den "
+          f"{7_316_985/85_000:.0f}-{7_316_985/70_000:.0f} m2 daire")
+    print(f"   En kötü alt durum (hisseli küçük pay, 275 m2 x 11.250 TL/m2): {tl(275*11_250)} TL")
+
+
 if __name__ == "__main__":
     bolum1()
     bolum2()
@@ -197,3 +223,4 @@ if __name__ == "__main__":
     bolum7()
     bolum8()
     bolum9()
+    bolum10()

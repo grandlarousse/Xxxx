@@ -88,3 +88,27 @@ Alış (ihale bedeli)       Kötü      Orta       İyi
    Net m2 başına cepten çıkan ve o arsanın parselleme sonrası m2 değeri:
    teklif 5.300.000 (cepten 5.966.157): Kötü 21.695 / 22.000; Orta 14.915 / 35.000; İyi 11.932 / 40.000
    teklif 6.500.000 (cepten 7.316.985): Kötü 26.607 / 22.000; Orta 18.292 / 35.000; İyi 14.634 / 40.000
+
+== 10) Uzun ufuk (20 yıl): daha düşük reel iskonto, 5 yıl sonrası satışta vergi yok ==
+   Arsa en erken 5. yılda (vergisiz) satılır varsayımı; tutarlar milyon TL, ihale bedeli cinsinden.
+Senaryo iskonto  başa baş tavan(%20)  5,3 mn kâr  6,5 mn kâr  8,0 mn kâr
+Kötü        8%       3.5        2.9        -2.0        -3.4        -5.1
+Kötü        5%       4.0        3.4        -1.4        -2.8        -4.5
+Kötü        3%       4.5        3.7        -1.0        -2.3        -4.0
+Kötü        0%       5.2        4.3        -0.2        -1.5        -3.2
+Orta        8%       8.1        6.8        +3.2        +1.8        +0.1
+Orta        5%       9.4        7.8        +4.6        +3.2        +1.5
+Orta        3%      10.3        8.6        +5.6        +4.3        +2.6
+Orta        0%      11.9        9.9        +7.5        +6.1        +4.4
+İyi         8%      11.6        9.7        +7.1        +5.8        +4.1
+İyi         5%      13.4       11.1        +9.1        +7.7        +6.0
+İyi         3%      14.7       12.3       +10.6        +9.2        +7.6
+İyi         0%      17.1       14.2       +13.2       +11.9       +10.2
+
+   Kat karşılığıyla daireye çevirip tutma: teslimdeki daire değerinin bugünkü karşılığı (milyon TL)
+   Kötü    83 m2 daire, 7.5 yıl sonra, değeri 6.2; %5 ile 4.3 (başa baş teklif 3.8); %3 ile 5.0 (başa baş teklif 4.4)
+   Orta   189 m2 daire, 5.5 yıl sonra, değeri 16.1; %5 ile 12.3 (başa baş teklif 10.9); %3 ile 13.7 (başa baş teklif 12.1)
+   İyi    285 m2 daire, 4.5 yıl sonra, değeri 25.7; %5 ile 20.6 (başa baş teklif 18.3); %3 ile 22.5 (başa baş teklif 19.9)
+
+   Aynı parayla bugün hazır daire almak (karşılaştırma): cepten 7,3 mn ile 70-85 bin TL/m2'den 86-105 m2 daire
+   En kötü alt durum (hisseli küçük pay, 275 m2 x 11.250 TL/m2): 3.093.750 TL
