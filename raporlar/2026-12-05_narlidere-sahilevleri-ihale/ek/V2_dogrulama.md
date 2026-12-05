@@ -1,0 +1,20 @@
+# V2 doğrulama (grup 2, 15 satır) - 05.12.2026
+| No | Sonuç | Düzeltme / not | Kanıt |
+|---|---|---|---|
+| 1 | doğru | Kaynak arsa/arazi teslimini %10 veriyor, II sayılı listeye bağlamıyor; II/36 bağı muhasebenews 2024 yazısında var. 10.07.2023 değişikliği (7346 sayılı karar, %8->%10, %18->%20) kaynakta var. | "Arsa ve arazi teslimleri" "%10"; https://maliajanda.com/blog/kdv-oranlari-2026 ; https://www.muhasebenews.com/?p=156153 ("II Sayılı Liste'nin 36'ncı maddesi") |
+| 2 | doğru | Yok (harcın icra ihalesine uygulanışı bu kaynakta ele alınmıyor). | "binde 20 oranında alıcı ve satıcıdan ayrı ayrı alınıyor"; "harç, emlak vergisi değeri üzerinden hesaplanıyor" - alomaliye 2026/07/09 |
+| 3 | doğru | Yok. | "yıllık nominal artış %22,3 ... reel değişim %5,7 düşüş"; "İzmir'de %21" (tablo %21,0) - alomaliye 2026/10/16 |
+| 4 | doğrulanamadı | GİB sayfası JS ile yükleniyor, içerik alınamadı. Bağımsız arama: müzayede/izale-i şuyu satışları KDV'ye tabidir (KDVK 1/3-d, KDV GUT); Danıştay VDDK 2025/21 istisnayı yalnız kurumlar için (7456 öncesi 17/4-r) kabul etti, gerçek kişiler kapsam dışı. Satıcı mükellef değilse KDV doğumu tartışmalı (Danıştay 4. D. E.2012/4859: satış müdürlüğü mükellef sayılmaz). | https://alomaliye.com/2026/02/12/danistay-vergi-dava-dairesi-karariyla-tasinmaz-satislarinda-kdv-istisnasi-hakkinda-onemli-duzenleme ("müzayede mahallerinde yapılan satışları da kapsamaktadır"); gib.gov.tr/node/99262/pdf açılmadı |
+| 5 | doğru | Yok. | "İhale kararları" "Binde 5,69"; "1 Ocak 2026 itibarıyla ... üst sınırı: 29.115.961,10 TL" - hesapkurdu |
+| 6 | kısmen doğru | Alıntı gerçek ama kaynak 03.07.2019 tarihli, 27.03.2019 tarihli bir özelge; arsa değerinin yapı değerinin 6 katı olduğu somut olaya dair, genel "icra satışı" kuralı değil. Güncel kaynak arsa teslimini %10 veriyor (II/36). Çelişki güncel oranla çözülür; icra satışına özgü güncel resmî metin görülmedi. | "Arsa niteliğindeki gayrimenkulün, satış tarihine bakılmaksızın genel oranda (% 18)" - muhasebenews p=62686 |
+| 7 | doğru | Ek: kısıtlama kalkınca vergi, izleyen bütçe yılından itibaren tam değer üzerinden. | "kısıtlamanın devam ettiği sürece 1/10 oranında tahsil olunur" (md 30) - qsl.net (gayriresmî metin kopyası; mevzuat.gov.tr ile teyit edilmedi) |
+| 8 | doğru | Kaynak 2016 tarihli bir avukat blogu; kurul izni müdahaleler için aranıyor, satışın kendisi için değil; yazar satış için "evet" diyor. | "ancak koruma bölge kurulundan izin alınması durumunda mümkün oluyor"; "İkisinin de cevabı 'evet' dir." - dgtanhukuk |
+| 9 | doğru | Yok (İİK 134). Süre bazı hâllerde sebebin öğrenilmesinden başlar. | "İhalenin feshi davası, yedi gün içerisine istenebilir"; "ihale tarihinden itibaren 1 yıl geçtikten sonra ihalenin feshi istenemez" - kadimhukuk |
+| 10 | doğru | Ek: toplam uzatma en çok 1 saat (Adalet Bakanlığı kısaltabilir/kaldırabilir). Değişiklik 14. md. 6. fıkra. | "son on dakikası içinde yeni bir teklifin verilmesi hâlinde açık artırma üç dakika uzatılır" - alomaliye 2025/04/24 |
+| 11 | kısmen doğru | Alıntı kaynakta var ama kaynak genel "icralık arsa alınır mı" rehberi; icra ihalesinde hacizlerin satışla akıbeti ve izale-i şuyuda mirasçı hacizleri doğrulanmadı. İhale alıcısı için "haciz devam eder" sonucu güvenilir kabul edilmemeli; tapu/icra dosyası ve avukatla teyit gerek. | "haciz sırf satıldığı için kalkmamaktadır ve yeni sahibi ile birlikte devam etmektedir" - emlakjet (kaynak ayrıca alıcıya 7-10 gün ödeme süresi diyor) |
+| 12 | doğru | Lexpera sayfası 08.03.2022 (RG 31772) özgün metin; sonraki değişiklikler sayfada yok, teyit edilmedi. | "önceki gün saat 23.30'a kadar" (md 13/1) |
+| 13 | doğru | Nüans: başkası daha yüksek teklif verirse çekebilir/teminat çözülür. Md 14/5. | "teklifini çekemez ve teminatını alamaz" |
+| 14 | doğru | Teminat önce satış masraflarına, kalan alacaklılara. Md 15/3. | "alınan teminat iade edilmez" |
+| 15 | doğru | Fesih istenmiş olsa da 7 gün içinde ödenir (md 20/1). | "artırma sonuç tutanağının ilanından itibaren yedi gün içinde" |
+
+Genel: Satır 12-15 lexpera özgün metne dayanıyor; konsolide metin (mevzuat.gov.tr) açılmadı, 2025 değişikliği md 14/6'yı ekledi, md 13/15/20 değişimi görülmedi.
