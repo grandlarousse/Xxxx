@@ -137,7 +137,7 @@ Döviz bürosu alış ile satış arasındaki farktan kazanır. Bu fark çok dar
 
 Sabit giderlere kira, eğitimli personel, uyum görevlisi ve A grubu için deneyimli genel müdür dahil. İşlem hacmi, alınan ve satılan dövizin toplamı.
 
-Günde 10 milyon TL, Ağustos 2026 kuruyla yaklaşık 200 bin dolar eder (hesap bizim) ve bir mahalle bürosu için çok büyük bir hacim. Büro sayısı da azalıyor: 2020'de 851'di [6]. 2021'de sermaye şartı beş katına çıkınca 852 büro kepenk kapatarak protesto etti [23]. Büroların kârlılığına dair veri bulamadık. Sonuç: A ve B grubu, zaten büyük döviz hacmi olan biri için anlamlı; altın satmak isteyen yeni biri için değil.
+Günde 10 milyon TL, Ağustos 2026 kuruyla yaklaşık 215 bin dolar eder (hesap bizim) ve bir mahalle bürosu için çok büyük bir hacim. Büro sayısı da azalıyor: 2020'de 851'di [6]. 2021'de sermaye şartı beş katına çıkınca 852 büro kepenk kapatarak protesto etti [23]. Büroların kârlılığına dair veri bulamadık. Sonuç: A ve B grubu, zaten büyük döviz hacmi olan biri için anlamlı; altın satmak isteyen yeni biri için değil.
 
 ### 6. 2026'da piyasa
 
