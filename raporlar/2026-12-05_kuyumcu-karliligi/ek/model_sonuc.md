@@ -1,66 +1,77 @@
 # Model çıktısı
 
-Gram altın 6.024 TL · tezgâhtar işveren maliyeti 53.000 TL · usta 67.000 TL
+Gram altın 6.024 TL · usta işveren maliyeti 67.000 TL · tezgâhtar 53.000 TL · Bağ-Kur 11.808 TL · kart komisyonu cironun %0,6'i
 
-Harman brüt marj: zayıf talep (2026 gibi) %3.7; normal %5.6; takı ağırlıklı %9.1
+KDV ve kart komisyonu sonrası net marj: zayıf talep (2026 gibi) %2,5; normal %4,1; takı ağırlıklı %7,0
 
 
 ## Küçük mahalle kuyumcusu (25–30 m², sen + 1 belgeli usta)
 
-Aylık sabit gider 142.000 TL · stok 3 kg = 18.1 milyon TL · kurulum 2.2 milyon TL · toplam 20.3 milyon TL
+Aylık sabit gider 153.808 TL (Bağ-Kur dahil) · stok 3 kg = 18,1 milyon TL · kurulum 2,2 milyon TL · toplam 20,3 milyon TL
 
 
-**Başa baş satış** (giderleri tam karşılayan satış)
+**Başa baş satış**
 
 | Ürün karışımı | Aylık satış (TL) | Aylık gram | Günlük gram |
 |---|---|---|---|
-| zayıf talep (2026 gibi) (%3.7) | 3.9 milyon | 641 | 25 |
-| normal (%5.6) | 2.5 milyon | 421 | 16 |
-| takı ağırlıklı (%9.1) | 1.6 milyon | 260 | 10 |
+| zayıf talep (2026 gibi) (%2,5) | 6,2 milyon | 1.037 | 40 |
+| normal (%4,1) | 3,8 milyon | 628 | 24 |
+| takı ağırlıklı (%7,0) | 2,2 milyon | 367 | 14 |
 
-**Kâr** (vergi öncesi aylık / vergi sonrası yıllık, şahıs işletmesi; zayıf ve normal karışım)
+**Kâr** (aylık vergi öncesi; yıllık vergi sonrası; ek getiri = senin emeğin [ayda 46 bin TL net] düşüldükten sonra, altını elinde tutmanın üstüne)
 
-| Aylık satış | Ciro (TL) | Zayıf: aylık | Zayıf: yıllık net | Normal: aylık | Normal: yıllık net | Normal: yatırıma yıllık getiri |
+| Aylık satış | Zayıf: aylık | Zayıf: yıllık net | Normal: aylık | Normal: yıllık net | Normal: ek getiri | Altın %20 artarsa ek stok vergisi (normal) |
 |---|---|---|---|---|---|---|
-| 500 g | 3.0 milyon | -31 bin | -0.38 milyon | 27 bin | 0.27 milyon | %1.3 |
-| 1.000 g | 6.0 milyon | 79 bin | 0.73 milyon | 195 bin | 1.64 milyon | %8.1 |
-| 2.000 g | 12.0 milyon | 301 bin | 2.46 milyon | 533 bin | 4.22 milyon | %20.8 |
-| 3.000 g | 18.1 milyon | 522 bin | 4.14 milyon | 870 bin | 6.65 milyon | %32.8 |
+| 500 g | -80 bin | -0,96 milyon | -31 bin | -0,38 milyon | %-4,6 | 1,02 milyon |
+| 1.000 g | -5 bin | -0,07 milyon | 91 bin | 0,83 milyon | %1,4 | 1,27 milyon |
+| 1.500 g | 69 bin | 0,64 milyon | 214 bin | 1,78 milyon | %6,1 | 1,31 milyon |
+| 2.000 g | 143 bin | 1,23 milyon | 336 bin | 2,74 milyon | %10,8 | 1,38 milyon |
+| 3.000 g | 291 bin | 2,39 milyon | 581 bin | 4,57 milyon | %19,8 | 1,45 milyon |
+
+Stok riski: 3 kg stok, gram 7.816'dan 6.403 TL'ye inince TL değeri 4,2 milyon TL düştü.
+Stok vergisi: altın TL olarak %20 artarsa stokta 3,6 milyon TL kâğıt üstü kazanç oluşur; stok döndükçe vergilenir, enflasyon düzeltmesi 2025–2027'de yok (KPMG).
 
 ## Orta cadde kuyumcusu (40–60 m², sen + 2 tezgâhtar + 1 usta)
 
-Aylık sabit gider 333.000 TL · stok 6 kg = 36.1 milyon TL · kurulum 3.5 milyon TL · toplam 39.6 milyon TL
+Aylık sabit gider 344.808 TL (Bağ-Kur dahil) · stok 6 kg = 36,1 milyon TL · kurulum 3,5 milyon TL · toplam 39,6 milyon TL
 
 
-**Başa baş satış** (giderleri tam karşılayan satış)
+**Başa baş satış**
 
 | Ürün karışımı | Aylık satış (TL) | Aylık gram | Günlük gram |
 |---|---|---|---|
-| zayıf talep (2026 gibi) (%3.7) | 9.1 milyon | 1.504 | 58 |
-| normal (%5.6) | 5.9 milyon | 987 | 38 |
-| takı ağırlıklı (%9.1) | 3.7 milyon | 609 | 23 |
+| zayıf talep (2026 gibi) (%2,5) | 14,0 milyon | 2.324 | 89 |
+| normal (%4,1) | 8,5 milyon | 1.408 | 54 |
+| takı ağırlıklı (%7,0) | 5,0 milyon | 822 | 32 |
 
-**Kâr** (vergi öncesi aylık / vergi sonrası yıllık, şahıs işletmesi; zayıf ve normal karışım)
+**Kâr** (aylık vergi öncesi; yıllık vergi sonrası; ek getiri = senin emeğin [ayda 46 bin TL net] düşüldükten sonra, altını elinde tutmanın üstüne)
 
-| Aylık satış | Ciro (TL) | Zayıf: aylık | Zayıf: yıllık net | Normal: aylık | Normal: yıllık net | Normal: yatırıma yıllık getiri |
+| Aylık satış | Zayıf: aylık | Zayıf: yıllık net | Normal: aylık | Normal: yıllık net | Normal: ek getiri | Altın %20 artarsa ek stok vergisi (normal) |
 |---|---|---|---|---|---|---|
-| 500 g | 3.0 milyon | -222 bin | -2.67 milyon | -164 bin | -1.97 milyon | %-5.0 |
-| 1.000 g | 6.0 milyon | -112 bin | -1.34 milyon | 4 bin | 0.04 milyon | %0.1 |
-| 2.000 g | 12.0 milyon | 110 bin | 0.97 milyon | 342 bin | 2.78 milyon | %7.0 |
-| 3.000 g | 18.1 milyon | 331 bin | 2.70 milyon | 679 bin | 5.27 milyon | %13.3 |
+| 500 g | -271 bin | -3,25 milyon | -222 bin | -2,67 milyon | %-8,1 | 1,48 milyon |
+| 1.000 g | -196 bin | -2,36 milyon | -100 bin | -1,20 milyon | %-4,4 | 2,03 milyon |
+| 1.500 g | -122 bin | -1,47 milyon | 23 bin | 0,23 milyon | %-0,8 | 2,57 milyon |
+| 2.000 g | -48 bin | -0,58 milyon | 145 bin | 1,25 milyon | %1,8 | 2,71 milyon |
+| 3.000 g | 100 bin | 0,90 milyon | 390 bin | 3,16 milyon | %6,6 | 2,86 milyon |
 
-Stok riski: 3 kg stok, gram 7.816'dan 6.403 TL'ye inince TL değeri 4.2 milyon TL düştü (altın cinsinden kayıp yok).
-
-Stok riski: 6 kg stok, gram 7.816'dan 6.403 TL'ye inince TL değeri 8.5 milyon TL düştü (altın cinsinden kayıp yok).
+Stok riski: 6 kg stok, gram 7.816'dan 6.403 TL'ye inince TL değeri 8,5 milyon TL düştü.
+Stok vergisi: altın TL olarak %20 artarsa stokta 7,2 milyon TL kâğıt üstü kazanç oluşur; stok döndükçe vergilenir, enflasyon düzeltmesi 2025–2027'de yok (KPMG).
 
 
 ## Yetkili müessese (döviz bürosu)
 
-Kambiyo satışlarında BSMV binde 2, mükellef müessese (V3). Müşteriye yansıtılmazsa hacmin binde 1'i kadar ek maliyet: Kapalıçarşı makasında (hacmin on binde 1–7'si brüt kâr) bu tek başına kârı siler.
+Hacim = alınan + satılan döviz. Brüt kâr = hacim × makas ÷ 2 (alım ve satım dengeli varsayımı). BSMV yansıtılmazsa hacmin binde 1'i (satış tarafının binde 2'si) gider. İzin ücreti %10 reel faizle 10 yıllık eşit taksit (VARSAYIM). Sabit giderler VARSAYIM.
 
-İşlem hacmi = müşteriden alınan + müşteriye satılan döviz toplamı. Brüt kâr = hacim × makas ÷ 2. İzin ücreti 10 yıla bölündü (VARSAYIM). Kambiyo vergisi dahil değil.
+| Grup | Açılış | Aylık sabit | İzin taksiti | Başa baş: mahalle, BSMV yansıtılır | mahalle, yansıtılmaz | Kapalıçarşı, yansıtılır | Kapalıçarşı, yansıtılmaz |
+|---|---|---|---|---|---|---|---|
+| B grubu | 18,5–34,8 milyon | 276 bin | 281 bin | 331 milyon/ay | 814 milyon/ay | 825 milyon/ay | hiç |
+| A grubu | 26,3–42,5 milyon | 489 bin | 316 bin | 478 milyon/ay | 1.177 milyon/ay | 1.193 milyon/ay | hiç |
 
-| Grup | Açılış: izin ücreti + sermaye | Aylık sabit gider | İzin ücreti payı (aylık) | Başa baş aylık hacim: mahalle bürosu %0,34 | Kapalıçarşı %0,14 (sabah) | Kapalıçarşı %0,02 (öğleden sonra) |
-|---|---|---|---|---|---|---|
-| B grubu | 18.5–34.8 milyon TL | 276 bin TL | 181 bin TL | 271 milyon TL (günde 10.4 milyon) | 676 milyon TL (günde 26.0 milyon) | 4.390 milyon TL (günde 168.8 milyon) |
-| A grubu | 26.3–42.5 milyon TL | 489 bin TL | 203 bin TL | 411 milyon TL (günde 15.8 milyon) | 1.025 milyon TL (günde 39.4 milyon) | 6.655 milyon TL (günde 256.0 milyon) |
+**B grubu aylık kâr** (mahalle makası, BSMV müşteriye yansıtılır, kurumlar vergisi öncesi)
+
+| Aylık işlem hacmi | Günlük | Aylık kâr |
+|---|---|---|
+| 100 milyon TL | 3,8 milyon TL | -389 bin TL |
+| 300 milyon TL | 11,5 milyon TL | -52 bin TL |
+| 500 milyon TL | 19,2 milyon TL | 285 bin TL |
+| 1.000 milyon TL | 38,5 milyon TL | 1.127 bin TL |
