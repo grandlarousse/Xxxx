@@ -1,0 +1,57 @@
+araç: 30/35
+
+# Hukuk alt ajanı: ortaklığın giderilmesi e-satışı, paydaş olmayan alıcı
+
+Temel bulgu: İİK'nın güncel metni (mevzuat.gov.tr PDF, 16/7/2026 tarihli 7589 sayılı Kanun dahil) bu oturumda okundu. Aşağıdaki madde numaraları o metne dayanır. Bu satış 31/7/2026 sonrası ilan edildiği için 7589 ile gelen yeni kurallar uygulanır (geçiş: önceden ilan edilen satışlarda eski hüküm; kaynak ikincil).
+
+## Özet (9 alt başlık)
+1. Asgari bedel: DÜZELTME. Teklif; muhammen kıymetin %50'si (ya da rüçhanlı alacak toplamı, hangisi fazlaysa) ARTI paraya çevirme ve paylaştırma masraflarını geçmelidir (İİK m.114/ilan 8, m.115, m.129). 5,3 mn TL = 5 mn (%50) + yaklaşık 300 bin TL masraf gibi görünüyor; bu ARTI "geçmelidir" ibaresi nedeniyle teklif 5,3 mn TL'nin üstünde olmalıdır (tutarın hesabı doğrulanamadı, memurluktan sorulmalı). İkinci artırma: aynı şartlar, tarih önceden ilan edilmiş (m.115, m.114/10). Yalnız tamamı mirasla edinilmiş taşınmazda birinci artırma %100 ve mirasçılara özel; burada paydaşlar şirket olduğundan uygulanmaz.
+2. Teklif kuralları: teminat muhammen kıymetin %10'u (1 mn TL doğru); nakit teminat artırma bitiminden önceki gün 23:30'a kadar (m.114/ilan 2). "Son 10 dakika uzaması" HİPOTEZ YANLIŞ: süre sadece portaldan kaynaklanan teknik nedenle, son 10 dakikada teklif verilemediği tespit edilirse 1 gün uzar; teklif geldi diye otomatik uzama yok (m.115). Asgari artırım adımı kanunda yok; şartnamede/portal ayarında aranmalı (doğrulanamadı).
+3. Ödeme: artırma sonuç tutanağının portalda ilanından itibaren 7 gün, fesih istense bile (m.115, m.130, m.114/ilan 11). Ödenmezse teminat iade edilmez, masraflar düşülüp paydaşlara payları oranında verilir; %5 idari para cezası 16/7/2026 tarihli 7589 sayılı Kanunla m.114/ilan 9'a girdi (6183'e göre tahsil). m.133 (ihale farkı) 7343 ile MÜLGA; fark sorumluluğu yok. Ek süre hükmü bulunamadı (m.130'da yok).
+4. Vergi/harç: damga vergisi ihale kararı binde 5,69 (ihale bedeli matrah, ihale kesinleşince doğar; ikincil kaynak, orta). Tapu harcı alıcıdan binde 20, satıcıdan ayrıca binde 20 (GİB). Matrah beyan edilen bedel, emlak vergi değerinden düşük olamaz. KDV: arsa teslimi oranı %10 (II sayılı liste 36. sıra, ikincil kaynak, resmî metin görülmedi); şartname %10 diyor, tutarlı. Ancak kurumların aktifinde 2 yıldan uzun kayıtlı taşınmazda KDV istisnası (KDVK 17/4-r) Danıştay VDDK 2025/19 E., 2025/21 K. ile icra satışına da uygulanır; şirket paydaş payları için KDV tahsil edilmemesi/iadesi gündeme gelebilir (somut dosyada doğrulanamadı). Gerçek kişi alıcı KDV'yi indiremez (genel ilke, bu oturumda kaynaklanmadı). Satıcı payına düşen tapu harcının kimden çıkacağı doğrulanamadı.
+5. Paydaş katılımı: 7589 ile paydaş teminat muafiyeti kalktı, paydaş da %10 teminat yatırır (ikincil kaynak; m.114/ilan 6 yalnız alacaklı ve Hazine muafiyetini sayıyor). Mahsup: paydaş kendi payına düşen net bedeli ihale bedelinden mahsup edebilir (Yargıtay 12. HD 2024/6889 E., 2024/10326 K., ikincil kaynaktan; karar metni doğrulanamadı). Yapısal avantaj: kazanan şirket %88'i payına mahsup eder, yalnız ~%12'sini (+ vergileri) fiilen öder. Bu, hesap olarak sizin tahmininizi doğrular (kesin oran dosyadaki muhdesat/ipotek/haciz ve masraflara bağlı).
+6. Fesih: yalnız satış isteyen, borçlu, tapu sicilindeki ilgili, sınırlı ayni hak sahibi ve pey sürenler, ihale tarihinden itibaren 7 gün içinde şikâyet edebilir; diğerlerinin talebi dosya üzerinden kesin reddedilir (m.134/2, 7571 sayılı Kanun 24/12/2025). Teklif vermeyen üçüncü kişi fesih isteyemez, bu sizin lehinize. Diğer katılımcı veya paydaşın fesih riski var. Fesih sebebi olarak kıymet takdiri hatası için ayrı kıymet takdiri şikâyeti m.128/a ile 7 gün; süresi geçmişse çelişki tek başına fesih sebebi olur mu doğrulanamadı. Fesih sürerken para bankada nemalandırılır, karar kesinleşince nemasıyla hak sahiplerine verilir (m.134/son fıkralar). Tescil, şikâyet süresi geçince veya karar kesinleşince yapılır. İcra mahkemesi 20 gün içinde duruşma yapar. Tipik 6 ila 18 ay doğrulanamadı. Para cezası: reddedilen fesih talebinde ihale bedelinin %10'una kadar (m.134/6), teminat %5 (m.134/5); yalnız paydaş/alacaklı/borçlu dışındakiler için.
+7. Şufa: TMK m.733/1 cebri artırma satışında önalım kullanılamaz (7571 ile değişmiş fıkra). Doğrulandı.
+8. Yükler: ipotek, irtifak ve mükellefiyetler listesiyle birlikte satılır (m.125); ortaklığın giderilmesinde rüçhan şartı yok (12. HD 2010/26026 atfıyla, ikincil). "İmar düzenlemesine alınmıştır" şerhi alıcıyı bağlar (yükümlü satış), ancak 18. madde (DOP/ arazi-arsa düzenlemesi) sonucu bu oturumda araştırılmadı. Tapu kaydı, takyidat, mükellefiyet listesi ve belediyeden imar durumu ihaleden önce alınmalı.
+9. Tebligat: m.127'ye göre ilan tapudaki veya adres kayıt sistemindeki adrese tebliğ edilir, ayrıca adres araştırılmaz. Bu yüzden yabancı/yurt dışı paydaşa tebligat eksikliği tek başına zayıf bir fesih sebebi; bu paydaş yok görünüyor. Somut durum doğrulanamadı.
+
+Aykırı kanıt: 2025-2026 değişiklikleri VAR: 7571 (24/12/2025: m.134 ve TMK 733) ve 7589 (16/7/2026, RG 31/7/2026: m.114, TMK). Ayrıca AYM 20/5/2026 (RG 17/9/2026) m.134/5 para cezasının gerekçesiz azami uygulanmasını ihlal saydı.
+
+## İddia defteri
+| iddia | kaynak URL | alıntı / madde | güven |
+|---|---|---|---|
+| Teklif %50 (rüçhanlı alacak ile hangisi fazlaysa) + paraya çevirme ve paylaştırma masraflarını geçmeli | https://www.mevzuat.gov.tr/mevzuatmetin/1.3.2004.pdf | İİK m.114 ilan 8: "...ve ayrıca bu miktara ilave olarak paraya çevirme ve paylaştırma masraflarını geçmesi gerektiği" | yüksek |
+| m.129 ihalede m.115'i uygular | aynı | m.129: "115 inci madde hükmü, taşınmazın ihale edilmesi hakkında da uygulanır." | yüksek |
+| Birinci artırma %100 yalnız mirasçılar arası (bu dosyada uygulanmaz) | aynı | m.114/2 (7589/1): "birinci artırma sadece malik olan mirasçılar arasında yapılır" | yüksek |
+| Teminat %10; nakit en geç bitimden önceki gün 23:30 | aynı | m.114 ilan 2: "kıymetinin yüzde onunu ... en geç artırma süresinin bitiminden önceki gün saat 23:30'a kadar" | yüksek |
+| Son 10 dakika uzaması yalnız teknik nedenle 1 gün | aynı | m.115: "teknik sebeplerle, artırmanın son on dakikası içinde teklif verilemediğini ... bir gün uzatılmasına" | yüksek |
+| Ödeme 7 gün, fesih istense de | aynı | m.130: "artırma sonuç tutanağının ilanından itibaren yedi gün içinde satış bedelini nakden ödemek zorundadır" | yüksek |
+| Ödemeyen: teminat yanar, paydaşlara; paydaşsa diğer paydaşlara; %5 idari para cezası | aynı | m.114 ilan 9 (7589/1): "teklif ettiği bedelin yüzde beşi oranında ... idari para cezası" | yüksek |
+| Ödenmeyince ikinci artırma aynı şartlarla, önceden ilan edilen tarihte | aynı | m.115: "ikinci artırma, birinci artırmadaki şartlar çerçevesinde daha önce ilan edilen tarihte başlar" | yüksek |
+| m.133 (ihale farkı) mülga | aynı | "Madde 133 ... (Mülga:24/11/2021-7343/32 md.)" | yüksek |
+| Fesih yalnız sayılan kişiler, 7 gün; diğerleri dosya üzerinden kesin red | aynı | m.134/2: "yalnız satış isteyen alacaklı, borçlu ... pey sürmek suretiyle ihaleye iştirak edenler ... yedi gün içinde" | yüksek |
+| Üçüncü kişi talebi için %5 teminat ve nispi harç; red halinde %10'a kadar ceza | aynı | m.134: "ihale bedelinin yüzde beşi oranında teminat"; "yüzde onuna kadar para cezasına" | yüksek |
+| Fesih sürerken bedel bankada nemalanır, ihale kesinleşmeden tescil olmaz | aynı | m.134: "para bankalarda nemalandırılır"; "Tescil için tapu idaresine yapılacak tebligat ... kesinleştikten sonra" | yüksek |
+| Fesih şikâyeti 20 gün içinde duruşma | aynı | m.134: "talep tarihinden itibaren yirmi gün içinde duruşma yapar" | yüksek |
+| Tebligat tapu/adres kayıt adresine, ayrıca adres tahkiki yok | aynı | m.127: "Bunların dışında ayrıca adres tahkiki yapılmaz" | yüksek |
+| Kıymet takdirine şikâyet raporun tebliğinden 7 gün | aynı | m.128/a: "raporun tebliğinden itibaren yedi gün içinde ... şikâyette bulunabilirler" | yüksek |
+| İpotek/mükellefiyetle birlikte satış | aynı | m.125: "ipotekler ... ile birlikte satıldığı ... tasrih olunur" | yüksek |
+| 7589: Resmî Gazete 31/7/2026, m.114 hükümleri yayımla yürürlükte; e-satış usul hükümleri 31/10/2026 (ikincil) | https://www.hukukihaber.net/icra-satislarinda-yeni-donem-2026-yilinda-neler-degisti | "E-satış portalına ilişkin usul hükümleri 31 Ekim 2026'da" (özet) | orta |
+| Paydaşın teminat muafiyeti 7589 ile kalktı | https://aysedenizoral.av.tr/ortakligin-giderilmesi-paydas-satis-odeme/ | "paydaşın mevcut hissesini teminat yerine kullanabilmesine ilişkin istisna kaldırılmıştır" (özet) | orta |
+| Paydaş mahsup hakkı; Yargıtay 12. HD 2024/6889 E., 2024/10326 K. | https://aysedenizoral.av.tr/ortakligin-giderilmesi-paydas-satis-odeme/ | "kendi payına düşen net satış bedelinin ihale bedelinden mahsup" (özet); karar metni görülmedi | orta |
+| Mahsup tutarı muhdesat, haciz, ipotekle değişir; hatalı mahsup yatırımı ihalenin düşmesine yol açabilir | aynı | "mahsup hakkının bulunması, yanlış hesaplanan tutarın yatırılmasını hukuka uygun kılmaz" (özet) | orta |
+| Şufa yok | https://av-saimincekas.com/kanun/turk-medeni-kanunu/madde-733-tmk/ | "cebrî artırmayla satışlarda önalım hakkı kullanılamaz" (TMK m.733/1) | yüksek |
+| Damga vergisi ihale kararı binde 5,69 | https://iidb.adalet.gov.tr/Resimler/SayfaDokuman/15092022111851borcluya%20satıs%20yetkisi.pdf | "ihale kararları ... (binde 5,69)" (arama özeti, 488 (1) sayılı tablo II/2) | orta |
+| Tapu harcı alıcı ve satıcıdan ayrı ayrı binde 20; matrah emlak vergi değerinden az olamaz | https://www.alomaliye.com/2026/07/09/gibden-gayrimenkul-alim-satiminda-tapu-harci-uyarisi/ | "paid separately by the buyer and the seller ... 20 per mille" (özet) | orta |
+| Arsa KDV %10 (II sayılı liste 36) | https://www.muhasebenews.com/?p=156153 | "Arsa ve arazi teslimlerinde uygulanacak KDV Oranı %10'dur." | orta (resmî karar görülmedi) |
+| Kurum aktifinde 2 yıldan uzun kayıtlı taşınmazda KDV istisnası icra satışında da uygulanır | https://www.alomaliye.com/2026/02/12/danistay-vergi-dava-dairesi-karariyla-tasinmaz-satislarinda-kdv-istisnasi-hakkinda-onemli-duzenleme/amp/ | Danıştay VDDK E:2025/19, K:2025/21 (özet) | orta |
+| AYM, m.134/5 cezasının gerekçesiz %10 uygulanmasında ihlal (20/5/2026, RG 17/9/2026) | https://www.alomaliye.com/2026/09/17/aymden-ihalenin-feshi-cezasina-ihlal-karari/ | Başvuru 2022/49505, "ihlal" kararı (özet) | orta |
+| 7571 sayılı Kanun (24/12/2025) m.134 ve TMK 733'ü değiştirdi | mevzuat.gov.tr İİK PDF ve TMK 733 sayfası | "(Ek cümleler:24/12/2025-7571/1 md.)" | yüksek |
+| Ortaklığın giderilmesinde satış bedeli rüçhanlı alacağı karşılamak zorunda değil (12. HD 2010/26026) | https://www.hukukihaber.net/ortakligin-giderilmesi-izale-i-suyu-satisi | arama özeti, atıf ikincil | düşük |
+
+## Açık kalanlar
+1. Memurluğa sor: 5,3 mn TL tam olarak nasıl hesaplandı (masraf kalemi), asgari artırım adımı, mükellefiyet listesi, ipotek/haciz var mı, KDV'nin şirket payları için tahsil edilip edilmeyeceği (17/4-r), tapu harcının satıcı payının kimden çıkacağı.
+2. Yargıtay 12. HD 2024/6889 mahsup kararı ve paydaşlara yönelik güncel 7589 teminat hükmünün asıl metni doğrulanmadı.
+3. "İmar düzenlemesine alınmıştır" (18. madde uygulaması, DOP/yola terk kesintisi) ve gerçek kıymet etkisi araştırılmadı; belediyeden imar durumu ve alan kaybı yazısı gerekir.
+4. Kıymet takdiri çelişkisinin (25.000/20.000 TL) fesih sebebi olup olmadığı, fesih süresi (6-18 ay) ve tescil gecikmesi doğrulanamadı.
+5. Yabancı/yurt dışı paydaşa tebligat durumu bu dosyada somut olarak doğrulanamadı.

@@ -1,98 +1,142 @@
 #!/usr/bin/env python3
 """Çiğli Balatçık 22562 ada 3 parsel ihalesi - senaryo hesabı.
 
-Girdi varsayımları PARAMS sözlüğünde; kaynakları RAPOR.md içinde.
+Girdiler aşağıda; kaynakları ve güven düzeyleri RAPOR.md içinde.
+Fiyatlar Aralık 2026 ilan (istenen) fiyatlarına dayanır; gerçekleşen fiyat değildir.
 Çalıştırma: python3 hesap.py
 """
 
-PARAMS = {
-    "alan_m2": 500.0,
-    "muhammen": 10_000_000.0,
-    "acilis": 5_300_000.0,
-    # Alıcının ihale bedeli üstüne ödedikleri (şartname m.9)
-    "kdv": 0.10,
-    "damga": 0.00569,
-    "tapu_alici": 0.02,
-    # İmar
-    "emsal": 1.50,
-    # satılabilir brüt alan / emsal alanı (balkon vb. emsal harici satılabilir kısım)
-    "satilabilir_carpan": 1.10,
-    # toplam inşaat alanı / emsal alanı (otopark, sığınak, ortak alan dahil)
-    "insaat_carpan": 1.40,
-    # Piyasa (TL/m2) - ajan bulgularıyla güncellenir
-    "daire_m2_fiyat": 70_000.0,
-    "dukkan_m2_fiyat": 110_000.0,
-    "insaat_maliyet_m2": 35_000.0,
-    # Kat karşılığında arsa sahibi payı
-    "arsa_payi": 0.45,
-    "daire_brut_m2": 100.0,
-}
+ALAN = 500.0                # m2 (TKGM: 16,0 m x 31,5 m)
+MUHAMMEN = 10_000_000.0
+ACILIS = 5_300_000.0
+
+# Alıcının ihale bedeli üstüne ödedikleri (şartname m.9)
+KDV, DAMGA, TAPU = 0.10, 0.00569, 0.02
+CARPAN = 1 + KDV + DAMGA + TAPU          # 1,12569
+
+EMSAL = 1.50
+SATILABILIR = 1.10   # satılabilir brüt alan / emsal alanı (varsayım)
+INSAAT = 1.50        # toplam inşaat alanı / emsal alanı (bodrum otopark dahil; varsayım)
+
+# Üç senaryo: (ad, DOP kesintisi, yeni daire TL/m2, inşaat maliyeti TL/m2,
+#              arsa sahibi payı, imarlı arsa TL/m2, bekleme yılı)
+SENARYOLAR = [
+    ("Kötü", 0.45, 70_000, 36_000, 0.38, 22_000, 5),
+    ("Orta", 0.20, 85_000, 32_000, 0.42, 35_000, 3),
+    ("İyi",  0.00, 100_000, 28_000, 0.47, 50_000, 2),
+]
+REEL_ISKONTO = 0.08   # yıllık reel iskonto (bekleme + belirsizlik); varsayım
+DAIRE_BRUT = 85.0     # tipik 2+1 brüt m2 (ilanlar 70-90)
+MUT_KAR = 0.20        # müteahhidin satış gelirinden beklediği pay (varsayım)
 
 
-def tum_maliyet(bedel, p=PARAMS):
-    return bedel * (1 + p["kdv"] + p["damga"] + p["tapu_alici"])
+def tum(bedel):
+    return bedel * CARPAN
 
 
-def alim_tablosu(p=PARAMS):
+def tl(x):
+    return f"{x:,.0f}".replace(",", ".")
+
+
+def bolum1():
     print("\n== 1) İhale bedeline göre cepten çıkan toplam ==")
-    print(f"{'İhale bedeli':>14} {'TL/m2':>8} {'KDV+damga+harç':>15} {'Toplam':>13} {'Toplam TL/m2':>13}")
+    print(f"{'İhale bedeli':>12} {'TL/m2':>7} {'KDV+damga+harç':>15} {'Toplam':>12} {'Toplam TL/m2':>13}")
     for b in (5_300_000, 6_000_000, 7_000_000, 8_000_000, 9_000_000,
               10_000_000, 12_500_000, 15_000_000):
-        t = tum_maliyet(b, p)
-        print(f"{b:>14,.0f} {b/p['alan_m2']:>8,.0f} {t-b:>15,.0f} {t:>13,.0f} {t/p['alan_m2']:>13,.0f}")
+        t = tum(b)
+        print(f"{tl(b):>12} {tl(b/ALAN):>7} {tl(t-b):>15} {tl(t):>12} {tl(t/ALAN):>13}")
 
 
-def paydas_avantaji(p=PARAMS):
-    print("\n== 2) Paydaşın net nakit yükü (kendi payı mahsup edilirse; vergiler hariç) ==")
-    for ad, pay in (("Emay (%76,68)", 4601 / 6000), ("Emay+Famu (%88,34)", 4601 / 6000 + 1399 / 12000)):
+def bolum2():
+    print("\n== 2) Paydaşın kendi payı düşüldükten sonra diğer paydaşlara düşen tutar ==")
+    for ad, pay in (("Emay (4601/6000 = %76,68)", 4601 / 6000),
+                    ("Emay + Famu (%88,34)", 4601 / 6000 + 1399 / 12000)):
         print(ad)
         for b in (5_300_000, 8_000_000, 10_000_000, 12_500_000, 15_000_000):
-            print(f"   teklif {b:>12,.0f} -> başkalarına ödeyeceği net {b*(1-pay):>11,.0f}")
+            print(f"   teklif {tl(b):>11} -> diğer paydaşların payı {tl(b*(1-pay)):>10}")
 
 
-def insaat_senaryolari(p=PARAMS):
-    print("\n== 3) 18 uygulamasından sonra elde kalan alan ve kat karşılığı ==")
-    print(f"{'DOP':>5} {'Net m2':>7} {'Emsal m2':>9} {'Satılabilir':>11} {'Daire(2+1)':>10} "
-          f"{'Sahibe daire':>12} {'Sahibe m2':>9} {'Sahibin payı TL':>16}")
-    out = []
-    for dop in (0.0, 0.20, 0.30, 0.40, 0.45):
-        net = p["alan_m2"] * (1 - dop)
-        emsal_alan = net * p["emsal"]
-        sat = emsal_alan * p["satilabilir_carpan"]
-        daire = sat / p["daire_brut_m2"]
-        sahibe_m2 = sat * p["arsa_payi"]
-        sahibe_tl = sahibe_m2 * p["daire_m2_fiyat"]
-        out.append((dop, net, emsal_alan, sat, sahibe_m2, sahibe_tl))
-        print(f"{dop:>5.0%} {net:>7,.0f} {emsal_alan:>9,.0f} {sat:>11,.0f} {daire:>10.1f} "
-              f"{daire*p['arsa_payi']:>12.1f} {sahibe_m2:>9,.0f} {sahibe_tl:>16,.0f}")
+def bolum3():
+    print("\n== 3) Kat karşılığı: kaç daire çıkar, sahibine kaçı düşer ==")
+    print(f"{'Senaryo':<6} {'DOP':>4} {'Net m2':>6} {'Emsal m2':>8} {'Satılabilir':>11} "
+          f"{'Daire':>5} {'Pay':>4} {'Sahibe':>6} {'Sahibe m2':>9} {'Değeri (bugünkü fiyat)':>22}")
+    out = {}
+    for ad, dop, daire_f, ins_f, pay, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        ems = net * EMSAL
+        sat = ems * SATILABILIR
+        adet = sat / DAIRE_BRUT
+        sah_m2 = sat * pay
+        sah_tl = sah_m2 * daire_f
+        out[ad] = sah_tl
+        print(f"{ad:<6} {dop:>4.0%} {net:>6.0f} {ems:>8.0f} {sat:>11.0f} "
+              f"{adet:>5.1f} {pay:>4.0%} {adet*pay:>6.1f} {sah_m2:>9.0f} {tl(sah_tl):>22}")
     return out
 
 
-def kendin_yaptir(p=PARAMS):
-    print("\n== 4) Kendi paranla yaptırma (müteahhide yapım bedeli ödeyerek) ==")
-    print(f"{'DOP':>5} {'İnşaat m2':>10} {'İnşaat maliyeti':>16} {'Satış geliri':>14} {'Fark (arsa hariç)':>18}")
-    for dop in (0.0, 0.30, 0.45):
-        net = p["alan_m2"] * (1 - dop)
-        emsal_alan = net * p["emsal"]
-        ins = emsal_alan * p["insaat_carpan"]
-        mal = ins * p["insaat_maliyet_m2"]
-        gel = emsal_alan * p["satilabilir_carpan"] * p["daire_m2_fiyat"]
-        print(f"{dop:>5.0%} {ins:>10,.0f} {mal:>16,.0f} {gel:>14,.0f} {gel-mal:>18,.0f}")
+def bolum4():
+    print("\n== 4) Kendi paranla yaptırma (inşaatı sen finanse edersen) ==")
+    print(f"{'Senaryo':<6} {'İnşaat m2':>9} {'Maliyet (KDV hariç)':>20} {'Satış geliri':>13} {'Fark (arsa hariç)':>18}")
+    for ad, dop, daire_f, ins_f, pay, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        ems = net * EMSAL
+        ins_m2 = ems * INSAAT
+        mal = ins_m2 * ins_f
+        gel = ems * SATILABILIR * daire_f
+        print(f"{ad:<6} {ins_m2:>9.0f} {tl(mal):>20} {tl(gel):>13} {tl(gel-mal):>18}")
 
 
-def kar_matrisi(p=PARAMS):
-    print("\n== 5) Kat karşılığı: bugünkü fiyatlarla sahibin payı - toplam alım maliyeti ==")
-    bedeller = (5_300_000, 7_000_000, 8_500_000, 10_000_000, 12_500_000)
-    print(f"{'DOP \\ bedel':>12}" + "".join(f"{b/1e6:>10.1f}M" for b in bedeller))
-    for dop in (0.0, 0.30, 0.45):
-        net = p["alan_m2"] * (1 - dop)
-        sahibe_tl = net * p["emsal"] * p["satilabilir_carpan"] * p["arsa_payi"] * p["daire_m2_fiyat"]
-        print(f"{dop:>12.0%}" + "".join(f"{(sahibe_tl - tum_maliyet(b, p))/1e6:>10.1f}M" for b in bedeller))
+def bolum5():
+    print("\n== 5) Artık değer yöntemiyle imarlı (net) arsanın m2 değeri ==")
+    print("   (satış geliri - inşaat maliyeti - müteahhit kârı) / net parsel m2")
+    for ad, dop, daire_f, ins_f, pay, arsa_f, yil in SENARYOLAR:
+        gelir = EMSAL * SATILABILIR * daire_f
+        maliyet = EMSAL * INSAAT * ins_f
+        artik = gelir - maliyet - MUT_KAR * gelir
+        print(f"{ad:<6} gelir {tl(gelir):>8}  maliyet {tl(maliyet):>7}  artık değer {tl(artik):>7} TL/m2 "
+              f"(senaryoda kullanılan arsa değeri {tl(arsa_f)})")
+
+
+def bolum6():
+    print("\n== 6) Arsayı elde tutup imar bitince satma: değer ve başa baş teklif ==")
+    print(f"{'Senaryo':<6} {'Net m2':>6} {'TL/m2':>7} {'Değer':>11} {'Yıl':>3} {'Bugünkü değer':>13} "
+          f"{'Başa baş teklif':>15} {'%30 kâr için teklif':>19}")
+    res = {}
+    for ad, dop, daire_f, ins_f, pay, arsa_f, yil in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        deger = net * arsa_f
+        bugun = deger / (1 + REEL_ISKONTO) ** yil
+        basabas = bugun / CARPAN
+        kar30 = bugun / 1.30 / CARPAN
+        res[ad] = (bugun, basabas, kar30)
+        print(f"{ad:<6} {net:>6.0f} {tl(arsa_f):>7} {tl(deger):>11} {yil:>3} {tl(bugun):>13} "
+              f"{tl(basabas):>15} {tl(kar30):>19}")
+    return res
+
+
+def bolum7(res):
+    print("\n== 7) Teklife göre reel kâr/zarar (bugünkü değer - toplam alım maliyeti), milyon TL ==")
+    bedeller = (5_300_000, 7_000_000, 8_000_000, 10_000_000, 12_500_000)
+    print(f"{'Senaryo':<8}" + "".join(f"{b/1e6:>8.1f}M" for b in bedeller))
+    for ad, (bugun, _, _) in res.items():
+        print(f"{ad:<8}" + "".join(f"{(bugun - tum(b))/1e6:>+8.1f} " for b in bedeller))
+
+
+def bolum8():
+    print("\n== 8) Zemin kat dükkân (plan izin verirse) ==")
+    for ad, dop, *_ in SENARYOLAR:
+        net = ALAN * (1 - dop)
+        for taks in (0.30, 0.40):
+            print(f"{ad:<6} net {net:>4.0f} m2, taban oranı {taks:.0%} -> zemin kat {net*taks:>4.0f} m2 "
+                  f"(60 m2'lik {net*taks/60:.1f} dükkân)")
 
 
 if __name__ == "__main__":
-    alim_tablosu()
-    paydas_avantaji()
-    insaat_senaryolari()
-    kendin_yaptir()
-    kar_matrisi()
+    bolum1()
+    bolum2()
+    bolum3()
+    bolum4()
+    bolum5()
+    r = bolum6()
+    bolum7(r)
+    bolum8()
