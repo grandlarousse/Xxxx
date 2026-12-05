@@ -1,0 +1,12 @@
+kalem,deger
+P6: beta (IS) / IS son gun / N gecerli gun,0.3571 / 2025-07-22 / 611
+P7: beta (IS) / IS son gun / N gecerli gun,0.3555 / 2025-07-11 / 573
+P9: beta (IS) / IS son gun / N gecerli gun,0.1084 / 2025-07-23 / 589
+P10: TUR gecerli gun adayi / premarket bari VAR / dusen,641 / 312 / 329
+P10: IS son gun / N islenebilir gun / bar hareketli gun,2025-05-28 / 289 / 144
+P11: parite medyan TKC_pre*FX/(2.5*TCELL),1.003
+P11: TKC gecerli gun adayi / premarket bari VAR / dusen,648 / 600 / 48
+P11: IS son gun / N islenebilir gun,2025-07-25 / 580
+P5b kural (yeniden hesap) ham p / ilk calisma ham p,0.4961 / 0.4961
+HEPS_P3turu: ilk gun / son gun / N gecerli gun / IS son gun,2021-07-07 / 2026-12-03 / 1130 / 2024-03-04
+MRT_P3turu: ilk gun / son gun / N gecerli gun / IS son gun,2021-09-01 / 2026-12-03 / 1102 / 2024-03-22

@@ -1,0 +1,17 @@
+kontrol,n_gozlem
+P10 BIST bar bitisi <= 13:00,694
+P10 FX (BIST bar anina) <= 13:00,666
+P10 TUR dun 15:30 <= bugun 13:00,705
+P10 TUR premarket bar bitisi (12:00+60dk) <= 13:00,364
+P10 cikis (normal seans ilk saat kapanisi) > 13:00 giris,729
+P11 FX <= 13:00,701
+P11 TCELL bar bitisi <= 13:00,694
+P11 TKC premarket bar bitisi <= 13:00,671
+P6 sinyal: BIST kapanis 15:10 <= 15:30,730
+P6 sinyal: FX@15:10 <= 15:30,730
+P6 sinyal: HEPS 15:30 bar bitisi <= 15:30,730
+P7 sinyal: BIST kapanis 15:10 <= 15:30,730
+P7 sinyal: FX@15:10 <= 15:30,730
+P7 sinyal: MRT 15:30 bar bitisi <= 15:30,730
+P9 sinyal: BBVA 15:30 bar bitisi <= 15:30,730
+P9 sinyal: BIST kapanis 15:10 <= 15:30,730
