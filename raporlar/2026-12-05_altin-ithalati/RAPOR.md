@@ -4,21 +4,21 @@
 
 ## Kısa yanıt
 
-1. **Sıfırdan başlayan biri için "ucuz ülkeden külçe al, Türkiye'de sat" işi bugün yasal olarak yapılamıyor.** Külçe altın ithalatı yalnızca Borsa İstanbul üyesi yetkili kuruluşlara açık ve Ağustos 2023'ten beri aylık kotaya bağlı [1][3].
+1. **Sıfırdan başlayan biri için "ucuz ülkeden külçe al, Türkiye'de sat" işi bugün yasal olarak yapılamıyor.** İç piyasada satılacak külçenin ithalatı yalnızca Borsa İstanbul üyesi yetkili kuruluşlara açık ve Ağustos 2023'ten beri aylık kotaya bağlı [1][3].
 2. **"Altının ucuz olduğu ülke" diye bir şey yok.** Kâr fırsatı gibi görünen şey, kotanın Türkiye'de yarattığı fiyat farkıydı. Bu fark Şubat 2026'da kilogramda yaklaşık 12.000 dolardı; Ağustos 2026'da eksi 300 dolara düştü; Kasım 2026'da 20–50 dolar [22][25][27].
-3. Yani bugün kota sahibi bile bu farktan para kazanmıyor. Yeni giren bir kuruluşun alabileceği pay da en çok 25 kilogram [3].
-4. Kotayı dolanmanın yolları (yolcuyla külçe, sahte ihracat) kaçakçılıktır: 1–5 yıl hapis ve mala el koyma [15].
+3. Son veriye göre kota sahibi bile bu farktan kayda değer para kazanmıyor. Fark yeniden açılabilir; ama açıldığında da kotası olana kalır. Yeni üye bir kuruluşun payı en çok 25 kilogram [3].
+4. Külçeyi yolcuyla ya da beyansız getirmek kaçakçılıktır: 1–5 yıl hapis ve mala el koyma [15]. Sahte ihracatla kota dolanmak ise bugün dolandırıcılık ve örgüt suçlamasıyla dava konusu [34].
 5. Altın işine girmek istiyorsan gerçekçi yollar perakende kuyumculuk, mücevher imalatı ve ihracatı ya da işlenmiş takı ithalatı. Hepsinde kâr fiyat farkından değil, işçilikten ve hacimden gelir.
 
 ## Ne yapmalıyım
 
-1. **Külçe ithalatı fikrini şimdilik rafa kaldır.** Hukuken kapalı, üstelik bugün ortada kazanılacak fark yok.
+1. **Külçe ithalatı fikrini şimdilik rafa kaldır.** Hukuken kapalı, üstelik son veride (17 Kasım 2026) ortada kazanılacak fark yok.
 2. **Elindeki sermayeyi ve sektör tecrübeni yaz.** Aşağıdaki seçenek tablosunda hangi satırın sana uyduğunu bu ikisi belirler. Bana bu iki bilgiyi verirsen seçtiğin model için ayrıntılı bir hesap çıkarabilirim.
 3. **Altın işinde kalıcı olmak istiyorsan sektörde kayıtlı faaliyete başla.** İhracat amaçlı kota dışı altın alabilmek için en az 1 yıl, külçe ithal edebilen aracı kurum olmak için en az 5 yıl sektör geçmişi aranıyor [12][8]. Bu süre ancak bugün başlarsan işler.
-4. **Takı ithalatı düşünüyorsan bir gümrük müşavirinden üç şeyi yazılı öğren:** altın takının temel gümrük vergisi oranı; Dubai (BAE) menşeli üründe %20 ilave verginin uygulanıp uygulanmadığı; peşin ödeme yasağının 31 Aralık 2026'dan sonra uzayıp uzamadığı. Bu üçünü araştırmada doğrulayamadık.
+4. **Takı ithalatı düşünüyorsan bir gümrük müşavirinden üç şeyi yazılı öğren:** altın takının temel gümrük vergisi oranı; getireceğin ülkenin (özellikle Dubai, yani BAE) menşeli ürününde ilave gümrük vergisinin yüzde kaç olduğu; peşin ödeme yasağının 31 Aralık 2026'dan sonra uzayıp uzamadığı. Bu üçünü araştırmada kesinleştiremedik.
 5. **"Afrika'dan piyasanın altında ham altın" tekliflerine girme.** Bilinen bir dolandırıcılık kalıbı [39].
-6. **Kimseye yolcu ya da kurye ile külçe getirtme, getireni de finanse etme.** Satın alan ve satan da cezalandırılıyor [15].
-7. **Fikir hâlâ ilgini çekiyorsa iki şeyi izle:** İstanbul Kuyumcular Odası'nın açıkladığı iç piyasa–dünya fiyat farkı ve kota haberleri. Kota kalkarsa fark kalıcı olarak kapanır; kota sürerse fark yine yalnızca kota sahiplerine kalır.
+6. **Kimseye yolcu ya da kurye ile külçe getirtme, getireni de finanse etme.** Kaçak olduğunu bilerek ticari amaçla satın alan, satan ve taşıyan da cezalandırılıyor [15].
+7. **Fikir hâlâ ilgini çekiyorsa iki şeyi izle:** İstanbul Kuyumcular Odası'nın açıkladığı iç piyasa–dünya fiyat farkı ve kota haberleri. Fark hızla yeniden açılabilir: Aralık 2025'te %1,5 düzeyindeyken iki ay sonra kilogramda 12.000 dolara çıkmıştı [20][22]. Ama kota sürerse fark kota sahiplerine kalır; kota kalksa bile ithalat yine yalnızca aracı kuruluşlara açıktır.
 
 ## Gerekçe ve kanıt
 
@@ -43,11 +43,11 @@ Asıl fark Türkiye'nin kendi içinde oluştu. Devlet, cari açığı azaltmak i
 | 12 Ağustos 2026 | kg'da **eksi 300 $** (Türkiye daha ucuz) | [25][26] |
 | 17 Kasım 2026 | kg'da 20–50 $ | [27] |
 
-Tablodan iki sonuç çıkıyor. Birincisi, fark kalıcı değil: altı ayda 12.000 dolardan eksiye döndü. İkincisi, fark yalnızca kotaya değil yerel talebe de bağlı. 2026'da talep düşünce kota sürdüğü hâlde fark kapandı; Ekim 2026'da ithalat 2,87 tona geriledi, yani 12 tonluk kota bile dolmadı [29][7].
+Tablodan iki sonuç çıkıyor. Birincisi, fark kalıcı değil: altı ayda 12.000 dolardan eksiye döndü. İkincisi, fark yalnızca kotaya değil yerel talebe de bağlı. 2026'da talep düşünce kota sürdüğü hâlde fark kapandı; Ekim 2026'da ithalat 2,87 tona geriledi; bu, 2024'te açıklanan aylık 12 ton düzeyinin çok altında [29][5].
 
 ### 2. Kim ithal edebilir
 
-Kambiyo mevzuatının temel metni olan 32 sayılı Karar açık: işlenmemiş altının ithali yalnızca **kıymetli madenler aracı kuruluşları** tarafından yapılır (Merkez Bankası ayrı) [1]. Aracı kuruluş, Borsa İstanbul Kıymetli Madenler Piyasası'na üye banka, yetkili müessese ya da aracı kurum demek. İthal edilen altın 3 iş günü içinde Borsa'ya teslim edilir [1]. Sıradan bir limited ya da anonim şirket bu ithalatı yapamaz.
+Kambiyo mevzuatının temel metni olan 32 sayılı Karar açık: işlenmemiş altının ithali yalnızca **kıymetli madenler aracı kuruluşları** tarafından yapılır (Merkez Bankası ayrı) [1]. Aracı kuruluş, Borsa İstanbul Kıymetli Madenler Piyasası'na üye banka, yetkili müessese ya da aracı kurum demek. İthal edilen altın 3 iş günü içinde Borsa'ya teslim edilir [1]. Sıradan bir limited ya da anonim şirket, iç piyasada satmak üzere külçe ithal edemez.
 
 Aracı kurum olmanın şartları [8][9]:
 
@@ -63,7 +63,14 @@ Kota tarafı [3][5][7]:
 - Ocak 2026'da miktarlar değişti; yeni rakamlar açıklanmadı. 31 Aralık 2025'ten sonra üye olan kuruluşlar için toplam 295 kg rezerv ayrıldı, üye başına en çok 25 kg [3].
 - Kota 16 Kasım 2026 tarihli haberde yürürlükte [7]. Sektör kaldırılmasını istiyor ama kaldırıldığına dair bir kayıt bulamadık.
 
-Bir düzeltme: basında dolaşan "%20 ek vergi" külçe için değil. AB ve serbest ticaret anlaşması olan ülkeler dışından gelen **altın takı ve kuyumcu eşyası** için uygulanıyor [14].
+Bir düzeltme: basında dolaşan "%20 ek vergi" külçe için değil. Ağustos 2023'te, AB ve serbest ticaret anlaşması olan ülkeler dışından gelen **altın takı ve kuyumcu eşyası** için getirildi [14]. 1 Şubat 2026'dan beri "ilave gümrük vergisi" adıyla sürüyor. İkinci kontrolde bakılan Ticaret Bakanlığı tablosunda altın takı için en yüksek sütun %47,5 görünüyor; bu oranın hangi ülke grubuna uygulandığını teyit edemedik [46].
+
+**Akla gelen diğer yollar da kapalı** (32 sayılı Karar m.7 ve Borsa tablosu [1][2]; ikinci kontrolde okundu):
+
+- *Hurda ya da ham (dore) altın getirmek.* Bunlar "standart dışı işlenmemiş altın" sayılıyor; iç piyasa için ithalatı yine yalnızca aracı kuruluşlara açık. Serbest olduğu tek durum, ihracat taahhüdüyle yapılan ithalat (5. bölüm).
+- *Serbest bölge ya da antrepo.* Serbest bölgeye altın getirilebiliyor, ama oradan Türkiye'ye ithalat yine aracı kuruluşla yapılıyor. Antrepo yalnızca aracı kuruluşlara açık.
+- *Gümüş, platin, paladyum.* Aynı aracı kuruluş kuralına bağlı. Kota yalnızca altında.
+- *Bir aracı kuruluşun kotasıyla komisyon karşılığı ithalat yaptırmak.* Buna izin veren ya da yasaklayan bir kaynak bulamadık.
 
 ### 3. Bu işi bugün kimler, ne ölçekte yapıyor
 
@@ -76,7 +83,7 @@ Bir düzeltme: basında dolaşan "%20 ek vergi" külçe için değil. AB ve serb
 | 2025 | 126,27 ton |
 | 2026 Ocak–Ekim | 53,95 ton (bir yıl önce 101,49 ton; %46,8 düşüş) |
 
-**Nereden?** Elimizdeki son ülke dağılımı 2023'e ait ve ikincil kaynaktan: İsviçre 16,8 milyar dolar, BAE 9,61 milyar dolar; ardından Hong Kong, Gana ve Birleşik Krallık (her biri 0,3–0,6 milyar dolar) [30]. 2024–2025 dağılımını bulamadık.
+**Nereden?** Elimizdeki son ülke dağılımı 2023'e ait ve ikincil kaynaktan: İsviçre 16,8 milyar dolar, BAE 9,61 milyar dolar; ardından Hong Kong, Gana ve Birleşik Krallık (her biri 0,3–0,6 milyar dolar) [30]. Ton olarak eldeki tek dağılım 2022'ye ait ve doğrulanmadı: İsviçre 237 ton, BAE 57 ton [47]. 2024–2025 dağılımını bulamadık.
 
 **Kim?** Bankalar ve Borsa üyesi aracı kuruluşlar. Kuyumculara ayrılan kota iki kamu bankası (Ziraat ve Vakıf Katılım) üzerinden dağıtılıyor [6]. Şirket bazında pay bilgisi kamuya açık değil.
 
@@ -90,17 +97,21 @@ Bir düzeltme: basında dolaşan "%20 ek vergi" külçe için değil. AB ve serb
 
 ### 4. Kâğıt üzerinde hesap: yeni giren ne kazanır
 
-Diyelim ki 5 yıllık tecrübe şartını, 8 milyon TL sermayeyi ve yaklaşık 2,7 milyon TL aidatı karşıladın, Borsa üyesi oldun ve yeni üye rezervinden ayda 25 kg aldın. Brüt fark (hesap bizim, varsayımsal):
+Diyelim ki 5 yıllık tecrübe şartını, 8 milyon TL sermayeyi ve yaklaşık 2,7 milyon TL aidatı karşıladın, Borsa üyesi oldun ve yeni üye rezervinden pay aldın. 25 kg kesin bir pay değil, tavan: talep her ay yapılıyor ve duyuruya göre pay "her koşulda 25 kilogramı aşmıyor" [3]. Tavanı aldığın tek bir ayın brüt farkı (hesap bizim, varsayımsal):
 
-| İç piyasa farkı (kg başına) | 25 kg'ın brüt farkı |
+| O günkü iç piyasa farkı (kg başına) | 25 kg'ın brüt farkı (tek ay, tavan pay) |
 |---|---|
-| 12.000 $ (Şubat 2026 zirvesi) | 300.000 $ |
-| 3.000 $ (Şubat 2026 sonu) | 75.000 $ |
-| 1.800–2.000 $ (Mart 2026) | 45.000–50.000 $ |
-| 20–50 $ (Kasım 2026) | 500–1.250 $ |
-| −300 $ (Ağustos 2026) | 7.500 $ zarar |
+| 12.000 $ (5 Şubat 2026, zirve) | 300.000 $ |
+| 3.000 $ (27 Şubat 2026) | 75.000 $ |
+| 1.800–2.000 $ (12 Mart 2026) | 45.000–50.000 $ |
+| 20–50 $ (17 Kasım 2026) | 500–1.250 $ |
+| −300 $ (12 Ağustos 2026) | 7.500 $ zarar |
 
-Bu rakamlardan nakliye, sigorta, finansman ve kur riski düşülmedi; bu kalemlerin birim maliyetini bulamadık. Ayrıca 25 kg altın, Ağustos 2026 fiyatıyla (gramı 6.708 TL [25]) yaklaşık 168 milyon TL eder. Yani her turda bu büyüklükte para bağlanır. Zirve günleri birkaç hafta sürdü; yılın büyük bölümünde fark küçüktü.
+Bu tabloyu bir gelir tahmini gibi okuma. Üç nedenle yanıltıcı olabilir:
+
+- Zirve kısa sürdü: 30 Ocak'ta 9.800, 5 Şubat'ta 12.000, 27 Şubat'ta 3.000 dolar [21][22][23]. Yüksek satırlar yılın birkaç haftasını anlatıyor.
+- Nakliye, sigorta, finansman, Borsa ücretleri ve kur riski düşülmedi; bu kalemlerin birim maliyetini bulamadık.
+- 25 kg altın, Ağustos 2026 fiyatıyla (gramı 6.708 TL [25]) yaklaşık 168 milyon TL eder. Bu para 8 milyon TL sermayeyle karşılanamaz; her tur için ayrıca finansman gerekir.
 
 ### 5. Seçenekler
 
@@ -109,8 +120,8 @@ Bu rakamlardan nakliye, sigorta, finansman ve kur riski düşülmedi; bu kalemle
 | **Külçe ithalatı** (aracı kurum olarak) | 8 milyon TL sermaye, 5 yıl tecrübe, Borsa üyeliği, kota [8][3] | Kota × prim; bugün sıfıra yakın | Yeni giren için kapalı |
 | **Yetkili müessese** (döviz ve altın bürosu) | A grubu 10, B grubu 5 milyon TL sermaye; ayrıca 13,5–32,5 milyon TL kuruluş izni ücreti [10] | Alış–satış farkı | Pahalı lisans; tek başına ithalat hakkı vermez. B grubu yalnızca 1 kg altı külçe satabilir |
 | **Perakende kuyumcu** | Ticaret Bakanlığı yetki belgesi, ustalık ya da mesleki yeterlilik belgeli tam zamanlı çalışan; sermaye şartı yok [11] | Gram altında alış–satış farkı yaklaşık %2 (Mayıs 2025 örneği [42]); asıl kâr takının işçiliğinden | En erişilebilir yol. Stok kadar sermaye ister (1 kg altın yaklaşık 6,7 milyon TL). Sektör daralıyor: Kuyumcukent'in %20'si boşaldı (Ocak 2026 [43]) |
-| **Mücevher imalatı ve ihracatı** | En az 1 yıl sektör faaliyeti; ihracat taahhüdü; aylık altın sınırı son 12 ay ihracatının %10'u, yeni firmada kapasitenin %5'i [12] | İşçilik ve ihracat; altın kota dışı temin edilir | Gerçek üretim ve gerçek ihracat şart. Taahhüdü tutmamak ağır ceza davası konusu |
-| **Takı ithalatı** (İtalya, Dubai vb.) | İşlenmiş altın ithali serbest [1]. AB ve serbest ticaret anlaşmalı ülkeler dışı menşede %20 ilave vergi [14]. 31.12.2026'ya kadar peşin ödeme yok [13] | Tasarım ve işçilik farkı | Yetkili ithalatçı şartı olmayan tek ithalat yolu. Vergi yükü müşavirle netleşmeli |
+| **Mücevher imalatı ve ihracatı** | En az 1 yıl sektör faaliyeti; ihracat taahhüdü; aylık altın sınırı son 12 ay ihracatının %10'u, yeni firmada kapasitenin %5'i [12] | İşçilik ve ihracat; altın kota dışı temin edilir. İhracat taahhüdüyle standart dışı (hurda, ham) altın ithali serbest [1]; bu rejimin toplamı 1 Ocak 2027'ye kadar ayda 11.000 kg ile sınırlı [2] | Gerçek üretim ve gerçek ihracat şart. Getirilen altın iç piyasaya satılamaz. Taahhüdü tutmamak ağır ceza davası konusu |
+| **Takı ithalatı** (İtalya, Dubai vb.) | İşlenmiş altın ithali serbest [1]. Satmak için kuyum ticareti yetki belgesi gerekir [11]. AB ve serbest ticaret anlaşmalı ülkeler dışı menşede ilave gümrük vergisi var (tabloda %47,5'e kadar; teyit edilmeli) [14][46]. 31.12.2026'ya kadar peşin ödeme yok [13] | Tasarım ve işçilik farkı | İç piyasaya satış için yetkili ithalatçı şartı aranmayan yol. Vergi yükü kârı silebilir; müşavirle netleşmeden başlanmamalı |
 | **Yurt dışında ticaret** (Dubai serbest bölgesi) | Genel ticaret lisansı yılda yaklaşık 50.000 dirhem [41] | Orada alım–satım | Türkiye'ye külçe satışı yine kotaya takılır. Marj verisi bulamadık |
 | **Yolcu ya da kurye ile külçe** | Yasal değil | — | 1–5 yıl hapis, mala el koyma |
 
@@ -119,9 +130,13 @@ Bu rakamlardan nakliye, sigorta, finansman ve kur riski düşülmedi; bu kalemle
 ### 6. Yasa dışı yollar ve bedeli
 
 - **Yolcu beraberi.** Yolcu yalnızca kendine ait, ticari olmayan, 15.000 dolara kadar *ziynet eşyası* getirebilir [1]. Külçe için böyle bir hak yok. 2020'de tanınan 5 kg'lık hak Şubat 2021'de kaldırıldı [16].
-- **Ceza.** 5607 sayılı Kaçakçılıkla Mücadele Kanunu: gümrük işlemine sokmadan getirene 1–5 yıl hapis ve 10.000 güne kadar adli para cezası; aldatıcı işlemle yapılırsa 2–5 yıl; kaçak malı satın alan, satan, taşıyan ya da saklayana 1–3 yıl [15]. Mala el konur.
+- **Ceza.** 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3. maddesi [15]:
+  - Gümrük işlemine sokmadan getirene 1–5 yıl hapis ve 10.000 güne kadar adli para cezası. Gümrük kapısı dışından sokulursa ceza üçte birden yarıya kadar artar.
+  - Aldatıcı işlemle vergiyi ödemeden getirene 2–5 yıl hapis ve 10.000 güne kadar adli para cezası.
+  - Kaçak olduğunu bilerek ve ticari amaçla satın alan, satan, taşıyan ya da saklayana 1–3 yıl hapis ve 5.000 güne kadar adli para cezası.
+  - Mala el konur (müsadere).
 - **Yakalanma.** Ticaret Bakanlığı'na göre 2023'te 117 olayda 557 kg, 2024'te 386 olayda yaklaşık 1,3 ton kaçak altın yakalandı [32]. 2025'te değerli maden yakalamaları 5,1 tondan 18,9 tona çıktı (yalnızca altın değil) [31].
-- **Soruşturmalar.** Ekim 2025'te büyük bir rafineriye yönelik operasyonda 24 kişi gözaltına alındı. İddia, ithal altının sahte ihracatla devlet desteğinden yararlandırılması; iddianamede 44 şüpheli var, kesinleşmiş hüküm yok [33][34]. Kasım 2025'te ihracat amaçlı altın rejiminin ihlali iddiasıyla ayrı bir dosyada 21 gözaltı oldu [35]. Ocak 2026'da Kapalıçarşı'daki kara para operasyonunda 70 gözaltı, 44 tutuklama yapıldı [36].
+- **Soruşturmalar.** Ekim 2025'te büyük bir rafineriye yönelik operasyonda 24 kişi gözaltına alındı. İddia, ithal altının sahte ihracatla devlet desteğinden yararlandırılması. İddianamede 44 şüpheli var; suçlamalar örgüt kurma, kamu kurumlarını dolandırma ve aklama. Kesinleşmiş hüküm yok [33][34]. Kasım 2025'te ihracat amaçlı altın rejiminin ihlali iddiasıyla ayrı bir dosyada 21 gözaltı oldu [35]. Ocak 2026'da Kapalıçarşı'daki kara para operasyonunda 70 gözaltı, 44 tutuklama yapıldı [36].
 
 Sonuç: sektör şu anda yakından izleniyor. Kuralın kenarından dolanan modeller yalnızca para değil özgürlük riski taşıyor.
 
@@ -131,16 +146,16 @@ Sonuç: sektör şu anda yakından izleniyor. Kuralın kenarından dolanan model
 
 ## Emin olunmayanlar ve doğrulama kapsamı
 
-**Kapsam.** Sonucun dayandığı 43 iddia kaynağında yeniden kontrol edildi: 30'u doğru çıktı, 12'si düzeltildi, 1'i doğrulanamadı. Düzeltmelerin çoğu küçüktü (zirve primin tarihi, bir operasyondaki gözaltı sayısı, ceza aralığı). İki düzeltme önemliydi: %20 ilave vergi külçeyi değil takıyı kapsıyor; yolcu beraberi külçe hakkı yok.
+**Kapsam.** Sonucun dayandığı 43 iddia kaynağında yeniden kontrol edildi: 30'u doğru çıktı, 12'si düzeltildi, 1'i doğrulanamadı. Düzeltmelerin çoğu küçüktü (zirve primin tarihi, bir operasyondaki gözaltı sayısı). İki düzeltme önemliydi: ilave vergi külçeyi değil takıyı kapsıyor; yolcu beraberi külçe hakkı yok. Ardından bir eleştirmen taslağı sınadı ve dört hukuki iddiayı birincil kaynaktan ikinci kez kontrol etti: biri doğru çıktı, üçü inceltildi (ihracat rejiminde hurda altın serbestisi, ceza fıkraları, ilave verginin güncel oranı). Eleştirmenin sekiz itirazının hepsi rapora işlendi. Rapordaki 49 bağlantı tek betikle denendi: 47'si açılıyor; 2'si otomatik isteği reddediyor: Alomaliye sayfası araştırma sırasında okunmuştu; Dünya gazetesi haberi ise yalnızca arama özetinden teyit edildi.
 
 **Açık kalanlar.**
 
 - **Aralık 2026'nın güncel primi ve güncel kota miktarı.** Son veri 17 Kasım 2026. Kota miktarı Ocak 2026'da değişti, yeni rakam açıklanmadı.
-- **Dubai menşeli takıda vergi.** Türkiye–BAE ticaret anlaşması (Eylül 2023) nedeniyle %20 ilave verginin uygulanıp uygulanmadığını ve altın takının temel gümrük vergisi oranını doğrulayamadık.
+- **Takı ithalatında vergi yükü.** Kural olarak serbest ticaret anlaşmalı ülke menşeli ve menşe belgeli üründe ilave gümrük vergisi alınmıyor; BAE için ayrı oranlar belirlenmiş. Ama altın takıya BAE için hangi oranın uygulandığını (tabloda %0, %3,33 ve %47,5 sütunları var) ve temel gümrük vergisi oranını okuyamadık. Bu, takı ithalatı modelinin kârlı olup olmadığını belirleyen sayı.
 - **İhracat amaçlı ithalatta bir çelişki.** Borsa İstanbul tablosu, üye olmayanların ihracat rejimi kapsamında işlem başına 40 kg'a kadar külçe ithal edebildiğini yazıyor [2]; 32 sayılı Karar'ın metni ise bunu da aracı kuruluşa bağlıyor gibi okunuyor. Bu yolu kullanmadan önce yazılı görüş al.
 - **Kâr marjları.** Kuyumcu ve toptancı marjı için güvenilir, sayısal kaynak yok. Rafineri marjı tek şirkete ve belirsiz bir kâr kalemine dayanıyor.
 - **Ülke dağılımı** 2023'e ait ve ikincil kaynaktan. Nakliye ve sigorta maliyeti bulunamadı.
-- **Mevzuat metinleri.** Kaçakçılık Kanunu ve Kuyum Ticareti Yönetmeliği ikincil sitelerden okundu; güncel değişiklikler ayrıca kontrol edilmedi.
+- **Mevzuat metinleri.** Kuyum Ticareti Yönetmeliği ikincil bir siteden okundu; güncel değişiklikler ayrıca kontrol edilmedi. Takıda KDV'nin külçe bedeli düşülerek hesaplandığı bilgisi de ikincil kaynaktan.
 
 Bu rapor hukuki ya da mali danışmanlık değildir. Para bağlamadan önce bir gümrük müşaviri ve kambiyo mevzuatını bilen bir avukatla görüş.
 
@@ -162,7 +177,7 @@ Bu rapor hukuki ya da mali danışmanlık değildir. Para bağlamadan önce bir 
 12. Ticaret Bakanlığı Genelgesi 2023/16: https://www.lexpera.com.tr/mevzuat/genelgeler/ticaret-bakanliginin-27-12-2023-tarihli-ve-2023-16-sayili-genelgesi-2023-16
 13. Tebliğ 2025-32/76 (Resmi Gazete, 9 Temmuz 2025): https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-13.htm
 14. %20 ilave vergi (7480 sayılı Karar): https://www.dailysabah.com/business/economy/turkiye-unveils-20-extra-charge-for-some-gold-imports ; güncel durum: https://www.cnbce.com/altin/altin-ithalatinda-vergi-kalkti-iddiasina-resmi-duzeltme-yuzde-20lik-yuk-devam-ediyor-mu-altin-ithalati-altin-vergi-altin-ticareti-h22283
-15. 5607 sayılı Kaçakçılıkla Mücadele Kanunu: https://www.alomaliye.com/2007/03/31/kacakcilikla-mucadele-kanunu-5607-sayili-kanun/amp/
+15. 5607 sayılı Kaçakçılıkla Mücadele Kanunu: https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5607.pdf
 16. Yolcu beraberi külçe hakkının kaldırılması (Habertürk, 21 Şubat 2021): https://www.haberturk.com/ithal-altin-icin-ayar-raporu-ibraz-zorunlulugu-getirildi-2980882-ekonomi
 
 **Fiyat farkı**
@@ -199,6 +214,8 @@ Bu rapor hukuki ya da mali danışmanlık değildir. Para bağlamadan önce bir 
 43. Hürriyet Daily News, 8 Ocak 2026: https://www.hurriyetdailynews.com/soaring-gold-prices-squeeze-turkiyes-jewelry-sector-217622
 44. CNBC-e, İSO 500 (2024 sonuçları): https://www.cnbce.com/veriler/iso-500de-dikkat-cekenler-toyota-iaryi-gecti-otomotiv-ve-demir-celikciler-tirmanista-iso-500-tam-listesi-h13208
 45. BirGün, rafineri kâr rakamı: https://www.birgun.net/haber/istanbul-altin-rafinerisi-a-s-hakkinda-bilinmesi-gerekenler-658823
+46. İlave gümrük vergisi: Ticaret Bakanlığı güncel tablosu (ticaret.gov.tr, Ek-1; ikinci kontrolde indirildi, doğrudan bağlantısı kaydedilmedi); açıklayıcı yazı: https://hukukcularevi.com/altin-ithalatinda-vergi-gumruk-vergisi-kdv-ilave-gumruk-vergisi-kkdf/
+47. IndexBox, 2022 ülke dağılımı (doğrulanmadı): https://www.indexbox.io/blog/turkey-gold-imports-2024/
 
 ## Devam notu
 
@@ -207,3 +224,6 @@ Bu rapor hukuki ya da mali danışmanlık değildir. Para bağlamadan önce bir 
 - **Açık sorular:** Dubai menşeli takıda vergi yükü; güncel kota miktarı ve Aralık 2026 primi; ihracat rejiminde üye olmayanların 40 kg hakkı; kuyumcu marjları.
 - **Dosyalar:** ana rapor `raporlar/2026-12-05_altin-ithalati/RAPOR.md`; ham ajan çıktıları ve iddia defterleri `ek/P1`–`P6`, doğrulama `ek/V1`, `ek/V2`, eleştiri `ek/E1`.
 - **Sonraki adım:** kullanıcının sermayesi ve sektör tecrübesi öğrenilince seçilen model için ayrıntılı maliyet–gelir hesabı.
+
+---
+*Maliyet özeti: Seviye M · 9 ajan: 6 üretici (sonnet), 2 doğrulayıcı (sonnet), 1 eleştirmen (opus) · 2 üretim dalgası ve 1 doğrulama dalgası · Kontrol noktasını geçenler: fiyat farkı araştırmacısı (46/35, çelişen tarihleri çözmek için), ithalat verisi araştırmacısı ve mevzuat doğrulayıcısı (sistem sayacına göre 41/35 ve 47/40), eleştirmen (31/25, ilave vergi tablosu sonucu değiştirdiği için) · Üst sınırı aşan yok.*
