@@ -11,8 +11,8 @@ P = dict(
     tutma_aylik=3_000,                   # aidat + elektrik/su + emlak vergisi (tahmin)
     satis_maliyet=0.02 + 0.024,          # satıcı tapu harcı %2 + komisyon %2 + KDV
     dak_istisna=150_000,                 # 2026 değer artış kazancı istisnası
-    ufe_yillik=0.27,                     # Yİ-ÜFE yıllık (doğrulayıcıdan güncellenecek)
-    mevduat_net=0.30,                    # elde tutma süresince beklenen net mevduat getirisi (yıllık)
+    ufe_yillik=0.28,                     # Yİ-ÜFE yıllık, Kasım 2026 (TÜİK)
+    mevduat_net=0.32,                    # 3 aya kadar TL mevduat %42,6 brüt, stopaj %17,5 → %35 net; faiz indirimi beklentisiyle ortalama %32
 )
 TARIFE = [(190_000, .15), (400_000, .20), (1_000_000, .27), (5_300_000, .35), (float('inf'), .40)]
 
@@ -53,8 +53,8 @@ def max_teklif(V, g, ay, hedef_fazla_oran, tadilat=None):
 if __name__ == '__main__':
     if len(sys.argv) > 1: P.update(json.loads(sys.argv[1]))
     tekl = [3_250_000, 3_500_000, 3_750_000, 4_000_000, 4_250_000, 4_500_000, 4_750_000, 5_000_000]
-    SEN = {'kötü': (5_000_000, 0.00, 15, 500_000), 'orta': (5_400_000, 0.10, 9, None),
-           'iyi': (5_900_000, 0.15, 7, None)}
+    SEN = {'kötü': (4_800_000, 0.00, 15, 500_000), 'orta': (5_300_000, 0.10, 9, None),
+           'iyi': (5_800_000, 0.15, 7, None)}
     print('Parametreler:', P)
     print('\n| Teklif | Senaryo | Satış | Toplam nakit | Vergi | Net kâr | Getiri | Mevduat getirisi | Mevduatın üstü |')
     print('|---|---|---|---|---|---|---|---|---|')
@@ -65,12 +65,12 @@ if __name__ == '__main__':
                   f"{r['net_kar']/1e6:.2f} M | %{r['getiri']*100:.0f} | {r['mevduat']/1e6:.2f} M | {r['fazla']/1e6:+.2f} M |")
     print('\nTavan teklifler (orta senaryo):')
     for h in (0.0, 0.10, 0.15):
-        print(f"  mevduat + nakdin %{h*100:.0f}'i: {max_teklif(5_400_000, 0.10, 9, h)/1e6:.2f} M")
-    print('Kötü senaryoda nominal zarar etmeyen tavan:',
-          max_teklif(5_000_000, 0.0, 15, -10, 500_000) and None)
+        print(f"  mevduat + nakdin %{h*100:.0f}'i: {max_teklif(5_300_000, 0.10, 9, h)/1e6:.2f} M")
+    print('Kötü senaryoda nominal zarar etmeyen tavan:')
     lo, hi = 3_000_000, 7_000_000
     for _ in range(60):
         mid = (lo + hi) / 2
-        if hesap(mid, 5_000_000, 0.0, 15, 500_000)['net_kar'] >= 0: lo = mid
+        if hesap(mid, 4_800_000, 0.0, 15, 500_000)['net_kar'] >= 0: lo = mid
         else: hi = mid
     print(f"  {round(lo,-4)/1e6:.2f} M")
+    print('İyi senaryoda mevduatla başa baş tavan:', max_teklif(5_800_000, 0.15, 7, 0.0)/1e6, 'M')
