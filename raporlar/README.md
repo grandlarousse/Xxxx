@@ -57,3 +57,16 @@ Klasör: `2026-11-10_arastirma_verimliligi/`
 
 - `RAPOR.md`: 23 oturumun kullanım analizi (maliyet, alt ajan sayısı, kota payı), ajan sayısı eşikleri, yapılacaklar ve depo dışı kullanım için kısa prompt.
 - Depo kökündeki `CLAUDE.md`: araştırma protokolü. Varsayılan dalda durduğunda her oturuma ve alt ajana kendiliğinden yüklenir.
+
+---
+
+# Türkiye verisi / BIST kapanışı → ABD piyasaları ve ABD'deki Türk şirketleri (05.12.2026)
+
+Klasör: `2026-12-05_tr_veri_abd/`
+
+- `RAPOR.md`: Ana rapor. Kısa yanıt, ne yapmalıyım, saatler, ABD'deki Türk şirketleri tablosu, 15 ön kayıtlı testin karar tablosu, premarket bulgusu ve TKC sınama protokolü, dolaylı kanallar, maliyet ve vergi, riskler.
+- `kod/ON_KAYIT.md`: Hesaptan önce yazılan test tanımları. `kod/backtest.py`, `kod/backtest2.py`: hesap; `kod/dogrulama/`: bağımsız yeniden üretim ve çürütme kodu; `kod/ydl.py`: Yahoo indirici (veri repoda yok).
+- `ek/`: Araştırma defterleri (r1–r5), backtest sonuçları, doğrulamalar (A–D) ve eleştirmen notu.
+
+Yatırım tavsiyesi değildir.
+
