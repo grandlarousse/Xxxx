@@ -33,9 +33,9 @@ TEZGAH = round(36_100 * ORAN, -3)   # tezgâhtar ort. net 36.100 (eleman.net)
 USTA   = round(46_000 * ORAN, -3)   # kuyumcu ort. net 46.000 (eleman.net)
 
 KUYUMCU = {
-  "Küçük mahalle kuyumcusu (25–30 m², sen + 1 tezgâhtar)": dict(
+  "Küçük mahalle kuyumcusu (25–30 m², sen + 1 belgeli usta)": dict(
       kira=40_000,          # Esenler 25 m² ilanı (düşük güven)
-      personel=TEZGAH,
+      personel=USTA,        # yetki belgesi: ustalık/mesleki yeterlilik belgeli tam zamanlı çalışan şartı
       diger=35_000,         # VARSAYIM: muhasebe, sigorta, elektrik, alarm, oda, harç payı
       stok_g=3_000,         # blog: en az 3 kg
       kurulum=2_200_000),   # blog: stok hariç 1,7–2,7 milyon TL, orta nokta
@@ -87,6 +87,7 @@ GRUP = {
                   sabit=100_000 + 3*TEZGAH + 90_000 + 60_000 + 80_000),  # VARSAYIM: kira, 3 personel, deneyimli genel müdür 90 bin, uyum 60 bin, diğer 80 bin
 }
 w("\n\n## Yetkili müessese (döviz bürosu)\n")
+w("Kambiyo satışlarında BSMV binde 2, mükellef müessese (V3). Müşteriye yansıtılmazsa hacmin binde 1'i kadar ek maliyet: Kapalıçarşı makasında (hacmin on binde 1–7'si brüt kâr) bu tek başına kârı siler.\n")
 w("İşlem hacmi = müşteriden alınan + müşteriye satılan döviz toplamı. Brüt kâr = hacim × makas ÷ 2. İzin ücreti 10 yıla bölündü (VARSAYIM). Kambiyo vergisi dahil değil.\n")
 w("| Grup | Açılış: izin ücreti + sermaye | Aylık sabit gider | İzin ücreti payı (aylık) | Başa baş aylık hacim: " + " | ".join(MAKAS) + " |\n|---|---|---|---|" + "---|"*len(MAKAS))
 for ad, s in GRUP.items():

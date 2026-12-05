@@ -5,27 +5,27 @@ Gram altın 6.024 TL · tezgâhtar işveren maliyeti 53.000 TL · usta 67.000 TL
 Harman brüt marj: zayıf talep (2026 gibi) %3.7; normal %5.6; takı ağırlıklı %9.1
 
 
-## Küçük mahalle kuyumcusu (25–30 m², sen + 1 tezgâhtar)
+## Küçük mahalle kuyumcusu (25–30 m², sen + 1 belgeli usta)
 
-Aylık sabit gider 128.000 TL · stok 3 kg = 18.1 milyon TL · kurulum 2.2 milyon TL · toplam 20.3 milyon TL
+Aylık sabit gider 142.000 TL · stok 3 kg = 18.1 milyon TL · kurulum 2.2 milyon TL · toplam 20.3 milyon TL
 
 
 **Başa baş satış** (giderleri tam karşılayan satış)
 
 | Ürün karışımı | Aylık satış (TL) | Aylık gram | Günlük gram |
 |---|---|---|---|
-| zayıf talep (2026 gibi) (%3.7) | 3.5 milyon | 578 | 22 |
-| normal (%5.6) | 2.3 milyon | 379 | 15 |
-| takı ağırlıklı (%9.1) | 1.4 milyon | 234 | 9 |
+| zayıf talep (2026 gibi) (%3.7) | 3.9 milyon | 641 | 25 |
+| normal (%5.6) | 2.5 milyon | 421 | 16 |
+| takı ağırlıklı (%9.1) | 1.6 milyon | 260 | 10 |
 
 **Kâr** (vergi öncesi aylık / vergi sonrası yıllık, şahıs işletmesi; zayıf ve normal karışım)
 
 | Aylık satış | Ciro (TL) | Zayıf: aylık | Zayıf: yıllık net | Normal: aylık | Normal: yıllık net | Normal: yatırıma yıllık getiri |
 |---|---|---|---|---|---|---|
-| 500 g | 3.0 milyon | -17 bin | -0.21 milyon | 41 bin | 0.39 milyon | %1.9 |
-| 1.000 g | 6.0 milyon | 93 bin | 0.85 milyon | 209 bin | 1.75 milyon | %8.6 |
-| 2.000 g | 12.0 milyon | 315 bin | 2.57 milyon | 547 bin | 4.32 milyon | %21.3 |
-| 3.000 g | 18.1 milyon | 536 bin | 4.24 milyon | 884 bin | 6.75 milyon | %33.3 |
+| 500 g | 3.0 milyon | -31 bin | -0.38 milyon | 27 bin | 0.27 milyon | %1.3 |
+| 1.000 g | 6.0 milyon | 79 bin | 0.73 milyon | 195 bin | 1.64 milyon | %8.1 |
+| 2.000 g | 12.0 milyon | 301 bin | 2.46 milyon | 533 bin | 4.22 milyon | %20.8 |
+| 3.000 g | 18.1 milyon | 522 bin | 4.14 milyon | 870 bin | 6.65 milyon | %32.8 |
 
 ## Orta cadde kuyumcusu (40–60 m², sen + 2 tezgâhtar + 1 usta)
 
@@ -55,6 +55,8 @@ Stok riski: 6 kg stok, gram 7.816'dan 6.403 TL'ye inince TL değeri 8.5 milyon T
 
 
 ## Yetkili müessese (döviz bürosu)
+
+Kambiyo satışlarında BSMV binde 2, mükellef müessese (V3). Müşteriye yansıtılmazsa hacmin binde 1'i kadar ek maliyet: Kapalıçarşı makasında (hacmin on binde 1–7'si brüt kâr) bu tek başına kârı siler.
 
 İşlem hacmi = müşteriden alınan + müşteriye satılan döviz toplamı. Brüt kâr = hacim × makas ÷ 2. İzin ücreti 10 yıla bölündü (VARSAYIM). Kambiyo vergisi dahil değil.
 
