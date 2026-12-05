@@ -1,0 +1,14 @@
+kalem,deger,birim,n
+TUR medyan gunluk dolar hacmi (son 12 ay),7132739.828872681,USD,251
+TKC medyan gunluk dolar hacmi (son 12 ay),7448100.0,USD,251
+HEPS medyan gunluk dolar hacmi (son 12 ay),461744.993686676,USD,251
+MRT medyan gunluk dolar hacmi (son 12 ay),63984.00049209595,USD,251
+"TUR Corwin-Schultz spread, ortalama (negatifler 0)",10.511622592138025,bps,250
+"TUR Corwin-Schultz spread, medyan",0.0,bps,250
+"TKC Corwin-Schultz spread, ortalama (negatifler 0)",23.89217835844721,bps,250
+"TKC Corwin-Schultz spread, medyan",0.0,bps,250
+"TUR-BIST_USD esanli 5dk getiri korelasyonu (son 60 gun, cakisma penceresi)",0.7133042853065658,r,495
+TUR-BIST_USD 30dk getiri korelasyonu (cakisma penceresi),0.9077922105718927,r,62
+"TUR: sd(15:30 UTC -> ABD kapanisi) / sd(gunluk kapanis-kapanis), saatlik donem",0.2445272365040894,oran,718
+"  ayni oran, varyans bazinda",0.05979356939232687,oran,718
+"TUR: sd(15:10 UTC -> ABD kapanisi) / sd(gunluk), son 60 gun 5dk",0.2964310037554254,oran,46

@@ -90,3 +90,20 @@ Geçemeyen test raporda "kullanılamaz" diye yazılır. Geçen test ikinci, bağ
 ## Sapma (düzeltme)
 
 - P5b TÜFE günleri: ilk ön kayıttaki "ayın 3'ü" kuralı olgusal olarak yanlış (TÜİK 2026'da 4 Mayıs, 5 Haziran gibi günlerde yayımladı). Asıl tanım "TÜİK'in TÜFE'yi yayımladığı gün"dür; gerçek yayın tarihleri kullanılır ve sonuç iki tanımla da raporlanır. PPK günleri de resmi TCMB takviminden doğrulanır.
+
+---
+
+# Ek ön kayıt 2: ABD seans öncesi (premarket) testleri (2026-12-05; ilk 7 testin sonucu görüldükten sonra, bu iki test hesaplanmadan yazıldı)
+
+Gerekçe: BIST 07:00–15:10 UTC açıkken TUR ve TKC ABD'de yalnız premarket'te (09:00 UTC'den itibaren) ince işlem görür. Midas premarket'e limit emirle erişim veriyor (11:00 TSİ = 08:00 UTC'den). Türkiye→ABD yönünde en doğrudan pencere budur.
+
+| Kod | Soru | Veri | Sinyal (13:00 UTC; kışın açılıştan 90 dk, yazın 30 dk önce) | Sonuç | Beklenen işaret |
+|---|---|---|---|---|---|
+| P10a | TUR premarket fiyatı, BIST'in sabahki hareketinin gerisinde mi? | h1pp TUR, saatlik BIST/TRY | M = r(BIST_USD: BIST kapanışı t−1 → 13:00 UTC t) − r(TUR: 15:30 UTC t−1 → 12:00–13:00 UTC premarket barının kapanışı t) | r(TUR: premarket bar kapanışı → normal seans ilk saat bar kapanışı) | + |
+| P10b | Aynı, daha uzun | aynı | aynı | r(TUR: premarket bar kapanışı → 15:30 UTC t) | + |
+| P11 | TKC premarket fiyatı Turkcell paritesinden sapınca düzeliyor mu? | h1pp TKC, saatlik TCELL/TRY | d = ln(TKC_pre × USDTRY / (2,5 × TCELL)) − önceki 20 günün d ortalaması; TCELL ve USDTRY 13:00 UTC'ye kadar kapanan son bar | r(TKC: premarket bar kapanışı → 15:30 UTC t) | − |
+
+- Sapma (hesaptan önce): Yahoo uzatılmış seans hacmini 0 veriyor (h1pp'de 08:00–13:00 UTC barlarının tamamında v=0), bu yüzden "hacim > 0" kuralı uygulanamaz. Yerine: 12:00–13:00 UTC premarket barı VAR olan günler (Yahoo bu barı işlem olduğunda oluşturur; TUR 364/730, TKC 671/730 gün). Sağlamlık: yalnız barın içinde fiyatın oynadığı günler (h>l ya da o≠c). Giriş fiyatı o barın kapanışı. Bar yoksa gün dışarıda; kaç gün düştüğü raporlanır.
+- Gerçekçi gidiş-dönüş maliyet: TUR ve TKC premarket için 50 bps (senaryolar 25/50/100). Premarket spread'i normal seanstan geniştir.
+- Holm ailesi 15 teste çıkar: P1a, P1b, P3, P4a, P4b, P5a, P5b, P6a, P6b, P7a, P7b, P9, P10a, P10b, P11. Önceki aileler (7 ve 12 test) ayrıca raporlanır.
+- Dönem, eşik, işlem kuralı, başarı ölçütleri ilk ön kayıttakiyle aynı.

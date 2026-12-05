@@ -1,0 +1,7 @@
+kalem,deger
+BIST yari gun (saatlik kural) sayisi,7
+BIST yari gun vekil (hacim<0.5*medyan) yakalama,7/7; yanlis alarm 5
+ABD yari gun (saatlik kural) sayisi,9
+"ABD yari gun takvim kurali (Sukran ertesi, 24 Ara, 3 Tem) dogrulama",yakalama 7/9; yanlis alarm 0
+Saatlik IS/OOS ayrim tarihi (IS son gun),2025-07-22
+P4: medyan TKC*USDTRY/(2.5*TCELL) (1.0 beklenir),1.0019

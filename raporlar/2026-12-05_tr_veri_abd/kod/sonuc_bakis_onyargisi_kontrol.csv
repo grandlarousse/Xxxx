@@ -1,0 +1,12 @@
+kontrol,n_gozlem
+5dk P1: BIST bar bitisi <= 15:10 <= giris 15:15,58
+BIST on-acilis bar bitisi <= ABD acilisi,701
+FX@15:30 <= 15:30,701
+FX@BIST kapanis <= 15:10,701
+FX@BIST-onacilis <= bar bitisi,673
+P1 sinyal TUR bar bitisi <= 15:30,730
+P1 sinyal girdileri <= 15:30,730
+P4 sinyal: TCELL kapanis 15:10 <= 15:30,730
+P4 sinyal: TKC/FX 15:30 <= 15:30,730
+P5 sinyal girdileri <= giris (ilk saat bar kapanisi),701
+P5 sinyal: BIST on-acilis bar bitisi <= ABD acilisi,701
